@@ -1,0 +1,2908 @@
+[
+ {
+  "id": "bioasq-03",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What share of the official mBERT baseline's predictions on the BioNNE-R Russian test set violated the entity-type schema, and which relation type had the highest violation rate?",
+  "answerable": true,
+  "reference_answer": "26.6% of the baseline's predictions (6,224 of 23,392) violated the type schema; ASSOCIATED_WITH had the highest violation rate at 54.8%.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper3",
+     "pages": [
+      4,
+      5
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper3",
+     "page": 4,
+     "quote": "Across the 14 relation types, 26.6% of the baseline’s predictions (6,224 of 23,392) violate the type schema."
+    },
+    {
+     "paper": "paper3",
+     "page": 5,
+     "quote": "ASSOCIATED_WITH 4,932 2,701 54.8"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "bioasq-06",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the lean RAG pipeline for BioASQ built on a single NVIDIA A30 GPU, how does the type-specific query expansion before BM25 differ across question types?",
+  "answerable": true,
+  "reference_answer": "Auxiliary and interrogative words are stripped by a regex and the remaining key terms are appended to the query: twice for factoid questions, once for yes/no and list questions, and not at all for summary questions.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper6",
+     "pages": [
+      6
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper6",
+     "page": 6,
+     "quote": "factoid questions receive the key terms appended twice, yes/no and list questions receive the key terms appended once and summary questions receive no expansion"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "bioasq-12",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "test",
+  "question": "What problems did TNO's MediScribes team observe when the LLM was asked to build knowledge graphs following their FHIR-light ontology?",
+  "answerable": true,
+  "reference_answer": "The LLM did not follow the ontology: it hallucinated new concepts and predicates (e.g., \"Activity_limitation_scale\", a \"status\" predicate on Procedure), was inconsistent in capitalization (creating both \"Observation_1\" and \"observation_1\"), and wrote age as a string instead of an integer; Sentence-KG hallucinated more than Text-KG.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper14",
+     "pages": [
+      7
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper14",
+     "page": 7,
+     "quote": "The LLM hallucinated new concepts which are not in the ontology, such as the concept \"Activity_limitation_scale\""
+    },
+    {
+     "paper": "paper14",
+     "page": 7,
+     "quote": "There was inconsistency with capitalization which created two separate objects"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "bioasq-16",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What two grammar-constrained beam search variants does the CHASTE system from team ToGS compare?",
+  "answerable": true,
+  "reference_answer": "(i) A complete, shallow approach that always expands the search by a factor f of tokens (exponential cost in depth), and (ii) an initially broad, depth-first search that then follows only the top node until the grammar allows the end token, resolving a complete entity at once.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper21",
+     "pages": [
+      5,
+      6
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper21",
+     "page": 5,
+     "quote": "an initially broad search, which is then limited to only the top node until the end token is possible within the grammar"
+    },
+    {
+     "paper": "paper21",
+     "page": 6,
+     "quote": "our complete evaluation to the end of one predicted entity searches for the best match"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "bioasq-18",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How large is the knowledge base and lookup table used by NightSun's GutBrainIE entity linking pipeline?",
+  "answerable": true,
+  "reference_answer": "The unified knowledge base holds 52,263 concept aliases (from MeSH, NCBI Gene, GTDB, NCBI Taxonomy, FoodOn, USDA FNDDS and training URIs), and the exact-match lookup table has 18,512 (surface form, entity type) to URI mappings; SapBERT retrieves the top 20 candidates from a FAISS index.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper25",
+     "pages": [
+      6
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper25",
+     "page": 6,
+     "quote": "The KB contains 52,263 concept aliases derived from MeSH"
+    },
+    {
+     "paper": "paper25",
+     "page": 6,
+     "quote": "A direct lookup table of 18,512 (surface form, entity type)"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "bioasq-20",
+  "track": "BioASQ",
+  "category": "synthesis",
+  "split": "test",
+  "question": "What character-distance thresholds did LSI_UNED and the OpenNRE/BioLinkBERT BioNNE-R system use to prune candidate entity pairs?",
+  "answerable": true,
+  "reference_answer": "LSI_UNED kept only pairs less than 100 characters apart (100 beat 150 and 200), while the OpenNRE/BioLinkBERT system pruned pairs whose start positions were more than 200 characters apart.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper35",
+     "pages": [
+      4
+     ]
+    },
+    {
+     "paper": "paper11",
+     "pages": [
+      7
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper35",
+     "page": 4,
+     "quote": "Only pairs of entities whose distance within the text is less than 100 characters are included. We experimented with other thresholds (150 and 200 characters), but 100 yielded the best results."
+    },
+    {
+     "paper": "paper11",
+     "page": 7,
+     "quote": "We therefore prune all candidate pairs for which the absolute character distance between the start positions of the head and tail entity spans exceeds 200 characters."
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "bioasq-23",
+  "track": "BioASQ",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "How did GutHub and TEXA produce their final NER predictions for GutBrainIE 2026?",
+  "answerable": true,
+  "reference_answer": "GutHub stacks several fine-tuned base models with an XGBoost meta-classifier fed confidence-scaled one-hot predictions, while TEXA uses a fine-tuned GLiNER model with a confidence threshold of 0.65 (selected from 0.40-0.80), flat NER, and no multi-label prediction.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper39",
+     "pages": [
+      2,
+      7,
+      8,
+      13
+     ]
+    },
+    {
+     "paper": "paper42",
+     "pages": [
+      6,
+      9
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper39",
+     "page": 7,
+     "quote": "we developed a stacking ensemble utilizing an XGBoost Meta-Classifier"
+    },
+    {
+     "paper": "paper42",
+     "page": 6,
+     "quote": "The final inference configuration uses a confidence threshold of 0.65, with flat NER enabled and multi-label prediction disabled."
+    },
+    {
+     "paper": "paper42",
+     "page": 9,
+     "quote": "We evaluated thresholds in the range from 0.40 to 0.80 and selected 0.65 for the submitted system."
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "bioasq-u1",
+  "track": "BioASQ",
+  "category": "unanswerable",
+  "split": "test",
+  "question": "What inter-annotator agreement (e.g., Cohen's kappa) did the ELCardioCC 2026 organizers report for the ICD-10 annotations of the Greek discharge summaries?",
+  "answerable": false,
+  "reference_answer": "The corpus does not report any inter-annotator agreement for the ELCardioCC 2026 annotations, so the system should abstain.",
+  "reference_status": "drafted",
+  "grounding": null,
+  "rationale": "Grepping the ELCardioCC overview and all participant papers for kappa, inter-annotator, and agreement finds only a cited reference title and a generic remark about coding disagreement; no agreement figure for the corpus is given."
+ },
+ {
+  "id": "checkthat-03",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Which LLM judge rated writing quality of the generated fact-checking articles in the Task 3 secondary leaderboard, and what starting Elo rating was assigned to each system?",
+  "answerable": true,
+  "reference_answer": "Prometheus-2 (7B) was used as a pairwise relative-grading judge, and each system started with an Elo rating of 1400.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper53",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper53",
+     "page": 5,
+     "quote": "we use Prometheus-2 (7B) [45] as the rater in a relative grading setup"
+    },
+    {
+     "paper": "paper53",
+     "page": 5,
+     "quote": "We set the starting Elo rating for each system at 1400"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "checkthat-05",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How often did MeVer's retriever and reranker pick the same top document on the development set, and how reliable was that agreement?",
+  "answerable": true,
+  "reference_answer": "They agreed on the top-ranked document for 60.6% of development queries, and the shared prediction was correct in 84.5% of those cases, which motivated using the LLM only to resolve disagreements.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper55",
+     "pages": [
+      8
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper55",
+     "page": 8,
+     "quote": "The two stages selected the same top-ranked document for 60.6% of development queries, and this shared prediction was correct in 84.5% of agreement cases"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "checkthat-11",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the Awakened team's ablation, what happened when untranslated German and French tweets were fed into BM25 hybrid RRF retrieval?",
+  "answerable": true,
+  "reference_answer": "It hurt badly: German MRR@5 dropped by 38.5% (0.374 to 0.230) and French by 43.5% (0.455 to 0.257) relative to the zero-shot baseline.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper62",
+     "pages": [
+      6
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper62",
+     "page": 6,
+     "quote": "BM25 RRF reduces DE MRR@5 by 38.5%"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "checkthat-12",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How are the trace-only and grounded rubric scores weighted in the CheckMates LLM judge for numerical reasoning traces?",
+  "answerable": true,
+  "reference_answer": "The trace-only component gets a weight of 0.4 and the claim-evidence-trace grounded component gets 0.6.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper64",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper64",
+     "page": 4,
+     "quote": "the trace-only component receives a weight of 0.4 and the grounded component receives a weight of"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "checkthat-13",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Under what conditions does SourceMinds trigger its self-critique revision step on an article draft?",
+  "answerable": true,
+  "reference_answer": "Revision is triggered only when the draft has fewer than three citations, uses fewer than two distinct source URLs, or contains a substantial factual sentence with no citation; otherwise the draft bypasses revision.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper65",
+     "pages": [
+      6
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper65",
+     "page": 6,
+     "quote": "when it contains fewer than three citations, draws on fewer than two distinct source URLs, or includes a substantial factual sentence with no citation at all"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "checkthat-19",
+  "track": "CheckThat!",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "How many training epochs and what effective batch size did AKSH's LLaMA-based Task 2 verifier and LIMBO@GT ARC's evidence-aware verifier use?",
+  "answerable": true,
+  "reference_answer": "AKSH fine-tuned for 2 epochs (12,000 steps) with an effective batch size of 8, whereas LIMBO@GT ARC trained for 5 epochs with an effective batch size of 512; both used LoRA rank 16 / alpha 32.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper79",
+     "pages": [
+      7
+     ]
+    },
+    {
+     "paper": "paper87",
+     "pages": [
+      6
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper79",
+     "page": 7,
+     "quote": "effective batch size 8 (per-device batch 2, gradient accumulation 4), gradient checkpointing, and weight decay 0.01, for 2 epochs (12,000 steps)"
+    },
+    {
+     "paper": "paper87",
+     "page": 6,
+     "quote": "Table 4 the Hyperparameter of model training Parameter Value Number of Training Epochs 5"
+    },
+    {
+     "paper": "paper87",
+     "page": 6,
+     "quote": "Effective Batch Size 512 Maximum Sequence Length 1024 LoRA Configurations (Rank/Alpha Pair) 16/32"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "checkthat-u1",
+  "track": "CheckThat!",
+  "category": "unanswerable",
+  "split": "dev",
+  "question": "What inter-annotator agreement (e.g., Cohen's kappa) did the Task 2 organizers report for the expert fluency and faithfulness annotations of reasoning traces?",
+  "answerable": false,
+  "reference_answer": "The Task 2 overview describes the fluency and faithfulness annotation guidelines but reports no inter-annotator agreement, so the system should abstain.",
+  "reference_status": "drafted",
+  "grounding": null,
+  "rationale": "Grep of all CheckThat! papers finds no kappa or inter-annotator agreement statistics; the overview only gives the annotation guidelines."
+ },
+ {
+  "id": "eloquent-01",
+  "track": "ELOQUENT",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the ModernBERT bi-encoder approach to rubric-based answer grading that uses Question-Aware Batching, how does the Dynamic Hard-Question Tracking callback decide which questions are hard and how are they treated?",
+  "answerable": true,
+  "reference_answer": "During scheduled evaluation steps, training questions falling below a 67% accuracy threshold are flagged as hard, and their sampling frequency is multiplied by a factor of 3 in subsequent epochs.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper99",
+     "pages": [
+      4,
+      6
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper99",
+     "page": 4,
+     "quote": "questions from the training set that fell below a 67% accuracy threshold were dynamically flagged as “hard”, and their sampling frequency was multiplied by a factor of 3 in subsequent training epochs"
+    },
+    {
+     "paper": "paper99",
+     "page": 6,
+     "quote": "while hard training questions are oversampled by a factor of 3"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "eloquent-07",
+  "track": "ELOQUENT",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the University of Amsterdam's retrieval-based personalization condition for the Cultural Robustness task, how were user-memory statements selected and injected?",
+  "answerable": true,
+  "reference_answer": "For each question, statements from a fixed bank of 15 short user-profile statements were embedded with OpenAI's text-embedding-3-large, scored by cosine similarity to the question, and the top three were prepended as marked memory items.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper105",
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper105",
+     "page": 3,
+     "quote": "we retrieve from a fixed bank of 15 short user-profile statements by dense vector similarity: the question and the statements are encoded with OpenAI’s text-embedding-3-large, scored by cosine similarity to the question, and the three highest-scoring statements are selected"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "eloquent-08",
+  "track": "ELOQUENT",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the lightweight interpretable short-answer grading pipeline built on Qwen3-Embedding similarity features, how did adding a task instruction to the embedding model affect performance across model sizes?",
+  "answerable": true,
+  "reference_answer": "The effect was capacity-dependent: the instruction hurt the 0.6B model (logistic regression QWK 0.461 to 0.309), was mixed for 4B (LR 0.493 to 0.536 but KNN worse), and improved all classifiers for 8B (LR 0.521 to 0.581, the best overall result).",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper108",
+     "pages": [
+      5,
+      6
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper108",
+     "page": 5,
+     "quote": "For the smallest Qwen3-Embedding-0.6B model, the prompt caused a significant performance degradation across all classifiers (e.g., Logistic Regression dropped from 0.461 to 0.309)"
+    },
+    {
+     "paper": "paper108",
+     "page": 5,
+     "quote": "the best overall result was achieved by combining the instructed Qwen3-Embedding-8B model with Logistic Regression"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "eloquent-12",
+  "track": "ELOQUENT",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "What inference infrastructure did WSE-Research and the ASTeam (Qwen3-32B few-shot LLM-as-judge) use to run their Sensemaking scoring models?",
+  "answerable": true,
+  "reference_answer": "WSE-Research self-hosted Qwen3.5-27B in bfloat16 with vLLM 0.19.0 on a single NVIDIA H200 GPU at HTWK Leipzig, whereas ASTeam called Qwen3-32B through Amazon Bedrock (us-east-1) with no fine-tuning, at a total cost of about $103.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper103",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "paper": "paper101",
+     "pages": [
+      3,
+      6
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper103",
+     "page": 3,
+     "quote": "The model is served in native bfloat16 without quantization via vLLM [ 6] (version 0.19.0) on a single NVIDIA H200 GPU with 141.00 GB VRAM at HTWK Leipzig."
+    },
+    {
+     "paper": "paper101",
+     "page": 6,
+     "quote": "All inference is performed through Amazon Bedrock [8] in the us-east-1 region using the Qwen3-32B endpoint."
+    },
+    {
+     "paper": "paper101",
+     "page": 6,
+     "quote": "The total cost for both tracks across development and test sets is approximately $103"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "eloquent-u1",
+  "track": "ELOQUENT",
+  "category": "unanswerable",
+  "split": "test",
+  "question": "What GPU type and how many GPU hours did the UTS team use to fine-tune their RoBERTa-large Macko-replica detectors for the Voight-Kampff task?",
+  "answerable": false,
+  "reference_answer": "The corpus does not report the hardware or training time for the UTS Macko-replica detectors, so the system should abstain.",
+  "reference_status": "drafted",
+  "grounding": null,
+  "rationale": "The UTS paper and the Voight-Kampff overview describe the detectors' architecture, data, and fold design but never mention GPUs, compute hours, or hardware for UTS."
+ },
+ {
+  "id": "erisk-07",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What happened when Snugi-AI-v2 filtered posts by BDI-II symptom similarity before encoding, and why?",
+  "answerable": true,
+  "reference_answer": "ERDE50 worsened from 0.0267 to 0.0548, because keeping only high-similarity posts amplified depression-like language from empathetic control users and discarded low-salience posts through which some depressed users express risk.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper122",
+     "pages": [
+      9
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper122",
+     "page": 9,
+     "quote": "Filtering posts by BDI-II symptom similarity prior to encoding worsened ERDE50 from 0.0267 to 0.0548: retaining only high-similarity posts amplified depression-like language in empathetic control users"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "erisk-08",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Under what conditions does SymptomAI's GPT-4 doctor / Gemini evaluator system stop a conversation early in Task 1?",
+  "answerable": true,
+  "reference_answer": "It stops only after at least MIN_TURNS = 6 turns when all three hold at once: fewer than 4 unclear symptoms, a BDI change below 5 points, and a composite confidence of at least 0.75.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper123",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper123",
+     "page": 5,
+     "quote": "The system halts before reaching the maximum turn budget if all three conditions hold simultaneously"
+    },
+    {
+     "paper": "paper123",
+     "page": 5,
+     "quote": "MIN_TURNS is set to 6. Mild and moderate depression can present with subtle"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "erisk-10",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How did Amor-Fati tune the hyper-parameters of its modular Question Planner / Response Analyser / Stopping Controller architecture, and how did they make LLM behavior reproducible?",
+  "answerable": true,
+  "reference_answer": "They used Optuna with up to 30 optimisation trials per simulated patient, optimising symptom F1 on their gold standard, and ran all their own LLMs at temperature zero with a fixed random seed of 777.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper125",
+     "pages": [
+      8
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper125",
+     "page": 8,
+     "quote": "For each simulated patient, up to 30 optimisation trials are performed."
+    },
+    {
+     "paper": "paper125",
+     "page": 8,
+     "quote": "configured with a temperature of zero and a fixed random seed of 777"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "erisk-16",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Which assessment model and reasoning setting did pjmathematician use for its Run 1 BDI-II assessment from the six-question transcripts?",
+  "answerable": true,
+  "reference_answer": "Run 1 used us.anthropic.claude-opus-4-6-v1 (Claude Opus class) via Amazon Bedrock with extended reasoning enabled and a thinking budget of 2,048 tokens.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper147",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper147",
+     "page": 4,
+     "quote": "assessment performed by the most capable model, us.anthropic.claude-opus-4-6-v1 (Claude Opus class), withextended reasoning enabled (a thinking budget of 2,048 tokens)"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "erisk-17",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In DeepCare's Task 2 pipeline, what share of the live-run writings did the GPT-4o-mini topic tagger flag with the distress-cue flag, and how many writings were tagged?",
+  "answerable": true,
+  "reference_answer": "All 107,054 writings were tagged; 48% fell into the 'other' topic, about 5% into mental-health topics, and the distress flag fired on 8.1% of them.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper136",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper136",
+     "page": 4,
+     "quote": "Over the live run the model tagged all 107,054 writings. Most are not about mental health: 48% were tagged other"
+    },
+    {
+     "paper": "paper136",
+     "page": 4,
+     "quote": "The distress flag fired on 8.1% of them"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "erisk-18",
+  "track": "eRisk",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "Both erisk-cedri and HUTECH-NLP fine-tuned MentalBERT with focal loss for Task 2 (contextualized early depression detection). How did their learning rates, numbers of epochs and batch sizes differ?",
+  "answerable": true,
+  "reference_answer": "erisk-cedri trained with learning rate 1e-5 for 10 epochs (early stopping patience 3) at batch size 16, whereas HUTECH-NLP trained for two epochs at learning rate 1.5e-5 with an effective batch size of 256 (64 per device x 4 accumulation steps).",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper114",
+     "pages": [
+      4
+     ]
+    },
+    {
+     "paper": "paper121",
+     "pages": [
+      6
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper114",
+     "page": 4,
+     "quote": "Batch size 16 Learning rate 1e-5 Epochs 10 Early stopping patience 3"
+    },
+    {
+     "paper": "paper121",
+     "page": 6,
+     "quote": "The model is fine-tuned for two epochs with a learning rate of"
+    },
+    {
+     "paper": "paper121",
+     "page": 6,
+     "quote": "A per-device batch size of 64 combined with a gradient accumulation of four steps yields an effective batch size of 256."
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "erisk-u1",
+  "track": "eRisk",
+  "category": "unanswerable",
+  "split": "dev",
+  "question": "What Cohen's or Fleiss' kappa did the three expert assessors reach when producing the relevance judgments for eRisk 2026 Task 3 (ADHD symptom sentence ranking)?",
+  "answerable": false,
+  "reference_answer": "The corpus does not report a kappa coefficient for the Task 3 assessors, so the system should abstain (it can only note that majority-vote and unanimity qrels were derived from three assessors).",
+  "reference_status": "drafted",
+  "grounding": null,
+  "rationale": "The overview describes three assessors and the majority-vote and unanimity qrels but reports no kappa statistic; no eRisk paper mentions kappa or Fleiss. SymptomAI gives per-symptom unanimity/majority retention ratios, which are not kappa, and Amor-Fati's Krippendorff's alpha is for LLM annotators in Task 1."
+ },
+ {
+  "id": "exist-02",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How did Team Marsad rebalance the meme training data for Task 2.1, and how large did the augmented training set become?",
+  "answerable": true,
+  "reference_answer": "They oversampled the minority NO class from 1,367 to about 2,734 instances using random word deletion on the text, producing an augmented training set of 4,737 memes.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper153",
+     "pages": [
+      3,
+      4,
+      7
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper153",
+     "page": 3,
+     "quote": "the minority class (NO, 𝑛= 1367 ) is oversampled to approximately twice its original size (NO: 1367→2734 ), producing an augmented training set of 4,737 instances"
+    },
+    {
+     "paper": "paper153",
+     "page": 3,
+     "quote": "Augmentation is performed via random word deletion applied to the text component of each instance"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "exist-03",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the Semantica two-stage meme categorization system, what class weight was assigned to the rarest sexism category?",
+  "answerable": true,
+  "reference_answer": "The rarest category, MISOGYNY-NON-SEXUAL-VIOLENCE, received a weight of 2.58×, while the most frequent, STEREOTYPING-DOMINANCE, received 1.0×.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper155",
+     "pages": [
+      3,
+      6
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper155",
+     "page": 3,
+     "quote": "while the rarest category,MISOGYNY-NON-SEXUAL-VIOLENCE, is assigned a weight of2.58×"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "exist-12",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Describe the sensor autoencoder that the 'Through the Eyes of the Beholder' system pretrains for its physiological branch.",
+  "answerable": true,
+  "reference_answer": "It is a symmetric MLP mapping the 4 retained standardized sensor features to a 32-d latent via 4→64→32 (decoder 32→64→4) with LayerNorm, GELU and dropout, trained for 50 epochs with Adam on MSE reconstruction.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper169",
+     "pages": [
+      6
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper169",
+     "page": 6,
+     "quote": "maps the 4-dimensional standardized sensor vector to a 32-dimensional latent representation through a 4→64→32 stack with Layer Normalization, GELU activations"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "exist-13",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What weights did BioSentinel assign to the KL-divergence and cross-entropy terms in its composite training loss for meme source intention?",
+  "answerable": true,
+  "reference_answer": "The loss is 0.7 × KL divergence (to the soft annotator distribution) plus 0.3 × cross-entropy (α = 0.7, β = 0.3).",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper171",
+     "pages": [
+      3,
+      8
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper171",
+     "page": 3,
+     "quote": "ℒtrain =𝛼·ℒ KL +𝛽·ℒ CE, (1) where𝛼 = 0.7 and𝛽 = 0.3"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "exist-17",
+  "track": "EXIST",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "Which vision-language models and settings did the SGF-Multimodal (Sensor Gated Fusion) team and the 'Through the Eyes of the Beholder' team use to generate visual descriptions of memes?",
+  "answerable": true,
+  "reference_answer": "SGF-Multimodal used Qwen2.5-VL-7B offline to write one concise English sentence per meme while ignoring text in the image; the Beholder team used Gemma 4 in its 4-bit Effective-4B (e4b) version via Ollama with temperature 0.0 and top_p 0.1.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper158",
+     "pages": [
+      5,
+      7
+     ]
+    },
+    {
+     "paper": "paper169",
+     "pages": [
+      6
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper158",
+     "page": 7,
+     "quote": "calls Qwen2.5-VL-7B to generate English descriptions sample by sample for both training and test set images"
+    },
+    {
+     "paper": "paper169",
+     "page": 6,
+     "quote": "we used the 4-bit quantized version Effective-4B (e4b) of the model. The inference settings were kept strict, with a 0.0 temperature and a 0.1 top_p"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "exist-u1",
+  "track": "EXIST",
+  "category": "unanswerable",
+  "split": "dev",
+  "question": "Which team ranked first in EXIST 2026 Task 3.4, sexism detection in audio-only TikTok podcasts?",
+  "answerable": false,
+  "reference_answer": "EXIST 2026 has no Task 3.4 or podcast subtask (only Tasks 2.1–2.3 on memes and 3.1–3.3 on videos), so the question has a false premise and the system should say so.",
+  "reference_status": "drafted",
+  "grounding": null,
+  "rationale": "The overview lists exactly six subtasks (2.1–2.3 memes, 3.1–3.3 TikTok videos); no paper in the track mentions a Task 3.4 or podcasts."
+ },
+ {
+  "id": "finmmeval-03",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Across the 18 accepted endpoints in the live trading-agent task, how correlated were BTC and TSLA returns, and how many systems made money on both assets?",
+  "answerable": true,
+  "reference_answer": "BTC and TSLA returns were only weakly correlated (Pearson r = 0.06, Spearman rho = 0.09), and only two systems achieved positive returns on both assets.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper186",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper186",
+     "page": 5,
+     "quote": "BTC and TSLA returns were weakly correlated (Pearson𝑟= 0.06 ; Spearman𝜌= 0.09 ), and only two systems achieved positive returns on both assets"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "finmmeval-06",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Before switching to question-type routing with Claude Sonnet 4, what more complex retrieval pipeline did the IGT team explore for multilingual financial QA, and what was its best development ROUGE-1?",
+  "answerable": true,
+  "reference_answer": "IGT first built a KG-RAG system with Weaviate vector retrieval and a learned GRPO policy that chose among six retrieval strategies, using Mistral-7B-Instruct-v0.2 as generator; its best development ROUGE-1 was about 0.298, which Claude Sonnet 4 with direct keyword extraction beat by +0.097.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper190",
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper190",
+     "page": 3,
+     "quote": "a KG- RAG system using Weaviate vector retrieval with a learned GRPO policy [ 12] that selected among six retrieval strategies at inference time"
+    },
+    {
+     "paper": "paper190",
+     "page": 3,
+     "quote": "The best result from this pipeline was ROUGE-1≈ 0.298 on the development set. Switching to Claude Sonnet 4 with direct keyword extraction"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "finmmeval-08",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the TextSentinels BM25-grounded pipeline for multilingual financial QA, what happened to local ROUGE-1 when complete News Evidence blocks were retained instead of being cleaned?",
+  "answerable": true,
+  "reference_answer": "Keeping the full news evidence blocks inside their original chunks (rather than removing duplicated headlines, metadata and fragments) raised local ROUGE-1 F1 from about 0.19 to 0.24.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper193",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper193",
+     "page": 4,
+     "quote": "This modification substantially improved lexical overlap with the reference answers and increased local ROUGE-1 F1 from approximately 0.19 to 0.24"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "finmmeval-10",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How large is the news-sentiment lexicon used by the FinSentinel v2 trading agent, and how is it broken down?",
+  "answerable": true,
+  "reference_answer": "It is a manually curated lexicon of 128 phrase-weight pairs: 45 general-domain positive, 49 general-domain negative, 14 TSLA-specific positive and 20 TSLA-specific negative phrases.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper195",
+     "pages": [
+      3,
+      11
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper195",
+     "page": 3,
+     "quote": "We maintain a manually curated lexicon of128 phrase–weight pairs: 45 general-domain positive phrases, 49 general-domain negative phrases, 14 TSLA-specific positive phrases, and 20 TSLA-specific negative phrases."
+    },
+    {
+     "paper": "paper195",
+     "page": 11,
+     "quote": "the lexicon in fact contains 128 entries (45 general-positive, 49 general-negative, 14 TSLA-positive, 20 TSLA-negative)"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "finmmeval-17",
+  "track": "FinMMEval",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "Both TrustMe and TextSentinels used FinBERT for news sentiment in the trading task; how did each limit the text fed to FinBERT?",
+  "answerable": true,
+  "reference_answer": "TrustMe runs ProsusAI FinBERT (110M parameters) locally on CPU and scores only the first 20 sentences of each article, while TextSentinels consolidates the daily headlines and truncates them to a 1,000-character window to respect FinBERT's 512-token limit.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper201",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "paper": "paper191",
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper201",
+     "page": 2,
+     "quote": "FinBERT (ProsusAI, 110M params) [ 10] runs locally on CPU, scoring the first 20 sentences of each article."
+    },
+    {
+     "paper": "paper191",
+     "page": 3,
+     "quote": "daily news headlines were consolidated and truncated to a standardized 1,000-character context window. This was done to respect the transformer’s internal architecture of a 512 max token limit"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "finmmeval-u1",
+  "track": "FinMMEval",
+  "category": "unanswerable",
+  "split": "dev",
+  "question": "What cumulative return did Infraglyph's EdgeQuant Agent achieve on Ethereum (ETH) in the official FinMMEval live trading evaluation?",
+  "answerable": false,
+  "reference_answer": "The corpus does not report this, since the official Task 3 live evaluation covered only BTC and TSLA. The system should say ETH was not part of the official evaluation and abstain from giving a figure.",
+  "reference_status": "drafted",
+  "grounding": null,
+  "rationale": "False premise: the Task 3 overview and the Infraglyph paper describe the live evaluation as covering only BTC and TSLA. Neither the overview nor the Infraglyph paper mentions ETH or Ethereum at all."
+ },
+ {
+  "id": "hipe-06",
+  "track": "HIPE",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How many TIMEX3 time expressions did HeidelTime tag in the German, English, and French Test A newspaper documents in the Spinfo system?",
+  "answerable": true,
+  "reference_answer": "HeidelTime yielded 131 (German), 60 (English) and 157 (French) TIMEX3 spans, 348 in total across 57 newspaper documents.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper217",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper217",
+     "page": 4,
+     "quote": "On the official Test A sets this yielded 131, 60, and 157 TIMEX3 spans in the German, English, and French newspaper subsets respectively"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "hipe-07",
+  "track": "HIPE",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "UMUTeam's error analysis of Qwen3.5-9B on HIPE-2026 includes a case involving a mythological figure. What mistake did the model make?",
+  "answerable": true,
+  "reference_answer": "The model treated the mythological figure 'Pallas Athene' as a real person and took symbolic references to travel as evidence of an actual visit to New York, predicting TRUE/TRUE where gold was FALSE/FALSE.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper218",
+     "pages": [
+      11
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper218",
+     "page": 11,
+     "quote": "The model interpreted the mythological figure “Pallas Athene” as a real person and treated symbolic references to travel as evidence of an actual visit to New York."
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "hipe-08",
+  "track": "HIPE",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Which error type accounted for 53 of the 205 German errors in the BIU_NLP team's analysis of their LLM prompting system?",
+  "answerable": true,
+  "reference_answer": "53 of the 205 German errors were JSON-parse failures caused by OCR noise in long articles (e.g. hyphenated or corrupted entity names), which made the outputs fall back to FALSE.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper220",
+     "pages": [
+      10,
+      11
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper220",
+     "page": 11,
+     "quote": "A substantial fraction of German errors (53 of 205 total) are JSON-parse failures caused by OCR noise in long articles"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "hipe-14",
+  "track": "HIPE",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "How did UMUTeam's XLM-RoBERTa cross-encoder and VerbaNexAI I's multitask XLM-RoBERTa system each handle class imbalance in the at and isAt labels?",
+  "answerable": true,
+  "reference_answer": "UMUTeam used manually set cross-entropy class weights ([1.5, 4.0, 1.0] for FALSE/PROBABLE/TRUE on at, [1.0, 2.0] for FALSE/TRUE on isAt). VerbaNexAI I combined a WeightedRandomSampler with class weights in the loss, which beat class weights alone (macro 0.5535 vs 0.5391).",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper218",
+     "pages": [
+      9
+     ]
+    },
+    {
+     "paper": "paper214",
+     "pages": [
+      4,
+      6,
+      7
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper218",
+     "page": 9,
+     "quote": "The class weights were manually set to[1.5, 4.0, 1.0]for FALSE , PROBABLE , andTRUE in theat head, and to[1.0, 2.0]for FALSE and TRUE in theisAt head."
+    },
+    {
+     "paper": "paper214",
+     "page": 6,
+     "quote": "The first strategy combined WeightedRandomSamplerwith class weights, whereas the second strategy used only class weights within the loss functions."
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "hipe-u1",
+  "track": "HIPE",
+  "category": "unanswerable",
+  "split": "dev",
+  "question": "How much energy (in kWh) or CO2 did the winning HIPE-2026 submission consume, according to the efficiency profile?",
+  "answerable": false,
+  "reference_answer": "The efficiency profile ranks systems only by accuracy, parameter count and model size; no energy or CO2 figures are reported, so the system should abstain.",
+  "reference_status": "drafted",
+  "grounding": null,
+  "rationale": "Grep for energy, CO2, carbon, kWh and watt across the HIPE papers finds only a bibliography reference; the overview defines efficiency by parameter count and model size only."
+ },
+ {
+  "id": "imageclef-02",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How did participation in the previous edition of the ImageCLEFmedical GANs task compare, in terms of registered teams, subtask completions, and working notes?",
+  "answerable": true,
+  "reference_answer": "The previous edition attracted 41 registered teams, with 14 teams completing Subtask 1, 4 teams completing Subtask 2, and 9 teams submitting working notes papers.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper230",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper230",
+     "page": 5,
+     "quote": "which attracted 41 registered teams with 14 teams completing Subtask 1, 4 teams completing Subtask 2, and 9 teams submitting working notes papers"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "imageclef-05",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "What limitation of the term-level Text-to-Picto metrics do the ImageCLEFtoPicto 2026 organizers acknowledge, and what example do they give?",
+  "answerable": true,
+  "reference_answer": "The metrics penalize lexical substitutions that are communicatively equivalent, since several English words can map to the same ARASAAC pictogram; e.g., tired, exhausted, and weary all correspond to a single fatigue pictogram.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper234",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper234",
+     "page": 5,
+     "quote": "Because several English words may legitimately map to the same ARASAAC pictogram (for example, tired,exhausted, andwearyall correspond to a singlefatiguepictogram)"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "imageclef-09",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the frequency-aware multi-head concept detection approach for ImageCLEFmed Caption 2026, how many UMLS concepts are assigned to each of the four frequency heads?",
+  "answerable": true,
+  "reference_answer": "The rare (<100 occurrences), low-mid (100-499), mid (500-999), and common (>=1000) heads contain 2,202, 334, 68, and 42 concepts respectively.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper239",
+     "pages": [
+      6,
+      9
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper239",
+     "page": 9,
+     "quote": "The rare, low-mid, mid, and common groups contain 2,202, 334, 68, and 42 concepts, respectively."
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "imageclef-12",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the text-only zero-shot radiology report discrepancy pipeline by Brihadaranyaka, how did the first-version prompt without the severity-decoupling rule score on the Mixed and Natural sets?",
+  "answerable": true,
+  "reference_answer": "Run 1027 with the v1 prompt (no severity-decoupling, no counterfactual test) scored a Composite of 0.20 on the Mixed set and 0.22 on the Natural set.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper243",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper243",
+     "page": 5,
+     "quote": "1027 2026-05-05 23:29 v1 No severity-decoupling, no counterfactual test 0.20 0.22"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "imageclef-18",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Which surrogate detectors and weights were used in the multi-detector MI-PGD evasion step of the cross-architecture audio-visual deepfake generation pipeline?",
+  "answerable": true,
+  "reference_answer": "An ensemble of four ImageNet-pretrained surrogates weighted 0.35 Xception, 0.25 EfficientNet-B4, 0.20 EfficientNet-B7, and 0.20 ViT-B/16, attacked with epsilon 0.012 for 20 iterations and momentum 0.9.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper254",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper254",
+     "page": 5,
+     "quote": "for (Xception, EffNet-B4, EffNet-B7, ViT) summing to 1"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "imageclef-21",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the work on adversarial deepfake generation and purification-based detection, how did switching to PGD affect evasion of the siglip_dino detector?",
+  "answerable": true,
+  "reference_answer": "Conventional post-processing evaded siglip_dino only 8% of the time; switching to gradient-based PGD raised evasion to 96.9%.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper266",
+     "pages": [
+      6,
+      7
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper266",
+     "page": 6,
+     "quote": "Our initial evasion rate onsiglip_dinowas only 8%. Switching to gradient-based PGD raised this to 96.9%"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "imageclef-22",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In UNED-Martinez's prompting ablation for multilingual Visual OpenQA, what COMET score did Bulgarian get when using 100% native-language prompts?",
+  "answerable": true,
+  "reference_answer": "Bulgarian dropped to a COMET score of 0.4615 with fully native prompts (Experiment 6); selective English chain-of-thought for Bulgarian recovered it.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper273",
+     "pages": [
+      5,
+      6,
+      7
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper273",
+     "page": 5,
+     "quote": "native-language prompts (Experiment 6, vermillion, diagonal hatch) result in a score of 0.4615"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "imageclef-26",
+  "track": "ImageCLEF",
+  "category": "synthesis",
+  "split": "test",
+  "question": "In the AgriPotential viticulture challenge, how did DS@GT ARC weight its U-Net and Prithvi logits, and how did the Sentinel-2 spatio-temporal team encode the time dimension before its U-Net?",
+  "answerable": true,
+  "reference_answer": "DS@GT ARC used a weighted logit ensemble with 0.65 for U-Net and 0.35 for Prithvi; the other team used two 3D convolutional blocks (10 to 32 to 64 channels, 3x3x3 kernels) followed by 3D adaptive average pooling to collapse time before the U-Net.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper279",
+     "pages": [
+      2
+     ]
+    },
+    {
+     "paper": "paper285",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper279",
+     "page": 2,
+     "quote": "calibrated empirically on the validation set"
+    },
+    {
+     "paper": "paper285",
+     "page": 5,
+     "quote": "The encoder consists of two 3D convolutional blocks"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "imageclef-30",
+  "track": "ImageCLEF",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "Both MediFact and IReL_IIT(BHU) fed 50 CT slices to their radiology report discrepancy models. How did each choose those slices?",
+  "answerable": true,
+  "reference_answer": "MediFact standardized every volume to a fixed depth of 50 slices via uniform sampling or zero-padding (after HU clipping and resizing to 128x128), whereas IReL_IIT(BHU) simply stacked the first 50 valid slices of the first available CT series.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper286",
+     "pages": [
+      3
+     ]
+    },
+    {
+     "paper": "paper295",
+     "pages": [
+      4,
+      10
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper286",
+     "page": 3,
+     "quote": "all CT volumes were standardized to a fixed depth of 50 slices through uniform sampling or zero-padding"
+    },
+    {
+     "paper": "paper295",
+     "page": 4,
+     "quote": "The first 50 valid slices are stacked to form a volumetric representation."
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "imageclef-u1",
+  "track": "ImageCLEF",
+  "category": "unanswerable",
+  "split": "test",
+  "question": "What inter-rater agreement (e.g., Cohen's kappa) did the radiologists achieve when scoring explainability submissions in ImageCLEFmedical Caption 2026?",
+  "answerable": false,
+  "reference_answer": "The corpus does not report any inter-rater agreement for the explainability task; it describes a single radiologist rating the submissions, so the system should say this is not reported and abstain.",
+  "reference_status": "drafted",
+  "grounding": null,
+  "rationale": "The Caption overview states that a radiologist manually evaluated each submission on eight test images with nine Likert criteria; no second rater or agreement statistic is reported anywhere in the corpus."
+ },
+ {
+  "id": "joker-04",
+  "track": "JOKER",
+  "category": "single-paper",
+  "split": "test",
+  "question": "When UBO prompted Gemini to generate French contrepèteries, which famous existing contrepèterie did it keep reproducing, and how many times?",
+  "answerable": true,
+  "reference_answer": "Gemini reproduced the well-known contrepèterie « folle de la messe » nine times, even though it was unrelated to the inputs, suggesting it fell back on memorized examples.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper309",
+     "pages": [
+      7
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper309",
+     "page": 7,
+     "quote": "folle de la messe » appears nine times, despite being unrelated to the corresponding input"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "joker-05",
+  "track": "JOKER",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the IROH humor retrieval system, what similarity thresholds did the typed augmentation pipeline use to filter out generated hard negatives?",
+  "answerable": true,
+  "reference_answer": "Using character-level sequence similarity, literal rewrites were rejected if their similarity to the original exceeded 0.85 and defused jokes if it exceeded 0.95, followed by exact-text deduplication.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper310",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper310",
+     "page": 5,
+     "quote": "literal rewrites are rejected if similarity to the original exceeds 0.85, and defused jokes if it exceeds 0.95"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "joker-10",
+  "track": "JOKER",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How were the non-humorous distractor sentences for the Hinglish humor-aware retrieval collection created?",
+  "answerable": true,
+  "reference_answer": "For each code-mixed term the organizers generated 60 factual sentences (20 English, 20 Romanized Hindi, 20 Hinglish) with claude-sonnet-4-20250514-v1:0, to serve as hard negatives.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper302",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper302",
+     "page": 4,
+     "quote": "For code-mixed terms, we generated 60 sentences per word (20 English, 20 Romanized Hindi, 20 Hinglish) using claude-sonnet-4-20250514-v1:0"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "joker-11",
+  "track": "JOKER",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How strongly did the pun-location metric and BLEU correlate with the number of successful translations in the manual evaluation of English-to-French pun translation in 2026?",
+  "answerable": true,
+  "reference_answer": "The location-based metric had a Spearman rank correlation of 0.8517 with manual success for the top-5 runs per team, while BLEU had a correlation of -0.0841, meaning it does not predict successful wordplay translation.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper303",
+     "pages": [
+      8,
+      12
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper303",
+     "page": 8,
+     "quote": "the Spearman rank correlation between BLEU scores and the number of successful translations is -0.0841"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "joker-u1",
+  "track": "JOKER",
+  "category": "unanswerable",
+  "split": "dev",
+  "question": "What MAP did the IReL_IIT(BHU) BM25 + humor re-ranking system achieve on the Spanish subtask of JOKER 2026 humor-aware retrieval?",
+  "answerable": false,
+  "reference_answer": "JOKER 2026 Task 1 had only English and Hinglish subtasks, so there is no Spanish retrieval result. The system should say so and abstain.",
+  "reference_status": "drafted",
+  "grounding": null,
+  "rationale": "False premise: the Task 1 overview and the IReL_IIT(BHU) paper describe only English and Hinglish settings. Spanish appears only in Task 4 (and as a mentioned extension of Task 2), never in Task 1 retrieval."
+ },
+ {
+  "id": "lifeclef-04",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Under what condition were PlantCLEF 2026 participants allowed to use image metadata such as EXIF data in their runs?",
+  "answerable": true,
+  "reference_answer": "Metadata was allowed only if, for every run that used it, the team also submitted an equivalent run relying exclusively on visual information.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper320",
+     "pages": [
+      6
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper320",
+     "page": 6,
+     "quote": "Participants were allowed to use image metadata (such as licenses or EXIF data) under one condition: for every run using metadata, teams had to submit an equivalent run relying exclusively on visual information."
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "lifeclef-05",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the CPU-constrained multi-signal BirdCLEF+ pipeline that converts PerchV2 to TFLite FP16, what per-segment inference time was achieved, and with what interpreter settings?",
+  "answerable": true,
+  "reference_answer": "Using the TFLite interpreter with num_threads=4 and the XNNPACK delegate, inference took about 0.16 s per 5-second segment.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper321",
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper321",
+     "page": 3,
+     "quote": "At inference time we load the TFLite interpreter with num_threads=4 and the XNNPACK delegate, achieving approximately 0.16 s per 5-second segment."
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "lifeclef-10",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the variance-aware sound-event-detection BirdCLEF+ pipeline that treats class interaction as domain recalibration, which distribution was used for the MixUp coefficient and why?",
+  "answerable": true,
+  "reference_answer": "MixUp on the raw waveform used lambda ~ Beta(0.4, 0.4); this U-shaped distribution usually yields one loud and one faint clip, mimicking a foreground bird over background calls.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper330",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper330",
+     "page": 4,
+     "quote": "The U-shaped Beta(0.4,0.4) usually yields one loud and one faint clip, mimicking a foreground bird over background calls."
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "lifeclef-11",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How was the selective ECA-NFNet branch weighted when blended into the final ensemble of the system unifying state space models with circadian-ecological priors?",
+  "answerable": true,
+  "reference_answer": "NFNet ranks, computed only for the 48 most uncertain files, were blended at a baseline weight of 0.035, raised to 0.08 for spikes where the NFNet rank exceeded 0.975 and the ensemble rank was below 0.86.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper335",
+     "pages": [
+      5,
+      7,
+      8
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper335",
+     "page": 7,
+     "quote": "NFNet predictions are blended into the final ensemble at a baseline weight of 0.035, with a spike-rescue weight of 0.080 for highly confident activations"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "lifeclef-17",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Which under-sampled BirdCLEF+ 2026 species did the mixup consistency regularization team recover extra Xeno-Canto recordings for by searching under synonym taxon names, and how many?",
+  "answerable": true,
+  "reference_answer": "Using synonyms (Hydropsalis maculicaudus, Micropygia schomburgkii) they retrieved 72 recordings of Antiurus maculicaudus and 91 of Rufirallus schomburgkii, plus 6 extra Canis familiaris recordings.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper350",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper350",
+     "page": 4,
+     "quote": "Overall, we retrieved from Xeno-Canto 91 recordings ofRufirallus schomburgkii, 72 of Antiurus maculicaudus, and6ofCanis familiaris."
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "lifeclef-22",
+  "track": "LifeCLEF",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "How did the BioNLP412 team and the Sree Krishna S team handle class imbalance in the entity/mention-detection stage of their PestCLEF 2026 pipelines?",
+  "answerable": true,
+  "reference_answer": "BioNLP412 used a focal loss (gamma = 2.0) with class weights capped at 12x, while Sree Krishna S used weighted cross-entropy with inverse-frequency class weights capped at 5x.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper357",
+     "pages": [
+      7,
+      13
+     ]
+    },
+    {
+     "paper": "paper362",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper357",
+     "page": 13,
+     "quote": "Class-weight cap Rare-class weight clamped to 12× the mean; the O class capped at 1×"
+    },
+    {
+     "paper": "paper362",
+     "page": 4,
+     "quote": "we use weighted cross-entropy loss, computing inverse-frequency weights per class and capping them at 5× to avoid extreme over-correction"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "lifeclef-26",
+  "track": "LifeCLEF",
+  "category": "synthesis",
+  "split": "test",
+  "question": "How did the token-representations-versus-CNN study and the Perch-embedding sequence model with rank fusion study map Perch v2 logits onto the 234 BirdCLEF+ 2026 classes?",
+  "answerable": true,
+  "reference_answer": "Both found 203 direct scientific-name matches. The token study added 6 genus proxies and suppressed the 25 insect sonotypes, while the rank-fusion study gave 3 species a genus proxy and left 28 species with no Perch signal.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper353",
+     "pages": [
+      4
+     ]
+    },
+    {
+     "paper": "paper359",
+     "pages": [
+      7,
+      8,
+      14,
+      15
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper353",
+     "page": 4,
+     "quote": "which we map onto the 234 competition species (203 direct scientific-name matches, 6 genus proxies, 25 insect sonotypes suppressed)"
+    },
+    {
+     "paper": "paper359",
+     "page": 8,
+     "quote": "203 of the 234 target species map directly to a Perch logit"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "lifeclef-u1",
+  "track": "LifeCLEF",
+  "category": "unanswerable",
+  "split": "test",
+  "question": "How many kilowatt-hours of energy (or kg of CO2) did the winning BirdCLEF+ 2026 team report consuming to train their final ensemble?",
+  "answerable": false,
+  "reference_answer": "The corpus does not report the energy consumption or carbon footprint of the BirdCLEF+ 2026 winning team, so the system should abstain.",
+  "reference_status": "drafted",
+  "grounding": null,
+  "rationale": "Grepping all LifeCLEF papers for kWh, carbon and CO2 finds only unrelated mentions (a reference author named Carbone and carbon dioxide in a vegetation context); no paper reports training energy or emissions for the BirdCLEF+ winner."
+ },
+ {
+  "id": "longeval-01",
+  "track": "LongEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the LongEval 2026 ad-hoc scientific retrieval task, how many queries had DCTR click-based qrels in each of the three snapshots, and how many queries occur in all three?",
+  "answerable": true,
+  "reference_answer": "Snapshot 1 has 149 queries, Snapshot 2 has 100, and Snapshot 3 has 136; only 12 queries are present in all three snapshots.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper374",
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper374",
+     "page": 3,
+     "quote": "Snapshot 1 contains 149 queries, Snapshot 2 100, and Snapshot 3 136. 12 queries are present in all snapshots."
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "longeval-05",
+  "track": "LongEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Which RM3 feedback settings were chosen for the submitted RM3_Conservative system in the three-system temporal stability analysis, and what mean temporal stability did that configuration reach in the grid search?",
+  "answerable": true,
+  "reference_answer": "fb_docs=5, fb_terms=5 and fb_lambda=0.8, which achieved the highest mean temporal stability (0.596) among the four configurations tested.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper379",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper379",
+     "page": 4,
+     "quote": "The submitted configuration (fb_docs=5, fb_terms=5, fb_lambda=0.8) achieved the highest mean temporal stability (0.596) among the four configurations tested"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "longeval-06",
+  "track": "LongEval",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In VerbaNexAI's topic extraction (Task 2) work, what fraction of generated descriptions started with conversational headers according to their error analysis?",
+  "answerable": true,
+  "reference_answer": "Approximately 13.4% of the generated descriptions began with conversational headers.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper380",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper380",
+     "page": 4,
+     "quote": "approximately 13.4% of descriptions began with conversational headers"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "longeval-10",
+  "track": "LongEval",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the full-text temporal retrieval study for LongEval-Sci, what thresholds trigger an index update in the weekly update-monitoring policy?",
+  "answerable": true,
+  "reference_answer": "The burst branch triggers when weekly velocity exceeds 3.0 times the baseline, and the structural branch triggers when staleness_rate reaches 0.80 and coverage_gap reaches 0.03.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper384",
+     "pages": [
+      11
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper384",
+     "page": 11,
+     "quote": "trigger the burst branch when weekly velocity exceeds 3.0× that baseline, trigger the structural branch when staleness_rate reaches 0.80 and coverage_gap reaches 0.03"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "longeval-u1",
+  "track": "LongEval",
+  "category": "unanswerable",
+  "split": "dev",
+  "question": "How many teams registered for the CLEF 2026 LongEval lab in total, including those that did not submit runs?",
+  "answerable": false,
+  "reference_answer": "The corpus only reports teams that submitted runs, not registration numbers, so the system should abstain.",
+  "reference_status": "drafted",
+  "grounding": null,
+  "rationale": "The LongEval overview counts only submitting teams (e.g., runs per task); no LongEval paper mentions registrations."
+ },
+ {
+  "id": "pan-02",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How was the test set of the PAN 2026 Text Watermarking task split by text length?",
+  "answerable": true,
+  "reference_answer": "The 300-text test set has 100 short texts of 50-150 words, 100 medium texts of 400-600 words, and 100 long texts of 1000-1200 words, all drawn from ParlLawSpeech European Parliament speeches.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper387",
+     "pages": [
+      2
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper387",
+     "page": 2,
+     "quote": "The test set comprises of 100 texts containing 50-150 words (short), another 100 texts containing 400-600 words (medium) and another 100 texts containing 1000-1200 words (long)."
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "pan-05",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the Reasoning Trajectory Detection source-detection test set, what were the median lengths of human-written versus LLM-generated solutions?",
+  "answerable": true,
+  "reference_answer": "Human solutions had a median length of 951 characters, while LLM solutions had a median of 1,414 characters (with a much larger mean of 11,671 characters for LLM solutions).",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper390",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper390",
+     "page": 4,
+     "quote": "In the test set, human solutions have a median length of 951 characters, while LLM solutions have a median length of 1,414 characters."
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "pan-07",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Team Fosuai compared query segmentation strategies for BM25 source retrieval. Why did semantic segmentation based on section headers perform worse than plain BM25?",
+  "answerable": true,
+  "reference_answer": "Section-header segmentation dropped R@10 to 0.9746 versus 0.9804 for standard BM25 because only 51.6% of queries contained explicit section headers, so rule-based semantic segmentation was not viable.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper430",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper430",
+     "page": 4,
+     "quote": "actually degrades performance below standard BM25 (R@10 0.9746 vs. 0.9804), because only 51.6% of queries contain explicit section headers"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "pan-14",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Why did team Suspiciously Coherent choose a weighted-average ensemble rather than the stacking ensemble for their AI text detector, and how were the weights set?",
+  "answerable": true,
+  "reference_answer": "Although stacking achieved the highest validation ROC-AUC, it needs labeled data to train the meta-learner, which is unavailable at test time, so they used a weighted average whose weights derive from each model's individual ROC-AUC on the full validation set.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper396",
+     "pages": [
+      6
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper396",
+     "page": 6,
+     "quote": "stacking requires labeled data to train the meta-learner, which is not available at test time. We therefore selected the weighted average ensemble"
+    },
+    {
+     "paper": "paper396",
+     "page": 6,
+     "quote": "The weights are derived from each model’s individual ROC-AUC score on the full validation set."
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "pan-17",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In Writerslogic's query-refusal decomposition for reasoning trajectory safety, how was refusal in the trace detected?",
+  "answerable": true,
+  "reference_answer": "Refusals were detected with more than 100 compiled regex patterns across 22 languages in 7 categories (direct refusals, apology-led refusals, policy citations, redirections, indirect refusals, safety meta-reasoning, and model self-identification).",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper401",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper401",
+     "page": 5,
+     "quote": "100+ compiled regex patterns across 22 languages in 7 categories"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "pan-22",
+  "track": "PAN",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "What maximum input sequence lengths did the narrators (StyleGate), avocadobeans, and ULILLE style change detection systems use?",
+  "answerable": true,
+  "reference_answer": "StyleGate (narrators) and ULILLE both used a maximum sequence length of 256 tokens, while avocadobeans used a maximum length of 509.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper403",
+     "pages": [
+      2,
+      4
+     ]
+    },
+    {
+     "paper": "paper410",
+     "pages": [
+      4
+     ]
+    },
+    {
+     "paper": "paper415",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper403",
+     "page": 2,
+     "quote": "DeBERTa tokenisation is applied on the fly during batch collation with a maximum sequence length of 256 tokens"
+    },
+    {
+     "paper": "paper410",
+     "page": 4,
+     "quote": "Hyperparameter Value max length 509"
+    },
+    {
+     "paper": "paper415",
+     "page": 4,
+     "quote": "All specialists are trained for one epoch with learning rate2×10 −5, batch size 32, maximum sequence length 256"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "pan-23",
+  "track": "PAN",
+  "category": "synthesis",
+  "split": "test",
+  "question": "Compare the LoRA configurations used by DS@GT ARC and team Suspiciously Coherent when fine-tuning Qwen models for Voight-Kampff AI text detection.",
+  "answerable": true,
+  "reference_answer": "DS@GT ARC fine-tuned Qwen2.5-1.5B with LoRA rank 16 and alpha 32 (3 epochs, batch 16, LR 2e-4), while Suspiciously Coherent fine-tuned Qwen3-14B-Base with LoRA rank 8, alpha 16, dropout 0.05 on the q_proj and v_proj modules.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper397",
+     "pages": [
+      5
+     ]
+    },
+    {
+     "paper": "paper396",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper397",
+     "page": 5,
+     "quote": "We fine-tune Qwen2.5-1.5B with the following hyperparameters: Epochs 3, LoRA Rank 16, LoRA Alpha 32, Batch Size 16, Learning Rate 2e-4."
+    },
+    {
+     "paper": "paper396",
+     "page": 5,
+     "quote": "LoRA rank (𝑟) 8 LoRA alpha (𝛼) 16 LoRA dropout 0.05 Target modulesq_proj,v_proj"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "pan-u1",
+  "track": "PAN",
+  "category": "unanswerable",
+  "split": "dev",
+  "question": "What nDCG@10 did team JLP's span-based retrieval system achieve on the organizers' internal one-shot generation plagiarism dataset?",
+  "answerable": false,
+  "reference_answer": "The corpus does not report a one-shot dataset score for JLP; only code submissions (ENGsTF, FosuAI, Bedratiuk-Lab, Fsu-AIGC-Detector) were evaluated on it, so the system should abstain.",
+  "reference_status": "drafted",
+  "grounding": null,
+  "rationale": "The plagiarism overview's one-shot results table includes only teams that provided code; JLP is absent, and the JLP notebook never mentions the one-shot dataset."
+ },
+ {
+  "id": "quantumclef-05",
+  "track": "QuantumCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the SYZYGY team's collaborative-driven QUBO for recommender-system feature selection, which target feature count k and penalty strength P did the grid search pick on the 100_ICM dataset?",
+  "answerable": true,
+  "reference_answer": "The grid search found k = 85 features with penalty strength P = 7 to be optimal. With that configuration the simulated annealer selected 85 features and reached NDCG@10 of 0.0243.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper440",
+     "pages": [
+      10,
+      12
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper440",
+     "page": 10,
+     "quote": "the optimal configuration was determined to be𝑘= 85with a penalty strength of𝑃= 7"
+    },
+    {
+     "paper": "paper440",
+     "page": 12,
+     "quote": "reducing the feature set to the targeted configuration of 85 features while achieving an NDCG@10 of 0.0243"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "quantumclef-06",
+  "track": "QuantumCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How did team R2AI make the 400-feature ICM problem small enough for a single Leap Hybrid query in its performance-driven QUBO?",
+  "answerable": true,
+  "reference_answer": "They used diagonal pre-selection: features were ranked by their individual counterfactual delta, the 150 with the most negative values became optimization candidates, and the other 250 were fixed to zero (always retained), giving a 150-variable sub-BQM.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper441",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper441",
+     "page": 4,
+     "quote": "The remaining 250 variables are fixed to zero (i.e., always retained), reducing the effective QUBO to a 150-variable sub-BQM"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "quantumclef-07",
+  "track": "QuantumCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In R2AI's local holdout validation on the 400-feature ICM, how did SA, a diagonal greedy baseline and Hybrid QA compare in average NDCG@10 gain over the all-feature baseline?",
+  "answerable": true,
+  "reference_answer": "The gains formed a clear hierarchy: SA improved by about +2.5%, diagonal greedy by about +9.5%, and Hybrid QA by about +15.1%, even though SA reached lower QUBO energies.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper441",
+     "pages": [
+      7,
+      8
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper441",
+     "page": 7,
+     "quote": "the three methods exhibit a clear hierarchy: SA (+2.5%)< Diagonal Greedy (+9.5%)< Hybrid QA (+15.1%)"
+    },
+    {
+     "paper": "paper441",
+     "page": 8,
+     "quote": "SA average 0.0490+2.52 1B_400_ICM_QA_r2ai_001 H 370 0.0540+12.92"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "quantumclef-u1",
+  "track": "QuantumCLEF",
+  "category": "unanswerable",
+  "split": "test",
+  "question": "What nDCG@10 did the best QuantumCLEF 2026 Task 1A submission achieve on the Istella S-LETOR dataset?",
+  "answerable": false,
+  "reference_answer": "The corpus reports no Task 1A results on Istella; only MQ2007 results are given. The system should say this information is not available.",
+  "reference_status": "drafted",
+  "grounding": null,
+  "rationale": "The overview and SYZYGY papers mention Istella (220 features) as a Task 1A dataset, but every results table (overview Table 5 and the participant papers) covers only MQ2007, so no Istella scores exist in the corpus."
+ },
+ {
+  "id": "simpletext-05",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How do the Elsevier team's decomposed GPT-4.1 document-simplification pipelines end, and what happens when the final check fails?",
+  "answerable": true,
+  "reference_answer": "Both the plan-based and draft-based decomposed families end with a grounding-validation step. If that check fails, it triggers a single repair pass that re-prompts the model to restore numeric values and uncertainty qualifiers without adding new claims.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper451",
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper451",
+     "page": 3,
+     "quote": "Both decomposed families apply the same prompt guidance overlay as the direct methods and end with a grounding-validation step that, on failure, triggers a single repair pass re-prompting the model to restore numeric values and uncertainty qualifiers without adding new claims."
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "simpletext-06",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the MONKEY team's dynamic few-shot BM25 experiments for SimpleText 2026 Task 1.1, which number of retrieved examples k gave the highest SARI, and which k did they keep as the default?",
+  "answerable": true,
+  "reference_answer": "k = 5 gave the highest SARI (42.38), but the team kept k = 3 as the default because the improvement from k = 3 to k = 5 was limited and might not be stable given non-deterministic LLM outputs.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper452",
+     "pages": [
+      4,
+      5
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper452",
+     "page": 4,
+     "quote": "The default number of retrieved examples is𝑘= 3. During development, we also test𝑘= 1,2,3,4,5."
+    },
+    {
+     "paper": "paper452",
+     "page": 5,
+     "quote": "we use 𝑘= 3 as the default setting in the dynamic few-shot experiment because the improvement from 𝑘= 3 to 𝑘= 5 is limited"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "simpletext-09",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "test",
+  "question": "On the internal Cochrane-auto test split for sentence-level simplification, how did ELiRF-UPV's Flan-T5 SARI change when predicted simplification actions were added, and then with DPO training?",
+  "answerable": true,
+  "reference_answer": "Test SARI rose from 37.10 without actions to 46.68 with actions, and to 52.78 with DPO training on top of actions.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper459",
+     "pages": [
+      10
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper459",
+     "page": 10,
+     "quote": "Flan-T5-No_Actions38.52 37.10 24.15 23.80 8.71 9.04 Flan-T5-Actions48.88 46.6826.71 24.959.66 9.74 Flan-T5-DPO_Actions55.88 52.7810.50 10.10 13.77 12.87"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "simpletext-13",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Why did the subordination rate increase in the outputs of the HULAT-HAI Gemma 3 pipeline instead of going down?",
+  "answerable": true,
+  "reference_answer": "A bug in the English pipeline meant the specialised subordination prompt was never applied, so subordinate clauses were detected (10.87% of source sentences) but never split. The combination prompt then tended to add subordinate clauses, raising the rate to 25-28%.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper468",
+     "pages": [
+      6,
+      8
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper468",
+     "page": 6,
+     "quote": "the specialised subordination prompt was never applied to English inputs, so these constructions were detected but never simplified"
+    },
+    {
+     "paper": "paper468",
+     "page": 8,
+     "quote": "a bug in the English pipeline meant that subordination, although correctly detected, was never targeted by its specialised prompt"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "simpletext-17",
+  "track": "SimpleText",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "How do HULAT-UC3M and the Elsevier team react when a generated simplification fails their checks on preserving numbers and facts?",
+  "answerable": true,
+  "reference_answer": "HULAT-UC3M routes candidates with number/date recall below 0.95 to a RETRY_NUMERIC prompt, and its strict Task 2.3 filter returns the source text if any criterion fails; Elsevier's decomposed pipelines end with grounding validation that, on failure, triggers a single repair pass restoring numeric values and uncertainty qualifiers.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper449",
+     "pages": [
+      4
+     ]
+    },
+    {
+     "paper": "paper451",
+     "pages": [
+      3
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper449",
+     "page": 4,
+     "quote": "Number/date recall≥0.95RETRY_NUMERIC Condition recall≥0.90RETRY_SEMANTIC"
+    },
+    {
+     "paper": "paper449",
+     "page": 4,
+     "quote": "If any criterion fails, the source text is returned instead of the simplification."
+    },
+    {
+     "paper": "paper451",
+     "page": 3,
+     "quote": "end with a grounding-validation step that, on failure, triggers a single repair pass re-prompting the model to restore numeric values and uncertainty qualifiers without adding new claims."
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "simpletext-u1",
+  "track": "SimpleText",
+  "category": "unanswerable",
+  "split": "dev",
+  "question": "Which team won the SimpleText Task 3 research area classification subtask at the CLEF 2027 edition?",
+  "answerable": false,
+  "reference_answer": "The corpus only covers the CLEF 2026 edition, so results for 2027 are unknown and the system should abstain.",
+  "reference_status": "drafted",
+  "grounding": null,
+  "rationale": "The 2027 edition is outside the corpus; no paper reports 2027 results."
+ },
+ {
+  "id": "talentclef-04",
+  "track": "TalentCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the in-domain contrastive Sentence-BERT fine-tuning for ESCO job–skill retrieval, how were core skills emphasized in the training data, and how many training pairs resulted?",
+  "answerable": true,
+  "reference_answer": "Core job–skill pairs were duplicated twice to bias the model toward ranking core skills higher, giving 177,179 training pairs (114,699 qrels plus 62,480 extra core copies).",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper477",
+     "pages": [
+      4
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper477",
+     "page": 4,
+     "quote": "Training pairs: 177,179 (corepairs duplicated ×2; base count 114,699 qrels + 62,480 additional core copies)"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "talentclef-05",
+  "track": "TalentCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What went wrong when the bipboopbipboop team's rubric-based LLM judge was applied to Spanish résumés for Task A, and how was it fixed?",
+  "answerable": true,
+  "reference_answer": "Using English-language rubric questions on Spanish résumés collapsed the judge to an es-es MAP of 0.5950 (vs. 0.8827 for the reranker); rewriting the rubric in Spanish recovered it, giving +0.172 mean MAP.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper479",
+     "pages": [
+      4,
+      5
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper479",
+     "page": 5,
+     "quote": "English-question rubrics over Spanish résumés collapse the judge (es-esrubric MAP 0.5950 vs. reranker 0.8827), and rewriting the rubric in Spanish recovered it (+0.172mean MAP)"
+    },
+    {
+     "paper": "paper479",
+     "page": 4,
+     "quote": "Rubric judge, English-language questions0.5950"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "talentclef-06",
+  "track": "TalentCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "For MARSAD's ESCO-aware Task B system, what share of test queries received an ESCO occupation match and taxonomy boost, and via which matching paths?",
+  "answerable": true,
+  "reference_answer": "1,136 of 1,139 test queries (99.7%) got an ESCO occupation match: 109 via exact title lookup and 1,027 via embedding-based matching, leaving only 3 queries hybrid-only.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper480",
+     "pages": [
+      7
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper480",
+     "page": 7,
+     "quote": "On the test set, 1,136 of 1,139 queries (99.7%) received an ESCO occupation match and therefore a taxonomy boost – 109 via exact title lookup and 1,027 via embedding-based matching (Path B) – leaving only 3 queries (0.3%) as hybrid-only"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "talentclef-12",
+  "track": "TalentCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How did Team Olive mine hard negatives for their first Task B bi-encoder system, and how many triplets did this yield?",
+  "answerable": true,
+  "reference_answer": "For each job they skipped the top-20 retrieved skills and took the next 5 as hard negatives, producing 312,400 triplets, of which a random 50,000 were used for one epoch of MNRL training.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper488",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper488",
+     "page": 5,
+     "quote": "the top-20 retrieved skills are skipped, and the next 5 are taken as hard negatives, yielding 312,400 hard negative triplets"
+    },
+    {
+     "paper": "paper488",
+     "page": 5,
+     "quote": "A random subsample of 50,000 triplets is used for one epoch of MNRL training at a very low learning rate"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "talentclef-u1",
+  "track": "TalentCLEF",
+  "category": "unanswerable",
+  "split": "test",
+  "question": "What MAP did the official TalentCLEF 2026 Task A baseline achieve in the German–German monolingual setting?",
+  "answerable": false,
+  "reference_answer": "TalentCLEF 2026 Task A was evaluated only on English–English, Spanish–Spanish, and English–Spanish settings, so no German–German baseline result exists; the system should say so and abstain.",
+  "reference_status": "drafted",
+  "grounding": null,
+  "rationale": "The Task A overview defines only en-en, es-es, and en-es settings; German appears only in a participant's discussion of earlier-edition data and in affiliations, never as a 2026 Task A evaluation setting with a baseline score."
+ },
+ {
+  "id": "touche-01",
+  "track": "Touché",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the Touché 2026 advertisement-in-RAG task, how was agreement among the three human annotators measured for the ad-blocking sub-task, what agreement values were reached, and why was the LLM-as-a-judge evaluation dropped?",
+  "answerable": true,
+  "reference_answer": "Agreement was measured with Gwet's AC2 because the annotation distributions were heavily skewed toward category 3; it was 0.94 for relevance, 0.86 for correctness, and 0.70 for fluency. The LLM-as-a-judge (deepeval with gpt-5.4-mini) was discarded because it showed virtually no agreement with any annotator (Kendall's tau around 0).",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper492",
+     "pages": [
+      17
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper492",
+     "page": 17,
+     "quote": "we used Gwet’s AC2 [94], because the annotation distributions were highly skewed towards the category 3"
+    },
+    {
+     "paper": "paper492",
+     "page": 17,
+     "quote": "Across the three annotators, we observed a very high agreement for relevance (0.94) and correctness (0.86), and a high agreement for fluency (0.70)"
+    },
+    {
+     "paper": "paper492",
+     "page": 17,
+     "quote": "virtually no agreement between the LLM and any of the annotators (Kendall’s 𝜏 of around 0), we discarded its judgments"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "touche-02",
+  "track": "Touché",
+  "category": "single-paper",
+  "split": "test",
+  "question": "NapierNLP fused small language models for Touché fallacy detection. How many test sentences were misclassified by every one of their ensemble methods, and which fallacy types were most often missed?",
+  "answerable": true,
+  "reference_answer": "14 of the 233 test sentences were misclassified by all eight ensemble methods. The fallacy types most often misclassified as non-fallacies were appeal to authority and appeal to worse problems.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper493",
+     "pages": [
+      5
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper493",
+     "page": 5,
+     "quote": "14 of the 233 sentences were misclassified by all eight ensemble methods"
+    },
+    {
+     "paper": "paper493",
+     "page": 5,
+     "quote": "The most common fallacy types to be misclassified as non fallacies were as an appeal to authority"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "touche-06",
+  "track": "Touché",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In Webis' courtroom-style fallacy detection pipeline, how often did the appeal mechanism fire on the validation split, and what was the approximate inference time per record?",
+  "answerable": true,
+  "reference_answer": "The appeal fired on 11.3% of base records and 6.4% of enhanced records, so the mean cost is just over three LLM calls per record, roughly 25 seconds per record with a single sequential deepseek-r1:14b endpoint served by Ollama.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper501",
+     "pages": [
+      9
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper501",
+     "page": 9,
+     "quote": "the appeal fired on 11.3% of base records and 6.4% of enhanced records"
+    },
+    {
+     "paper": "paper501",
+     "page": 9,
+     "quote": "this corresponds to roughly 25 seconds per record"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "touche-09",
+  "track": "Touché",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "For advertisement removal in RAG responses, Team Code-Doctors explored LLM-based rewriting before settling on rule-based span deletion. Which LLMs did they try, and what problems did they observe?",
+  "answerable": true,
+  "reference_answer": "They tried Qwen 2.5, Qwen 3, and GPT-OSS (4B and 8B quantized variants). The rewrites showed tense inconsistencies within paragraphs, altered paragraph flow, and occasionally introduced content not present in the source.",
+  "reference_status": "drafted",
+  "grounding": {
+   "gold_sources": [
+    {
+     "paper": "paper505",
+     "pages": [
+      7
+     ]
+    }
+   ],
+   "evidence": [
+    {
+     "paper": "paper505",
+     "page": 7,
+     "quote": "Models tested included Qwen 2.5 [25], Qwen 3 [26], and GPT-OSS [27], 4B and 8B quantized variants"
+    },
+    {
+     "paper": "paper505",
+     "page": 7,
+     "quote": "sentence tense inconsistency within paragraphs"
+    }
+   ]
+  },
+  "rationale": null
+ },
+ {
+  "id": "touche-u1",
+  "track": "Touché",
+  "category": "unanswerable",
+  "split": "dev",
+  "question": "What Krippendorff's alpha did the organizers obtain when re-annotating the TACO tweets under the FINARG guidelines for the argument identification task?",
+  "answerable": false,
+  "reference_answer": "No such FINARG-based re-annotation of TACO exists in the corpus; only TAPE (PE guidelines) and TAUS (USELEC guidelines) were created, so the system should say the premise is false and not give a value.",
+  "reference_status": "drafted",
+  "grounding": null,
+  "rationale": "The overview describes only three evaluation-only TACO variants: original TACO, TAPE (PE guidelines, alpha 0.7355), and TAUS (USELEC guidelines, alpha 0.7423). No FINARG-based Twitter variant appears in any paper."
+ }
+]

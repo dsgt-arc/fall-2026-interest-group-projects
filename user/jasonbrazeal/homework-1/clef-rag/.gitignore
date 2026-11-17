@@ -1,0 +1,10 @@
+data/
+__pycache__/
+index/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+runs/cache/
+runs/timings.json
+runs/2026-10-30T22-21-47Z-2e89022/
