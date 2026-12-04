@@ -1,3 +1,5 @@
+# Homework 1
+
 ## CLEF RAG
 
 ### Preparation
@@ -73,8 +75,6 @@ uv run python run_evals.py --config eval/configs/experiments.json
 uv run python run_evals.py --config eval/configs/final.json --split test
 ```
 
-The results of my runs are in results/ (dev-experiments.md and test-final.md). The full record behind each summary (raw responses, per-system metrics, logs, and run metadata) is in clef-rag/runs/2026-10-31T17-31-55Z-2e89022/ (dev) and clef-rag/runs/2026-10-31T19-59-34Z-2e89022/ (test); the Records column in each summary points into those runs' responses/ files.
-
 ## Fashion FM
 
 ### Task
@@ -145,5 +145,3 @@ python -c "from fashion_fm.evaluate import evaluate_checkpoint; evaluate_checkpo
 # generate a sample grid into outputs/generate/<timestamp>/
 python generate.py --checkpoint outputs/train-25ep/latest.pt
 ```
-
-The results of my runs are in fashion-fm/outputs/: eval-*/ holds each model's validation-report.json and validation-grid.png, train-25ep/ and fashion-fm/ hold the training metrics and per-epoch sample grids, and generate/ holds the sample grids. Model checkpoints (*.pt) and the downloaded dataset are not committed.
