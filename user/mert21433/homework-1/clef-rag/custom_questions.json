@@ -1,0 +1,50 @@
+[
+  {
+    "id": "custom-1-touche",
+    "category": "custom",
+    "track_note": "Touché",
+    "question": "In Team Sophisma's Touché 2026 fallacy detection pipeline, how many training, validation, and test examples were created after preprocessing, and what maximum sequence length was used for RoBERTa BF16?",
+    "gold_sources": [{"paper": "paper494", "pages": [4]}],
+    "expected_answer": "750 training, 188 validation, and 233 test examples for fallacy detection (372/93/233 for fallacy classification); max_length=512 for RoBERTa BF16."
+  },
+  {
+    "id": "custom-2-erisk",
+    "category": "custom",
+    "track_note": "eRisk",
+    "question": "In the erisk-cedri zero-shot pipeline for ADHD symptom sentence ranking, how many candidates per symptom and how many unique sentences after deduplication are scored by the NLI stage, and how long did fp16 NLI scoring take on an RTX 3090?",
+    "gold_sources": [{"paper": "paper113", "pages": [4]}],
+    "expected_answer": "5,000 candidates per symptom; 49,808 unique sentences across 18 symptoms after deduplication; about 4 minutes on an RTX 3090 (fp16, batch size 32)."
+  },
+  {
+    "id": "custom-3-checkthat",
+    "category": "custom",
+    "track_note": "CheckThat!",
+    "question": "What datasets and example counts make up the training, development, and test splits for CheckThat! 2026 Task 3 on generating full fact-checking articles?",
+    "gold_sources": [{"paper": "paper53", "pages": [4]}],
+    "expected_answer": "Training: WatClaimCheck train (26,976); Development: WatClaimCheck dev (3,372); Test: ExClaim test (987) and AmbiguousSnopes (171)."
+  },
+  {
+    "id": "custom-4-bioasq",
+    "category": "custom",
+    "track_note": "BioASQ",
+    "question": "In BioASQ BioNNE-R, how many of the 64 possible head/tail entity-type pairs are actually used by the 14 relation types, and what percentage of relations are intra-sentential?",
+    "gold_sources": [{"paper": "paper3", "pages": [4]}],
+    "expected_answer": "39 of 64 possible (head_type, tail_type) entity-type pairs; 97.7% of relations are intra-sentential."
+  },
+  {
+    "id": "custom-5-imageclef",
+    "category": "custom",
+    "track_note": "ImageCLEF",
+    "question": "In ImageCLEFmedical 2026 MedVQA-GI, how many registrations, task participants, and paper submissions were there, and what two files must a Task 2 ZIP submission contain?",
+    "gold_sources": [{"paper": "paper231", "pages": [4]}],
+    "expected_answer": "26 registrations, 8 task participants, and 5 paper submissions; Task 2 ZIP must contain submission_task2.jsonl and submission_task2.py."
+  },
+  {
+    "id": "custom-6-lifeclef",
+    "category": "custom",
+    "track_note": "LifeCLEF",
+    "question": "Why does PestCLEF 2026 evaluate document-level knowledge graph extraction using an edge-based comparison instead of focusing on nodes?",
+    "gold_sources": [{"paper": "paper319", "pages": [4]}],
+    "expected_answer": "Because most knowledge in the documents is embodied in edges rather than nodes; domain entities (host plants, pests, vectors) are already registered in external reference resources."
+  }
+]
