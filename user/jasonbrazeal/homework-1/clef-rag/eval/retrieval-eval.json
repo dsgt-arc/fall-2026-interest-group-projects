@@ -1,0 +1,5015 @@
+[
+ {
+  "id": "bioasq-01",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How many questions did the experts contribute to the BioASQ Synergy14 task, and how many distinct questions were considered overall in that edition?",
+  "gold_sources": [
+   {
+    "paper": "paper1",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-02",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "When the MultiClinSum-2 organizers machine-translated the clinical case reports with SalamandraTA-7B-instruct, what decoding settings did they use to avoid repetition loops?",
+  "gold_sources": [
+   {
+    "paper": "paper2",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-03",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What share of the official mBERT baseline's predictions on the BioNNE-R Russian test set violated the entity-type schema, and which relation type had the highest violation rate?",
+  "gold_sources": [
+   {
+    "paper": "paper3",
+    "pages": [
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-04",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the ELCardioCC corpus of Greek cardiology discharge summaries, what fraction of annotation groups contain more than one candidate ICD-10 code?",
+  "gold_sources": [
+   {
+    "paper": "paper4",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-05",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How many documents did the PubMed query for the GutBrainIE-2026 dataset extension return, and how many remained after filtering?",
+  "gold_sources": [
+   {
+    "paper": "paper5",
+    "pages": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-06",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the lean RAG pipeline for BioASQ built on a single NVIDIA A30 GPU, how does the type-specific query expansion before BM25 differ across question types?",
+  "gold_sources": [
+   {
+    "paper": "paper6",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-07",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Which three keyword search strategies did the University of Regensburg team fuse in their refined 3-RRF retrieval system, and how were the ranked lists combined?",
+  "gold_sources": [
+   {
+    "paper": "paper7",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-08",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What learning rate, batch composition, and number of epochs did the University of Amsterdam use when fine-tuning their DeBERTa reranker on BioASQ data?",
+  "gold_sources": [
+   {
+    "paper": "paper9",
+    "pages": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-09",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "For the OpenNRE-based BioNNE-R system using BioLinkBERT-large, how many candidate pairs were enumerated for the English test set and how many survived the distance and entity-type filters?",
+  "gold_sources": [
+   {
+    "paper": "paper11",
+    "pages": [
+     6,
+     11
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-10",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How did team Baymax apply Stochastic Weight Averaging when training XLM-RoBERTa for Greek clinical coding?",
+  "gold_sources": [
+   {
+    "paper": "paper12",
+    "pages": [
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-11",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the Ontotext-led GutBrainIE work comparing domain-specific encoders with frontier LLMs, what loss weights were assigned to the different data sources for weighted NER training?",
+  "gold_sources": [
+   {
+    "paper": "paper13",
+    "pages": [
+     4,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-12",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "test",
+  "question": "What problems did TNO's MediScribes team observe when the LLM was asked to build knowledge graphs following their FHIR-light ontology?",
+  "gold_sources": [
+   {
+    "paper": "paper14",
+    "pages": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-13",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Why was the CodiEsp corpus excluded from training the mention detector in the Greek-ClinLinker ELCardioCC system, and how was it used instead?",
+  "gold_sources": [
+   {
+    "paper": "paper16",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-14",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "test",
+  "question": "According to the GetGut team's relation distance analysis of GutBrainIE, what proportion of relations are intra-sentence versus cross-sentence?",
+  "gold_sources": [
+   {
+    "paper": "paper17",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-15",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In NCU-IISR's BioASQ 14b retrieval pipeline with dense filtering, how many BM25 candidates are retrieved and how many documents does the dense filter keep, and how was that number chosen?",
+  "gold_sources": [
+   {
+    "paper": "paper19",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-16",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What two grammar-constrained beam search variants does the CHASTE system from team ToGS compare?",
+  "gold_sources": [
+   {
+    "paper": "paper21",
+    "pages": [
+     5,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-17",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the University of Macedonia BM25 plus BGE-reranker system for BioASQ Phase A, how many BM25 candidates are reranked and which toolkit was used to build the index?",
+  "gold_sources": [
+   {
+    "paper": "paper23",
+    "pages": [
+     3,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-18",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How large is the knowledge base and lookup table used by NightSun's GutBrainIE entity linking pipeline?",
+  "gold_sources": [
+   {
+    "paper": "paper25",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-19",
+  "track": "BioASQ",
+  "category": "single-paper",
+  "split": "test",
+  "question": "On BioASQ 13B, what context precision and per-question execution time did Johnson & Johnson's multi-agent Skill-Free configuration with 136 free MCP tools achieve?",
+  "gold_sources": [
+   {
+    "paper": "paper31",
+    "pages": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-20",
+  "track": "BioASQ",
+  "category": "synthesis",
+  "split": "test",
+  "question": "What character-distance thresholds did LSI_UNED and the OpenNRE/BioLinkBERT BioNNE-R system use to prune candidate entity pairs?",
+  "gold_sources": [
+   {
+    "paper": "paper35",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "paper": "paper11",
+    "pages": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-21",
+  "track": "BioASQ",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "Which LoRA rank and alpha did RaRaMi and NLP4Health use for their QLoRA fine-tuning in MultiClinSum-2?",
+  "gold_sources": [
+   {
+    "paper": "paper28",
+    "pages": [
+     6,
+     9
+    ]
+   },
+   {
+    "paper": "paper38",
+    "pages": [
+     3,
+     5,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-22",
+  "track": "BioASQ",
+  "category": "synthesis",
+  "split": "test",
+  "question": "How many of the 2,500 ELCardioCC 2026 training documents have mention-level annotations according to LSI_UNED and to the multi-component system that won with a metaheuristic ensemble?",
+  "gold_sources": [
+   {
+    "paper": "paper34",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "paper": "paper43",
+    "pages": [
+     3,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-23",
+  "track": "BioASQ",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "How did GutHub and TEXA produce their final NER predictions for GutBrainIE 2026?",
+  "gold_sources": [
+   {
+    "paper": "paper39",
+    "pages": [
+     2,
+     7,
+     8,
+     13
+    ]
+   },
+   {
+    "paper": "paper42",
+    "pages": [
+     6,
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bioasq-24",
+  "track": "BioASQ",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "What BM25 k1 and b values did BIT.UA (pg_textsearch) and the lean RAG pipeline (PISA via PyTerrier) use for first-stage retrieval in BioASQ Task 14b?",
+  "gold_sources": [
+   {
+    "paper": "paper37",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "paper": "paper6",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-01",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How were the Task 1 source-retrieval datasets of scientific web claims built so that posts contain only implicit references to papers?",
+  "gold_sources": [
+   {
+    "paper": "paper51",
+    "pages": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-02",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the CheckThat! 2026 numerical claim verification task, how was evidence prepared before prompting gpt-4o-mini to generate reasoning traces?",
+  "gold_sources": [
+   {
+    "paper": "paper52",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-03",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Which LLM judge rated writing quality of the generated fact-checking articles in the Task 3 secondary leaderboard, and what starting Elo rating was assigned to each system?",
+  "gold_sources": [
+   {
+    "paper": "paper53",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-04",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How much did WordNet synonym expansion hurt NEXA's hybrid retrieval for scientific web claims?",
+  "gold_sources": [
+   {
+    "paper": "paper54",
+    "pages": [
+     14
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-05",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How often did MeVer's retriever and reranker pick the same top document on the development set, and how reliable was that agreement?",
+  "gold_sources": [
+   {
+    "paper": "paper55",
+    "pages": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-06",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Did longer queries perform better in RETRIX's analysis of English source retrieval by query length?",
+  "gold_sources": [
+   {
+    "paper": "paper56",
+    "pages": [
+     12
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-07",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In team 2e1b's comparison of verifier objectives, which training objective produced the largest score separation between correct and incorrect reasoning traces?",
+  "gold_sources": [
+   {
+    "paper": "paper57",
+    "pages": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-08",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What query-time latency does each cross-encoder re-ranking stage add in SEUPD Cobalt's neural retrieval pipeline?",
+  "gold_sources": [
+   {
+    "paper": "paper58",
+    "pages": [
+     11
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-09",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What field weights did SAGASU apply when boosting BM25 over publication metadata?",
+  "gold_sources": [
+   {
+    "paper": "paper60",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-10",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Why did FELLA settle on retrieving the top-50 candidates with Stella before cross-encoder re-ranking?",
+  "gold_sources": [
+   {
+    "paper": "paper61",
+    "pages": [
+     11
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-11",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the Awakened team's ablation, what happened when untranslated German and French tweets were fed into BM25 hybrid RRF retrieval?",
+  "gold_sources": [
+   {
+    "paper": "paper62",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-12",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How are the trace-only and grounded rubric scores weighted in the CheckMates LLM judge for numerical reasoning traces?",
+  "gold_sources": [
+   {
+    "paper": "paper64",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-13",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Under what conditions does SourceMinds trigger its self-critique revision step on an article draft?",
+  "gold_sources": [
+   {
+    "paper": "paper65",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-14",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "test",
+  "question": "What re-ranking candidate depths did Varytrieval choose for German and French posts?",
+  "gold_sources": [
+   {
+    "paper": "paper66",
+    "pages": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-15",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "According to GippLab, what fraction of test examples had no reasoning trace whose verdict matched the gold label?",
+  "gold_sources": [
+   {
+    "paper": "paper68",
+    "pages": [
+     12
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-16",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Why did the Boyes Boys team cap reranker inputs at 2,048 tokens?",
+  "gold_sources": [
+   {
+    "paper": "paper69",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-17",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What oversampling ratio did MG_CheckThat2026 use across languages when training its unified multilingual cross-encoder?",
+  "gold_sources": [
+   {
+    "paper": "paper71",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-18",
+  "track": "CheckThat!",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What share of the Arabic training data lacked a reasoning trace with an opposing verdict in AlexU CSED Digi's analysis, and why did it matter?",
+  "gold_sources": [
+   {
+    "paper": "paper73",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-19",
+  "track": "CheckThat!",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "How many training epochs and what effective batch size did AKSH's LLaMA-based Task 2 verifier and LIMBO@GT ARC's evidence-aware verifier use?",
+  "gold_sources": [
+   {
+    "paper": "paper79",
+    "pages": [
+     7
+    ]
+   },
+   {
+    "paper": "paper87",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-20",
+  "track": "CheckThat!",
+  "category": "synthesis",
+  "split": "test",
+  "question": "Compare the number of training epochs used by DS@GT ARC's Task 2 trace classifier and nadie's DeBERTa-v3-large verifier for numerical claims.",
+  "gold_sources": [
+   {
+    "paper": "paper84",
+    "pages": [
+     7,
+     8
+    ]
+   },
+   {
+    "paper": "paper92",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-21",
+  "track": "CheckThat!",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "What sampling temperatures did DS@GT ARC and UCPH-RMT use for article writing in the fact-checking article generation task?",
+  "gold_sources": [
+   {
+    "paper": "paper90",
+    "pages": [
+     6
+    ]
+   },
+   {
+    "paper": "paper85",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checkthat-22",
+  "track": "CheckThat!",
+  "category": "synthesis",
+  "split": "test",
+  "question": "Out of the 8,979 evidence references in the Task 3 test set, how many did Outsider and CheckMate keep after their evidence filtering steps?",
+  "gold_sources": [
+   {
+    "paper": "paper70",
+    "pages": [
+     10
+    ]
+   },
+   {
+    "paper": "paper75",
+    "pages": [
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eloquent-01",
+  "track": "ELOQUENT",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the ModernBERT bi-encoder approach to rubric-based answer grading that uses Question-Aware Batching, how does the Dynamic Hard-Question Tracking callback decide which questions are hard and how are they treated?",
+  "gold_sources": [
+   {
+    "paper": "paper99",
+    "pages": [
+     4,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eloquent-02",
+  "track": "ELOQUENT",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the CORAL + KDE Product-of-Experts Sensemaking system that collapsed to Partially Correct predictions, how much larger were the grid-searched KDE bandwidths than the Silverman rule, and which class was most oversmoothed?",
+  "gold_sources": [
+   {
+    "paper": "paper100",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eloquent-03",
+  "track": "ELOQUENT",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "When the Sensemaking team using a few-shot LLM-as-judge with inline translation compared candidate models on a 50-item development sample, why did DeepSeek R1 score poorly despite decent raw accuracy?",
+  "gold_sources": [
+   {
+    "paper": "paper101",
+    "pages": [
+     3,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eloquent-04",
+  "track": "ELOQUENT",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "When the UTS team replicated the 2025 round-trip translation evasion strategies in the Voight-Kampff task, which pivot language did they use for each generator?",
+  "gold_sources": [
+   {
+    "paper": "paper102",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eloquent-05",
+  "track": "ELOQUENT",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Why did WSE-Research not submit the stacking ensembles they had developed for the Sensemaking rubric track?",
+  "gold_sources": [
+   {
+    "paper": "paper103",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eloquent-06",
+  "track": "ELOQUENT",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How did the Toulouse IRIT team produce the Arabic version of the Cultural Robustness prompts?",
+  "gold_sources": [
+   {
+    "paper": "paper104",
+    "pages": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eloquent-07",
+  "track": "ELOQUENT",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the University of Amsterdam's retrieval-based personalization condition for the Cultural Robustness task, how were user-memory statements selected and injected?",
+  "gold_sources": [
+   {
+    "paper": "paper105",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eloquent-08",
+  "track": "ELOQUENT",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the lightweight interpretable short-answer grading pipeline built on Qwen3-Embedding similarity features, how did adding a task instruction to the embedding model affect performance across model sizes?",
+  "gold_sources": [
+   {
+    "paper": "paper108",
+    "pages": [
+     5,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eloquent-09",
+  "track": "ELOQUENT",
+  "category": "single-paper",
+  "split": "test",
+  "question": "For the GRPO-fine-tuned SHADE generator, what share of texts fooled the surrogate mdok detector when generation was done one-shot rather than with retry-based candidate selection?",
+  "gold_sources": [
+   {
+    "paper": "paper109",
+    "pages": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eloquent-10",
+  "track": "ELOQUENT",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How many registrations, teams, and classifier experiments did the PAN builder (detector) side have in the 2026 Voight-Kampff evaluation?",
+  "gold_sources": [
+   {
+    "paper": "paper95",
+    "pages": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eloquent-11",
+  "track": "ELOQUENT",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How many teams registered for and actually took part in the ELOQUENT 2026 Cultural Robustness and Diversity task, and how many experimental conditions were submitted?",
+  "gold_sources": [
+   {
+    "paper": "paper96",
+    "pages": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eloquent-12",
+  "track": "ELOQUENT",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "What inference infrastructure did WSE-Research and the ASTeam (Qwen3-32B few-shot LLM-as-judge) use to run their Sensemaking scoring models?",
+  "gold_sources": [
+   {
+    "paper": "paper103",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "paper": "paper101",
+    "pages": [
+     3,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eloquent-13",
+  "track": "ELOQUENT",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "How did the retrieval components of the TU Wien factorial study and SRH-ReliableAI's CultuRAG differ in knowledge source and in how many facts were added to each prompt?",
+  "gold_sources": [
+   {
+    "paper": "paper106",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "paper": "paper107",
+    "pages": [
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eloquent-14",
+  "track": "ELOQUENT",
+  "category": "synthesis",
+  "split": "test",
+  "question": "Both the University of Amsterdam team and the MiPV (Pavia) team submitted baselines with Llama-3.1-8B-Instruct and Aya-Expanse-8B in the Cultural Robustness task. What baseline CSP scores did each team report for these two models?",
+  "gold_sources": [
+   {
+    "paper": "paper105",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "paper": "paper110",
+    "pages": [
+     7,
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-01",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Which external LLM did the eRisk 2026 organizers use to generate the synthetic training conversations for the Task 1 LLM personas, and was it the model behind the released personas?",
+  "gold_sources": [
+   {
+    "paper": "paper111",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-02",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How did erisk_cedri address data scarcity for rare BDI-II symptoms when training its LoRA-adapted DeBERTa symptom classifiers for conversational depression detection?",
+  "gold_sources": [
+   {
+    "paper": "paper112",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-03",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In erisk-cedri's zero-shot NLI and cross-encoder ensemble for ADHD sentence ranking, how were the corpus embeddings chunked, on what hardware, and how long did the full pipeline take to run?",
+  "gold_sources": [
+   {
+    "paper": "paper113",
+    "pages": [
+     3,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-04",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In erisk-cedri's MentalBERT system for contextualized early depression detection, what problem motivated the regex-based empathy filter and when is a post excluded by it?",
+  "gold_sources": [
+   {
+    "paper": "paper114",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-05",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How did the Awakened team's fully local Run 1 multi-agent interviewer turn the Analyst's observations into a BDI-II score?",
+  "gold_sources": [
+   {
+    "paper": "paper117",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-06",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In NeuroRankUB's MiniLM-based ADHD retrieval pipeline, how were cross-encoder and bi-encoder scores weighted, and which LLM refined the top candidates?",
+  "gold_sources": [
+   {
+    "paper": "paper120",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-07",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What happened when Snugi-AI-v2 filtered posts by BDI-II symptom similarity before encoding, and why?",
+  "gold_sources": [
+   {
+    "paper": "paper122",
+    "pages": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-08",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Under what conditions does SymptomAI's GPT-4 doctor / Gemini evaluator system stop a conversation early in Task 1?",
+  "gold_sources": [
+   {
+    "paper": "paper123",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-09",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "According to SymptomAI's analysis of the released ADHD relevance judgments, which ASRS symptom had the lowest relevance pool density and annotator agreement?",
+  "gold_sources": [
+   {
+    "paper": "paper124",
+    "pages": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-10",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How did Amor-Fati tune the hyper-parameters of its modular Question Planner / Response Analyser / Stopping Controller architecture, and how did they make LLM behavior reproducible?",
+  "gold_sources": [
+   {
+    "paper": "paper125",
+    "pages": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-11",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In UNED-GELP's condensed-questionnaire runs for conversational depression detection, how did the expert-evaluator LLM's scoring guard against hallucinations?",
+  "gold_sources": [
+   {
+    "paper": "paper127",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-12",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What history window did UNED-GELP's Temporal Hierarchical Transformer system keep for each user during the round-based Task 2 evaluation?",
+  "gold_sources": [
+   {
+    "paper": "paper128",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-13",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What is the structure of the precomputed dialogue tree DS@GT used to guide its Gemma 27B interviewer in Task 1?",
+  "gold_sources": [
+   {
+    "paper": "paper129",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-14",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How did DS-GT's Gemini reranking run for ADHD symptom sentences batch the BM25 v2 candidates, and how many requests did the complete run require?",
+  "gold_sources": [
+   {
+    "paper": "paper130",
+    "pages": [
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-15",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In HUGETIME's bucket-wise evidence pruning, what Top-K budget applies to users with 51-100 target-authored writings, and what applies to users with more than 800?",
+  "gold_sources": [
+   {
+    "paper": "paper141",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-16",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Which assessment model and reasoning setting did pjmathematician use for its Run 1 BDI-II assessment from the six-question transcripts?",
+  "gold_sources": [
+   {
+    "paper": "paper147",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-17",
+  "track": "eRisk",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In DeepCare's Task 2 pipeline, what share of the live-run writings did the GPT-4o-mini topic tagger flag with the distress-cue flag, and how many writings were tagged?",
+  "gold_sources": [
+   {
+    "paper": "paper136",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-18",
+  "track": "eRisk",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "Both erisk-cedri and HUTECH-NLP fine-tuned MentalBERT with focal loss for Task 2 (contextualized early depression detection). How did their learning rates, numbers of epochs and batch sizes differ?",
+  "gold_sources": [
+   {
+    "paper": "paper114",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "paper": "paper121",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-19",
+  "track": "eRisk",
+  "category": "synthesis",
+  "split": "test",
+  "question": "How did PMH-PsychAI-Lab and Awakened each handle similarity search over the multi-million-sentence ADHD corpus in their dense-retrieval Task 3 runs?",
+  "gold_sources": [
+   {
+    "paper": "paper116",
+    "pages": [
+     3,
+     4
+    ]
+   },
+   {
+    "paper": "paper119",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-20",
+  "track": "eRisk",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "Which LLMs did DS-GT and SymptomAI use to rerank candidate sentences for ADHD symptom ranking, and how many candidates per symptom were passed to the LLM?",
+  "gold_sources": [
+   {
+    "paper": "paper130",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "paper": "paper124",
+    "pages": [
+     3,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "erisk-21",
+  "track": "eRisk",
+  "category": "synthesis",
+  "split": "test",
+  "question": "What maximum number of conversation turns did the Awakened multi-agent BDI-II interviewer and the DS@GT orchestrated multi-agent system allow per persona in Task 1?",
+  "gold_sources": [
+   {
+    "paper": "paper117",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "paper": "paper129",
+    "pages": [
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-01",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the EXIST 2026 physiological data collection, how many participants annotated memes versus videos, and how many participants viewed each stimulus?",
+  "gold_sources": [
+   {
+    "paper": "paper152",
+    "pages": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-02",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How did Team Marsad rebalance the meme training data for Task 2.1, and how large did the augmented training set become?",
+  "gold_sources": [
+   {
+    "paper": "paper153",
+    "pages": [
+     3,
+     4,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-03",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the Semantica two-stage meme categorization system, what class weight was assigned to the rarest sexism category?",
+  "gold_sources": [
+   {
+    "paper": "paper155",
+    "pages": [
+     3,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-04",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Why did UMUTeam choose character n-gram TF-IDF with an SVM over Transformer text encoders for their TikTok video system, and on how many samples were those preliminary comparisons run?",
+  "gold_sources": [
+   {
+    "paper": "paper159",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-05",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How did the NeverChorizoInMyPaella team select which video frames to encode for TikTok sexism classification?",
+  "gold_sources": [
+   {
+    "paper": "paper160",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-06",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "test",
+  "question": "What statistical analysis did the AI Wizards team run on the EEG features before deciding to exclude physiological signals, and what did it show?",
+  "gold_sources": [
+   {
+    "paper": "paper161",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-07",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the UNED-Annotate-Team meme system, how is the CLIP-based sexism score computed for each meme?",
+  "gold_sources": [
+   {
+    "paper": "paper162",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-08",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How does the ELiRF-UPV training-free few-shot pipeline build its exemplar pool for the binary, intention, and categorization subtasks?",
+  "gold_sources": [
+   {
+    "paper": "paper163",
+    "pages": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-09",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What beam-search settings did DDAI-UNICC use for their ProTeGi-ErPt prompt optimization in EXIST 2026?",
+  "gold_sources": [
+   {
+    "paper": "paper165",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-10",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What annotator weights did UniKo use when building gender-weighted soft labels for the TikTok video subtasks?",
+  "gold_sources": [
+   {
+    "paper": "paper167",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-11",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In AIdonnow's audio cleaning cascade for TikTok videos, what energy threshold was used to discard vocal stems before ASR, and why?",
+  "gold_sources": [
+   {
+    "paper": "paper168",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-12",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Describe the sensor autoencoder that the 'Through the Eyes of the Beholder' system pretrains for its physiological branch.",
+  "gold_sources": [
+   {
+    "paper": "paper169",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-13",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What weights did BioSentinel assign to the KL-divergence and cross-entropy terms in its composite training loss for meme source intention?",
+  "gold_sources": [
+   {
+    "paper": "paper171",
+    "pages": [
+     3,
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-14",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Which additional vision-language model did MathAddicts train but exclude from their final ensemble, and why?",
+  "gold_sources": [
+   {
+    "paper": "paper173",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-15",
+  "track": "EXIST",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How does Aegis Athena sample VideoMAE clips from TikTok videos at training versus inference time?",
+  "gold_sources": [
+   {
+    "paper": "paper176",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-16",
+  "track": "EXIST",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "Which text encoder do UniKo and Aegis Athena use for the textual content of TikTok videos, and how do their configurations differ?",
+  "gold_sources": [
+   {
+    "paper": "paper167",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "paper": "paper176",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-17",
+  "track": "EXIST",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "Which vision-language models and settings did the SGF-Multimodal (Sensor Gated Fusion) team and the 'Through the Eyes of the Beholder' team use to generate visual descriptions of memes?",
+  "gold_sources": [
+   {
+    "paper": "paper158",
+    "pages": [
+     5,
+     7
+    ]
+   },
+   {
+    "paper": "paper169",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-18",
+  "track": "EXIST",
+  "category": "synthesis",
+  "split": "test",
+  "question": "How did Bicocca_Unimib and the gated-fusion team using mDeBERTa-v3 aggregate eye-tracking features across subjects for each meme, and what dimensionality resulted?",
+  "gold_sources": [
+   {
+    "paper": "paper156",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "paper": "paper183",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "exist-19",
+  "track": "EXIST",
+  "category": "synthesis",
+  "split": "test",
+  "question": "How do the MemeSense Reason-Act system and the local zero-shot LLM pipeline with TOPF/REPF/MPFF configurations handle Subtasks 2.2 and 2.3 for memes predicted as non-sexist in Subtask 2.1?",
+  "gold_sources": [
+   {
+    "paper": "paper154",
+    "pages": [
+     4,
+     5
+    ]
+   },
+   {
+    "paper": "paper179",
+    "pages": [
+     6,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-01",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the FinMMEval 2026 multiple-choice task's final test set, which language split was the only one containing two-option questions, and how many of its items had two options?",
+  "gold_sources": [
+   {
+    "paper": "paper184",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-02",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "When the organizers built the hidden test set for the FinMMEval short-answer QA task from PolyFiQA, how many candidate items per tier were removed, and why?",
+  "gold_sources": [
+   {
+    "paper": "paper185",
+    "pages": [
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-03",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Across the 18 accepted endpoints in the live trading-agent task, how correlated were BTC and TSLA returns, and how many systems made money on both assets?",
+  "gold_sources": [
+   {
+    "paper": "paper186",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-04",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In HU_LLM_Fin's partitioned reranking stage, how many financial-table chunks and how many news segments are kept for the final context, and why is the context partitioned?",
+  "gold_sources": [
+   {
+    "paper": "paper187",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-05",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How many training and validation rows did the Club GAIA - ESCOM team's 'Fast mode' dataset contain, and what date window did it cover?",
+  "gold_sources": [
+   {
+    "paper": "paper189",
+    "pages": [
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-06",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Before switching to question-type routing with Claude Sonnet 4, what more complex retrieval pipeline did the IGT team explore for multilingual financial QA, and what was its best development ROUGE-1?",
+  "gold_sources": [
+   {
+    "paper": "paper190",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-07",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Which models made up the exploratory hierarchical multi-agent LLM architecture that TextSentinels tested for live trading, and what portfolio return did it reach?",
+  "gold_sources": [
+   {
+    "paper": "paper191",
+    "pages": [
+     4,
+     5,
+     9,
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-08",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the TextSentinels BM25-grounded pipeline for multilingual financial QA, what happened to local ROUGE-1 when complete News Evidence blocks were retained instead of being cleaned?",
+  "gold_sources": [
+   {
+    "paper": "paper193",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-09",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How did the LinguaRank team tune the temperature, evidence cutoff, and chain-of-thought depth of their two-call pipeline, and on how much data?",
+  "gold_sources": [
+   {
+    "paper": "paper194",
+    "pages": [
+     4,
+     5,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-10",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How large is the news-sentiment lexicon used by the FinSentinel v2 trading agent, and how is it broken down?",
+  "gold_sources": [
+   {
+    "paper": "paper195",
+    "pages": [
+     3,
+     11
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-11",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In Calibrated Signals' per-language ablation for cross-lingual financial QA, removing which non-English news language hurt Expert-tier ROUGE-1 the most?",
+  "gold_sources": [
+   {
+    "paper": "paper198",
+    "pages": [
+     5,
+     9,
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-12",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "test",
+  "question": "What decay factors are configured for the short-, mid-, and long-term memory layers of the EdgeQuant Agent?",
+  "gold_sources": [
+   {
+    "paper": "paper199",
+    "pages": [
+     5,
+     12
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-13",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the Multi-Agent Financial Intelligence Framework by Enjamul Islam Khan, what models does the Multi-Horizon Quantitative Agent use for forecasting?",
+  "gold_sources": [
+   {
+    "paper": "paper200",
+    "pages": [
+     4,
+     8,
+     13
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-14",
+  "track": "FinMMEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What did the TrustMe team find when measuring how well the supplied news aligned with same-day versus next-day price moves in the trading backtest data?",
+  "gold_sources": [
+   {
+    "paper": "paper201",
+    "pages": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-15",
+  "track": "FinMMEval",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "How many retrieved solved exemplars do DS@GT and TextSentinels place in the prompt for the multilingual financial multiple-choice task?",
+  "gold_sources": [
+   {
+    "paper": "paper188",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "paper": "paper192",
+    "pages": [
+     3,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-16",
+  "track": "FinMMEval",
+  "category": "synthesis",
+  "split": "test",
+  "question": "How do HU_LLM_Fin and DS@GT's FinNexus weight semantic versus BM25 lexical scores in their hybrid retrieval for multilingual financial QA?",
+  "gold_sources": [
+   {
+    "paper": "paper187",
+    "pages": [
+     3,
+     4
+    ]
+   },
+   {
+    "paper": "paper204",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-17",
+  "track": "FinMMEval",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "Both TrustMe and TextSentinels used FinBERT for news sentiment in the trading task; how did each limit the text fed to FinBERT?",
+  "gold_sources": [
+   {
+    "paper": "paper201",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "paper": "paper191",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finmmeval-18",
+  "track": "FinMMEval",
+  "category": "synthesis",
+  "split": "test",
+  "question": "How does the transaction cost CLaC used when training its reinforcement-learning trading agents compare with the costs applied in the official live-trading task scoring?",
+  "gold_sources": [
+   {
+    "paper": "paper186",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "paper": "paper205",
+    "pages": [
+     3,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hipe-01",
+  "track": "HIPE",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the HIPE-2026 overview's analysis of OCR quality, what Spearman correlation was found between document OCR score and per-document accuracy of the top-5 ensemble?",
+  "gold_sources": [
+   {
+    "paper": "paper212",
+    "pages": [
+     25
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hipe-02",
+  "track": "HIPE",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What LoRA rank and alpha did the DistilledGemma team use when QLoRA fine-tuning their teacher model for person-place relation extraction?",
+  "gold_sources": [
+   {
+    "paper": "paper213",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hipe-03",
+  "track": "HIPE",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In VerbaNexAI I's ablation of their XLM-RoBERTa multitask system with NER, Optuna, and a Temporal Transformer, how much did the full architecture improve the macro average over the baseline?",
+  "gold_sources": [
+   {
+    "paper": "paper214",
+    "pages": [
+     5,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hipe-04",
+  "track": "HIPE",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "The MaxFo-Ajie team truncated input documents for GPT few-shot prompting; how many of the impresso test documents per language were affected by this truncation?",
+  "gold_sources": [
+   {
+    "paper": "paper215",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hipe-05",
+  "track": "HIPE",
+  "category": "single-paper",
+  "split": "test",
+  "question": "For the TF-IDF plus logistic regression system submitted by ROSTI, how large was the sentence vocabulary and how was that size chosen?",
+  "gold_sources": [
+   {
+    "paper": "paper216",
+    "pages": [
+     3,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hipe-06",
+  "track": "HIPE",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How many TIMEX3 time expressions did HeidelTime tag in the German, English, and French Test A newspaper documents in the Spinfo system?",
+  "gold_sources": [
+   {
+    "paper": "paper217",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hipe-07",
+  "track": "HIPE",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "UMUTeam's error analysis of Qwen3.5-9B on HIPE-2026 includes a case involving a mythological figure. What mistake did the model make?",
+  "gold_sources": [
+   {
+    "paper": "paper218",
+    "pages": [
+     11
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hipe-08",
+  "track": "HIPE",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Which error type accounted for 53 of the 205 German errors in the BIU_NLP team's analysis of their LLM prompting system?",
+  "gold_sources": [
+   {
+    "paper": "paper220",
+    "pages": [
+     10,
+     11
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hipe-09",
+  "track": "HIPE",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How large was the generalization gap of VerbaNexAI II's fine-tuned NLI encoder on the English split between development and held-out test?",
+  "gold_sources": [
+   {
+    "paper": "paper221",
+    "pages": [
+     8,
+     9,
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hipe-10",
+  "track": "HIPE",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In INSA Lyon's ensemble pipeline, how often did the at-stacker components agree on the official test pairs, and what accuracy would an oracle selector reach?",
+  "gold_sources": [
+   {
+    "paper": "paper222",
+    "pages": [
+     11
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hipe-11",
+  "track": "HIPE",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Which BERT layers were frozen in the layer-freezing approach for English-only isAt classification by the Jadavpur University team?",
+  "gold_sources": [
+   {
+    "paper": "paper224",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hipe-12",
+  "track": "HIPE",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How effective was the Wikidata death-date hard rule used by team Hansel&Gretel on the development set?",
+  "gold_sources": [
+   {
+    "paper": "paper225",
+    "pages": [
+     5,
+     9,
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hipe-13",
+  "track": "HIPE",
+  "category": "synthesis",
+  "split": "test",
+  "question": "How many training epochs did INSA Lyon use to fine-tune their encoders, compared with GippLab's LoRA fine-tuning of Qwen models, and what learning rate did each use?",
+  "gold_sources": [
+   {
+    "paper": "paper222",
+    "pages": [
+     7
+    ]
+   },
+   {
+    "paper": "paper228",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hipe-14",
+  "track": "HIPE",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "How did UMUTeam's XLM-RoBERTa cross-encoder and VerbaNexAI I's multitask XLM-RoBERTa system each handle class imbalance in the at and isAt labels?",
+  "gold_sources": [
+   {
+    "paper": "paper218",
+    "pages": [
+     9
+    ]
+   },
+   {
+    "paper": "paper214",
+    "pages": [
+     4,
+     6,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hipe-15",
+  "track": "HIPE",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "What decoding temperatures did FI-CODE use for its prompted Qwen3.5 model and VerbaNexAI II use for inference with its distilled Nemotron student?",
+  "gold_sources": [
+   {
+    "paper": "paper219",
+    "pages": [
+     8
+    ]
+   },
+   {
+    "paper": "paper221",
+    "pages": [
+     7,
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-01",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the ImageCLEFmedical Caption 2026 synthetic-caption dataset, how many rows were removed during the final zero-concept pruning, and how were they distributed across splits?",
+  "gold_sources": [
+   {
+    "paper": "paper229",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-02",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How did participation in the previous edition of the ImageCLEFmedical GANs task compare, in terms of registered teams, subtask completions, and working notes?",
+  "gold_sources": [
+   {
+    "paper": "paper230",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-03",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the MEDIQA-CORE brain tumor classification baseline (CoRe-BT-Fusion), when is the GPT-5.5 report-based prediction used instead of the imaging prediction?",
+  "gold_sources": [
+   {
+    "paper": "paper232",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-04",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How large is the RADAR benchmark used in MEDIQA-CORE 2026 Task 2 in terms of CT examinations, series, slices, and test-set candidate edits?",
+  "gold_sources": [
+   {
+    "paper": "paper233",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-05",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "What limitation of the term-level Text-to-Picto metrics do the ImageCLEFtoPicto 2026 organizers acknowledge, and what example do they give?",
+  "gold_sources": [
+   {
+    "paper": "paper234",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-06",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How did the organizers of the ImageCLEF 2026 Multimodal Reasoning task deduplicate the collected exam questions?",
+  "gold_sources": [
+   {
+    "paper": "paper235",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-07",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How many patches are in the training, validation, and test splits of the AI4AGRI AgriPotential viticulture dataset, and what share of pixels is labeled overall?",
+  "gold_sources": [
+   {
+    "paper": "paper237",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-08",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the self-augmented audio-visual deepfake detection system using zero-shot voice cloning, what is the OURGEN corpus and how many trainable parameters does the audio detector have?",
+  "gold_sources": [
+   {
+    "paper": "paper238",
+    "pages": [
+     6,
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-09",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the frequency-aware multi-head concept detection approach for ImageCLEFmed Caption 2026, how many UMLS concepts are assigned to each of the four frequency heads?",
+  "gold_sources": [
+   {
+    "paper": "paper239",
+    "pages": [
+     6,
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-10",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How did the Brihadaranyaka deepfake team train its ControlNet-478 model for full-landmark conditioning?",
+  "gold_sources": [
+   {
+    "paper": "paper241",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-11",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "For the Brihadaranyaka brain tumor subtype system, what did the zero-shot and few-shot Claude Opus calls cost, and why was no temperature parameter set?",
+  "gold_sources": [
+   {
+    "paper": "paper242",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-12",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the text-only zero-shot radiology report discrepancy pipeline by Brihadaranyaka, how did the first-version prompt without the severity-decoupling rule score on the Mixed and Natural sets?",
+  "gold_sources": [
+   {
+    "paper": "paper243",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-13",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What software dependencies and compute resources did team S2J's statistical backoff model for next-pictogram prediction require?",
+  "gold_sources": [
+   {
+    "paper": "paper244",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-14",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Which anti-forensic post-processing operations did MarsadLab apply to its warp-based deepfake images, and with what settings?",
+  "gold_sources": [
+   {
+    "paper": "paper245",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-15",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What optimizers, batch sizes, and epochs did team cc_rmws use to train its audio and image deepfake detectors?",
+  "gold_sources": [
+   {
+    "paper": "paper247",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-16",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the vocabulary-constrained T5 system with compound token injection for ToPicto, how many token IDs were allowed during constrained decoding, and what beam search settings were used for test inference?",
+  "gold_sources": [
+   {
+    "paper": "paper249",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-17",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Does NeuroVietCH's final distilled student model for brain tumor subtype classification use radiology reports or LLM calls at inference time?",
+  "gold_sources": [
+   {
+    "paper": "paper250",
+    "pages": [
+     8,
+     19
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-18",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Which surrogate detectors and weights were used in the multi-detector MI-PGD evasion step of the cross-architecture audio-visual deepfake generation pipeline?",
+  "gold_sources": [
+   {
+    "paper": "paper254",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-19",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the domain-agnostic RAG system for gastrointestinal medical VQA, which format for retrieved BM25 evidence worked best?",
+  "gold_sources": [
+   {
+    "paper": "paper257",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-20",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How were the base detectors weighted in the face-aligned image ensemble for ImageCLEF 2026 deepfake detection, and why was UnivFD excluded?",
+  "gold_sources": [
+   {
+    "paper": "paper260",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-21",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the work on adversarial deepfake generation and purification-based detection, how did switching to PGD affect evasion of the siglip_dino detector?",
+  "gold_sources": [
+   {
+    "paper": "paper266",
+    "pages": [
+     6,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-22",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In UNED-Martinez's prompting ablation for multilingual Visual OpenQA, what COMET score did Bulgarian get when using 100% native-language prompts?",
+  "gold_sources": [
+   {
+    "paper": "paper273",
+    "pages": [
+     5,
+     6,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-23",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How did UIT_NEWRON's LLM-judge correctness on the private MEDVQA-GI test set vary with question complexity?",
+  "gold_sources": [
+   {
+    "paper": "paper275",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-24",
+  "track": "ImageCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Describe SRH-ReliableAI's multi-stage answer-extraction pipeline for thinking VLM outputs on multilingual exam MCQs. What happens if no letter is found?",
+  "gold_sources": [
+   {
+    "paper": "paper280",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-25",
+  "track": "ImageCLEF",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "UIT_HighDefinition's caption prompts use CUI hints from UIT_Worker's concept detector. How many hint terms are injected per image, and what dropout and feature size does UIT_Worker's DenseNet-121 classifier head use?",
+  "gold_sources": [
+   {
+    "paper": "paper251",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "paper": "paper297",
+    "pages": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-26",
+  "track": "ImageCLEF",
+  "category": "synthesis",
+  "split": "test",
+  "question": "In the AgriPotential viticulture challenge, how did DS@GT ARC weight its U-Net and Prithvi logits, and how did the Sentinel-2 spatio-temporal team encode the time dimension before its U-Net?",
+  "gold_sources": [
+   {
+    "paper": "paper279",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "paper": "paper285",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-27",
+  "track": "ImageCLEF",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "What learning rates did HULAT-UC3M use for its selected T5-base ToPicto model, and what learning rates did the team fine-tuning BART for spoken utterance to pictogram generation use?",
+  "gold_sources": [
+   {
+    "paper": "paper256",
+    "pages": [
+     4,
+     6,
+     7
+    ]
+   },
+   {
+    "paper": "paper274",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-28",
+  "track": "ImageCLEF",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "For self-consistency on multilingual visual MCQ, what number of samples and temperature did the zhai team use, and which temperature gave Nika the best full-validation accuracy in its sweep?",
+  "gold_sources": [
+   {
+    "paper": "paper301",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "paper": "paper300",
+    "pages": [
+     5,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-29",
+  "track": "ImageCLEF",
+  "category": "synthesis",
+  "split": "test",
+  "question": "Brihadaranyaka (InstantID) and Chaboom both used ControlNet plus IP-Adapter for landmark-constrained deepfake image generation. What IP-Adapter scale, ControlNet scale, and number of denoising steps did each use?",
+  "gold_sources": [
+   {
+    "paper": "paper241",
+    "pages": [
+     6
+    ]
+   },
+   {
+    "paper": "paper267",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "imageclef-30",
+  "track": "ImageCLEF",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "Both MediFact and IReL_IIT(BHU) fed 50 CT slices to their radiology report discrepancy models. How did each choose those slices?",
+  "gold_sources": [
+   {
+    "paper": "paper286",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "paper": "paper295",
+    "pages": [
+     4,
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "id": "joker-01",
+  "track": "JOKER",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the SaLT Lab cross-lingual curriculum for JOKER pun-brief generation, how large was the shared multilingual warm-up set used before French and Spanish specialization?",
+  "gold_sources": [
+   {
+    "paper": "paper306",
+    "pages": [
+     6,
+     7,
+     16
+    ]
+   }
+  ]
+ },
+ {
+  "id": "joker-02",
+  "track": "JOKER",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "For DUTH's franchise-aware onomastic wordplay translation system, what exact-match score did the initial lexical-rules-and-copy baseline get, and what did adding official Pokémon mappings raise it to?",
+  "gold_sources": [
+   {
+    "paper": "paper307",
+    "pages": [
+     16
+    ]
+   }
+  ]
+ },
+ {
+  "id": "joker-03",
+  "track": "JOKER",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Which hyperparameters did the Cairo University team use for the LightGBM LambdaRank model in their pun-morphology humor retrieval reranker?",
+  "gold_sources": [
+   {
+    "paper": "paper308",
+    "pages": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "joker-04",
+  "track": "JOKER",
+  "category": "single-paper",
+  "split": "test",
+  "question": "When UBO prompted Gemini to generate French contrepèteries, which famous existing contrepèterie did it keep reproducing, and how many times?",
+  "gold_sources": [
+   {
+    "paper": "paper309",
+    "pages": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "joker-05",
+  "track": "JOKER",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the IROH humor retrieval system, what similarity thresholds did the typed augmentation pipeline use to filter out generated hard negatives?",
+  "gold_sources": [
+   {
+    "paper": "paper310",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "joker-06",
+  "track": "JOKER",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Why did both of the IReL_IIT(BHU) BM25-based systems get zero hits for the Hinglish training query \"Movie\"?",
+  "gold_sources": [
+   {
+    "paper": "paper311",
+    "pages": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "joker-07",
+  "track": "JOKER",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How did the TUKE Satira configuration combining retrieval, the pun-type classifier and CVO score on the location-based metric compared to their RAG baseline?",
+  "gold_sources": [
+   {
+    "paper": "paper312",
+    "pages": [
+     7,
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "joker-08",
+  "track": "JOKER",
+  "category": "single-paper",
+  "split": "test",
+  "question": "By how much did the graph-based affordance retrieval increase coverage of source puns in the Georgia Tech pun translation system compared to their previous system?",
+  "gold_sources": [
+   {
+    "paper": "paper314",
+    "pages": [
+     5,
+     6,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "joker-09",
+  "track": "JOKER",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the University of Amsterdam's MarianMT pun translation runs, how often did the multilingual and French-specific pun classifiers pick different candidate translations?",
+  "gold_sources": [
+   {
+    "paper": "paper315",
+    "pages": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "joker-10",
+  "track": "JOKER",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How were the non-humorous distractor sentences for the Hinglish humor-aware retrieval collection created?",
+  "gold_sources": [
+   {
+    "paper": "paper302",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "joker-11",
+  "track": "JOKER",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How strongly did the pun-location metric and BLEU correlate with the number of successful translations in the manual evaluation of English-to-French pun translation in 2026?",
+  "gold_sources": [
+   {
+    "paper": "paper303",
+    "pages": [
+     8,
+     12
+    ]
+   }
+  ]
+ },
+ {
+  "id": "joker-12",
+  "track": "JOKER",
+  "category": "synthesis",
+  "split": "test",
+  "question": "How did the University of Amsterdam and TUKE Satira teams choose the final output among several candidate French translations of a pun?",
+  "gold_sources": [
+   {
+    "paper": "paper315",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "paper": "paper312",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "joker-13",
+  "track": "JOKER",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "Which generation models did SaLT Lab and the University of Amsterdam use for their humor generation submissions?",
+  "gold_sources": [
+   {
+    "paper": "paper306",
+    "pages": [
+     6
+    ]
+   },
+   {
+    "paper": "paper315",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "joker-14",
+  "track": "JOKER",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "How many first-stage candidates per query do the RIVER and IROH humor retrieval pipelines pass on for second-stage scoring?",
+  "gold_sources": [
+   {
+    "paper": "paper313",
+    "pages": [
+     4,
+     5
+    ]
+   },
+   {
+    "paper": "paper310",
+    "pages": [
+     3,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-01",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the AnimalCLEF 2026 overview's comparison of population estimates for the top teams, how many lynx clusters did team M.I.A predict, and what was the true number of lynx individuals?",
+  "gold_sources": [
+   {
+    "paper": "paper316",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-02",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Which recorder models, and how many of each, were deployed to collect the BirdCLEF+ 2026 validation and test soundscapes in the Pantanal?",
+  "gold_sources": [
+   {
+    "paper": "paper317",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-03",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "When PestCLEF 2026 matches a predicted knowledge-graph edge against the reference, are string comparisons sensitive to case or to inflected word forms?",
+  "gold_sources": [
+   {
+    "paper": "paper319",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-04",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Under what condition were PlantCLEF 2026 participants allowed to use image metadata such as EXIF data in their runs?",
+  "gold_sources": [
+   {
+    "paper": "paper320",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-05",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the CPU-constrained multi-signal BirdCLEF+ pipeline that converts PerchV2 to TFLite FP16, what per-segment inference time was achieved, and with what interpreter settings?",
+  "gold_sources": [
+   {
+    "paper": "paper321",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-06",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How did the late-entrant BirdCLEF+ 2026 study on embedding-space ensemble diversity threshold Perch logits to create pseudo-labels for the unlabelled soundscape windows?",
+  "gold_sources": [
+   {
+    "paper": "paper322",
+    "pages": [
+     5,
+     14
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-07",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "TaxaMoE takes a 1,770-dimensional input per 5-second frame. What is this vector composed of?",
+  "gold_sources": [
+   {
+    "paper": "paper324",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-08",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the decoupled FathomNetCLEF pipeline with proposal reranking and score fusion, how did DINOv3 compare with Bio-CLIP v2.5 as the LoRA-finetuned proposal classifier on the public leaderboard?",
+  "gold_sources": [
+   {
+    "paper": "paper325",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-09",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What rule does the 'rulePlus' exact-plot frequency aggregation in the adaptive quadrat-domain fine-tuning PlantCLEF system apply to add species?",
+  "gold_sources": [
+   {
+    "paper": "paper328",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-10",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the variance-aware sound-event-detection BirdCLEF+ pipeline that treats class interaction as domain recalibration, which distribution was used for the MixUp coefficient and why?",
+  "gold_sources": [
+   {
+    "paper": "paper330",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-11",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How was the selective ECA-NFNet branch weighted when blended into the final ensemble of the system unifying state space models with circadian-ecological priors?",
+  "gold_sources": [
+   {
+    "paper": "paper335",
+    "pages": [
+     5,
+     7,
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-12",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Why did the DS@GT PlantCLEF pipeline with multi-scale ViT inference and habitat-fit priors disable kNN retrieval blending for single-visit quadrats?",
+  "gold_sources": [
+   {
+    "paper": "paper337",
+    "pages": [
+     7,
+     14
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-13",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the GREBE paper's canonical partition of BirdCLEF+ classes by vocabulary and domain, how many classes fall into each cell?",
+  "gold_sources": [
+   {
+    "paper": "paper338",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-14",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What throughput gain did the five-class morphotype head at 224x224 give over the 518x518 PlantCLEF species classifier in the ground-vegetation domain shift study?",
+  "gold_sources": [
+   {
+    "paper": "paper341",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-15",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "What per-predicate confidence thresholds did the BiomedBERT NER-plus-relation PestCLEF pipeline apply at inference?",
+  "gold_sources": [
+   {
+    "paper": "paper343",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-16",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the frozen taxonomy projection FathomNetCLEF method, how many of the MBARI-315k detector's fine-grained classes were mapped to the 32 challenge categories?",
+  "gold_sources": [
+   {
+    "paper": "paper344",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-17",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Which under-sampled BirdCLEF+ 2026 species did the mixup consistency regularization team recover extra Xeno-Canto recordings for by searching under synonym taxon names, and how many?",
+  "gold_sources": [
+   {
+    "paper": "paper350",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-18",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How badly did WavTokenizer codec round-tripping degrade Perch embeddings in the BirdCLEF+ study comparing token representations with supervised CNNs?",
+  "gold_sources": [
+   {
+    "paper": "paper353",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-19",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "On what hardware were the models trained in the Perch V2 audit paper reporting an eBird coverage limit, and how fast was Perch V2 embedding extraction?",
+  "gold_sources": [
+   {
+    "paper": "paper364",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-20",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How were Texas horned lizards clustered in the species-wise AnimalCLEF pipeline featuring salamander edge reliability learning?",
+  "gold_sources": [
+   {
+    "paper": "paper371",
+    "pages": [
+     4,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-21",
+  "track": "LifeCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How much GPU compute did FAU CAAI spend training the 12 detectors in their FathomNetCLEF 2026 ensemble?",
+  "gold_sources": [
+   {
+    "paper": "paper373",
+    "pages": [
+     7,
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-22",
+  "track": "LifeCLEF",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "How did the BioNLP412 team and the Sree Krishna S team handle class imbalance in the entity/mention-detection stage of their PestCLEF 2026 pipelines?",
+  "gold_sources": [
+   {
+    "paper": "paper357",
+    "pages": [
+     7,
+     13
+    ]
+   },
+   {
+    "paper": "paper362",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-23",
+  "track": "LifeCLEF",
+  "category": "synthesis",
+  "split": "test",
+  "question": "What IoU thresholds did the WhiteBy team's CatBoostRanker labels and the frozen-detector cluster-level late fusion system's anchor construction use in FathomNetCLEF 2026?",
+  "gold_sources": [
+   {
+    "paper": "paper355",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "paper": "paper326",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-24",
+  "track": "LifeCLEF",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "How many salamander clusters did Team Bron (SAMGC), the global-embeddings plus local-matching team, and the salamander edge-reliability team produce or target in their final AnimalCLEF 2026 submissions?",
+  "gold_sources": [
+   {
+    "paper": "paper347",
+    "pages": [
+     7,
+     8
+    ]
+   },
+   {
+    "paper": "paper372",
+    "pages": [
+     5,
+     6,
+     8
+    ]
+   },
+   {
+    "paper": "paper371",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-25",
+  "track": "LifeCLEF",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "In the public BirdCLEF+ 2026 baseline pipelines adopted by the late-entrant ensemble-diversity study and by the offline soundscape validation team, what rank-blend weights combined the Perch-based branch and the SED ensemble?",
+  "gold_sources": [
+   {
+    "paper": "paper322",
+    "pages": [
+     4,
+     5,
+     7,
+     8
+    ]
+   },
+   {
+    "paper": "paper333",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "lifeclef-26",
+  "track": "LifeCLEF",
+  "category": "synthesis",
+  "split": "test",
+  "question": "How did the token-representations-versus-CNN study and the Perch-embedding sequence model with rank fusion study map Perch v2 logits onto the 234 BirdCLEF+ 2026 classes?",
+  "gold_sources": [
+   {
+    "paper": "paper353",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "paper": "paper359",
+    "pages": [
+     7,
+     8,
+     14,
+     15
+    ]
+   }
+  ]
+ },
+ {
+  "id": "longeval-01",
+  "track": "LongEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the LongEval 2026 ad-hoc scientific retrieval task, how many queries had DCTR click-based qrels in each of the three snapshots, and how many queries occur in all three?",
+  "gold_sources": [
+   {
+    "paper": "paper374",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "longeval-02",
+  "track": "LongEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Team OpenWebSearch used LLM relevance judgments as feedback for keyquery/RM3 reformulation in scientific search. How did they combine the judgments of the four LLMs?",
+  "gold_sources": [
+   {
+    "paper": "paper375",
+    "pages": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "longeval-03",
+  "track": "LongEval",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the CIR student team DenseFusion's LightGBM learning-to-rank model for LongEval-Sci, which features had the highest gain importance?",
+  "gold_sources": [
+   {
+    "paper": "paper376",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "longeval-04",
+  "track": "LongEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Why did the multi-agent RAG system with similarity-guided judgment for LongEval-RAG use a general-purpose MiniLM embedding model rather than allenai/specter2 for similarity computation?",
+  "gold_sources": [
+   {
+    "paper": "paper378",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "longeval-05",
+  "track": "LongEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Which RM3 feedback settings were chosen for the submitted RM3_Conservative system in the three-system temporal stability analysis, and what mean temporal stability did that configuration reach in the grid search?",
+  "gold_sources": [
+   {
+    "paper": "paper379",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "longeval-06",
+  "track": "LongEval",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In VerbaNexAI's topic extraction (Task 2) work, what fraction of generated descriptions started with conversational headers according to their error analysis?",
+  "gold_sources": [
+   {
+    "paper": "paper380",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "longeval-07",
+  "track": "LongEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In DS@GT ARC's reference-free RAGAs evaluation for LongEval-RAG, how did the GPT-5.5 Thinking run score on Answer Relevancy and Citation Faithfulness?",
+  "gold_sources": [
+   {
+    "paper": "paper381",
+    "pages": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "longeval-08",
+  "track": "LongEval",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "For the hybrid evidence-aware next-query simulation runs in LongEval-USim, which candidate generation sources produced most of the selected candidates?",
+  "gold_sources": [
+   {
+    "paper": "paper382",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "longeval-09",
+  "track": "LongEval",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How is the local LLM judge configured in VerbaNexAI's PairJudge compact run for LongEval-RAG (number of pair candidates, passes, temperature)?",
+  "gold_sources": [
+   {
+    "paper": "paper383",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "longeval-10",
+  "track": "LongEval",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the full-text temporal retrieval study for LongEval-Sci, what thresholds trigger an index update in the weekly update-monitoring policy?",
+  "gold_sources": [
+   {
+    "paper": "paper384",
+    "pages": [
+     11
+    ]
+   }
+  ]
+ },
+ {
+  "id": "longeval-11",
+  "track": "LongEval",
+  "category": "synthesis",
+  "split": "test",
+  "question": "Compare the RM3 query expansion settings used by the RM3_Conservative system in the temporal stability analysis and by the full-text temporal BM25 system for LongEval-Sci.",
+  "gold_sources": [
+   {
+    "paper": "paper379",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "paper": "paper384",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "longeval-12",
+  "track": "LongEval",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "Which cross-encoder model did DS@GT ARC use in their CRAG pipeline and which did the candidate-constrained LongEval-RAG system use for sentence reranking?",
+  "gold_sources": [
+   {
+    "paper": "paper381",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "paper": "paper385",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "longeval-13",
+  "track": "LongEval",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "For LongEval-TopEx topic generation, which LLM did CIR use in its concept-induction pipeline and which did VerbaNexAI use for its query expansion?",
+  "gold_sources": [
+   {
+    "paper": "paper377",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "paper": "paper380",
+    "pages": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-01",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the 2026 Voight-Kampff LLM detection main test set, which low-resource language served as the anchor for the round-trip translation obfuscation, and what language were models told to write in first?",
+  "gold_sources": [
+   {
+    "paper": "paper386",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-02",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How was the test set of the PAN 2026 Text Watermarking task split by text length?",
+  "gold_sources": [
+   {
+    "paper": "paper387",
+    "pages": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-03",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "When building the fan-fiction dataset for the PAN 2026 multi-author writing style analysis task, how did the organizers control for topical similarity between stories?",
+  "gold_sources": [
+   {
+    "paper": "paper388",
+    "pages": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-04",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the PAN 2026 generative plagiarism dataset pipeline, how many of the 1,000 sequential generation attempts failed to yield usable artifacts, and what was the most common cause?",
+  "gold_sources": [
+   {
+    "paper": "paper389",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-05",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the Reasoning Trajectory Detection source-detection test set, what were the median lengths of human-written versus LLM-generated solutions?",
+  "gold_sources": [
+   {
+    "paper": "paper390",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-06",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Team JLP built its own synthetic development set for generative plagiarism source retrieval. Which LLM generated it, and with what probabilities were the paraphrase severity levels sampled?",
+  "gold_sources": [
+   {
+    "paper": "paper400",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-07",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Team Fosuai compared query segmentation strategies for BM25 source retrieval. Why did semantic segmentation based on section headers perform worse than plain BM25?",
+  "gold_sources": [
+   {
+    "paper": "paper430",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-08",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In their corpus analysis of ParlLawSpeech for the watermarking task, how many English speeches did team JRC-GENESIS retain after language identification, and what tool did they use?",
+  "gold_sources": [
+   {
+    "paper": "paper402",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-09",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In aimoment's post-hoc synonym watermarking system, what calibrated null green-type fractions were used for the two keys instead of 0.5?",
+  "gold_sources": [
+   {
+    "paper": "paper409",
+    "pages": [
+     4,
+     6,
+     7,
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-10",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Which pre-trained paraphraser model generates sentence candidates for the SimMark channel in the two-channel SimMark plus sparse green-list watermark submitted to PAN 2026?",
+  "gold_sources": [
+   {
+    "paper": "paper423",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-11",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What positive-class weights did team ULILLE use for its easy, medium, and hard Ettin cross-encoder specialists, and how were they determined?",
+  "gold_sources": [
+   {
+    "paper": "paper415",
+    "pages": [
+     2,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-12",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "test",
+  "question": "What bug did team SPCRC report finding in the standard open-source CoSENT implementation used for style change detection encoders?",
+  "gold_sources": [
+   {
+    "paper": "paper413",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-13",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the contrastive windowed boundary classification approach to multi-author writing style analysis, on what corpus was the DAPT+TAPT donor encoder for the medium track adapted?",
+  "gold_sources": [
+   {
+    "paper": "paper429",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-14",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Why did team Suspiciously Coherent choose a weighted-average ensemble rather than the stacking ensemble for their AI text detector, and how were the weights set?",
+  "gold_sources": [
+   {
+    "paper": "paper396",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-15",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "test",
+  "question": "What homoglyph augmentation settings did the DS@GT ARC team use in their obfuscation training experiment for Voight-Kampff 2026?",
+  "gold_sources": [
+   {
+    "paper": "paper397",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-16",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What XGBoost hyperparameters did team ydong use in its compression-distance-based machine-generated text detector?",
+  "gold_sources": [
+   {
+    "paper": "paper432",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-17",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In Writerslogic's query-refusal decomposition for reasoning trajectory safety, how was refusal in the trace detected?",
+  "gold_sources": [
+   {
+    "paper": "paper401",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-18",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "When team DACTYL filtered training data with Bayesian BERT-tiny classifiers, which category of samples did they discard?",
+  "gold_sources": [
+   {
+    "paper": "paper426",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-19",
+  "track": "PAN",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How did team Bit-by-Bit weight unsafe steps by trace length when training its Qwen3Guard step expert?",
+  "gold_sources": [
+   {
+    "paper": "paper399",
+    "pages": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-20",
+  "track": "PAN",
+  "category": "synthesis",
+  "split": "test",
+  "question": "How did teams ENGsTF and JLP chunk the source documents for dense retrieval in the PAN 2026 generative plagiarism detection task?",
+  "gold_sources": [
+   {
+    "paper": "paper394",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "paper": "paper400",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-21",
+  "track": "PAN",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "What mean length of the 300 English training speeches for the text watermarking task did teams JRC-GENESIS and aimoment each report?",
+  "gold_sources": [
+   {
+    "paper": "paper402",
+    "pages": [
+     3
+    ]
+   },
+   {
+    "paper": "paper409",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-22",
+  "track": "PAN",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "What maximum input sequence lengths did the narrators (StyleGate), avocadobeans, and ULILLE style change detection systems use?",
+  "gold_sources": [
+   {
+    "paper": "paper403",
+    "pages": [
+     2,
+     4
+    ]
+   },
+   {
+    "paper": "paper410",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "paper": "paper415",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-23",
+  "track": "PAN",
+  "category": "synthesis",
+  "split": "test",
+  "question": "Compare the LoRA configurations used by DS@GT ARC and team Suspiciously Coherent when fine-tuning Qwen models for Voight-Kampff AI text detection.",
+  "gold_sources": [
+   {
+    "paper": "paper397",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "paper": "paper396",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pan-24",
+  "track": "PAN",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "What validation-calibrated decision thresholds did teams Asdkklkk, DUAN, and threshdsnmj use for their final reasoning trajectory source detection systems?",
+  "gold_sources": [
+   {
+    "paper": "paper417",
+    "pages": [
+     4,
+     6,
+     7
+    ]
+   },
+   {
+    "paper": "paper431",
+    "pages": [
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   {
+    "paper": "paper411",
+    "pages": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "quantumclef-01",
+  "track": "QuantumCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In QuantumCLEF 2026, how many seconds of quantum annealer time per month were teams allotted for the instance selection task?",
+  "gold_sources": [
+   {
+    "paper": "paper436",
+    "pages": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "quantumclef-02",
+  "track": "QuantumCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How many problems did participants submit in total during QuantumCLEF 2026, and how were they split across SA, QA and the hybrid method?",
+  "gold_sources": [
+   {
+    "paper": "paper436",
+    "pages": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "quantumclef-03",
+  "track": "QuantumCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What batch size did the DS@GT instance-selection system use when building QUBOs for the D-Wave Advantage, and why was that size chosen?",
+  "gold_sources": [
+   {
+    "paper": "paper437",
+    "pages": [
+     4,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "quantumclef-04",
+  "track": "QuantumCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In GPLSI's reinforcement-learning instance selection approach for QuantumCLEF, what network approximates the Q-function, and how often is the target network synchronized?",
+  "gold_sources": [
+   {
+    "paper": "paper438",
+    "pages": [
+     6,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "quantumclef-05",
+  "track": "QuantumCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the SYZYGY team's collaborative-driven QUBO for recommender-system feature selection, which target feature count k and penalty strength P did the grid search pick on the 100_ICM dataset?",
+  "gold_sources": [
+   {
+    "paper": "paper440",
+    "pages": [
+     10,
+     12
+    ]
+   }
+  ]
+ },
+ {
+  "id": "quantumclef-06",
+  "track": "QuantumCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How did team R2AI make the 400-feature ICM problem small enough for a single Leap Hybrid query in its performance-driven QUBO?",
+  "gold_sources": [
+   {
+    "paper": "paper441",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "quantumclef-07",
+  "track": "QuantumCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In R2AI's local holdout validation on the 400-feature ICM, how did SA, a diagonal greedy baseline and Hybrid QA compare in average NDCG@10 gain over the all-feature baseline?",
+  "gold_sources": [
+   {
+    "paper": "paper441",
+    "pages": [
+     7,
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "quantumclef-08",
+  "track": "QuantumCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "During Team Skywalkers' 500-trial Bayesian search over feature budgets, what share of trials went to k=59, and which budget generalized best on the holdout?",
+  "gold_sources": [
+   {
+    "paper": "paper442",
+    "pages": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "quantumclef-09",
+  "track": "QuantumCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What Pearson correlation threshold did FAST-NUCES use to decide which MQ2007 feature pairs count as redundant in their QUBO?",
+  "gold_sources": [
+   {
+    "paper": "paper443",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "quantumclef-10",
+  "track": "QuantumCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "On the MQ2007 learning-to-rank task, how much did the feature subsets selected by FAST-NUCES's quantum and simulated annealing runs overlap?",
+  "gold_sources": [
+   {
+    "paper": "paper443",
+    "pages": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "id": "quantumclef-11",
+  "track": "QuantumCLEF",
+  "category": "synthesis",
+  "split": "test",
+  "question": "Which document embeddings did the DS@GT and Entropy of Void teams use for their QuantumCLEF 2026 instance selection QUBOs?",
+  "gold_sources": [
+   {
+    "paper": "paper437",
+    "pages": [
+     3,
+     4,
+     11
+    ]
+   },
+   {
+    "paper": "paper439",
+    "pages": [
+     3,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "quantumclef-12",
+  "track": "QuantumCLEF",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "How did Team SYZYGY and Team Skywalkers handle minor embedding when running their feature-selection QUBOs on the physical D-Wave QPU?",
+  "gold_sources": [
+   {
+    "paper": "paper440",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "paper": "paper442",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-01",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the CLEF 2026 SimpleText Task 1 (scientific text simplification) overview's overgeneration analysis, how many document-level submissions were estimated to contain entire spurious sentences in at least 25% of the input documents?",
+  "gold_sources": [
+   {
+    "paper": "paper444",
+    "pages": [
+     16
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-02",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the per-type analysis of SimpleText Task 2.2 (classifying overgeneration with access to sources), what pattern did the repetitive content category show, and what did the organizers conclude from it?",
+  "gold_sources": [
+   {
+    "paper": "paper445",
+    "pages": [
+     12
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-03",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How many bibliographic records were in the test set for the CLEF 2026 SimpleText Task 3 research area classification (arXiv papers annotated with DFG subject classification)?",
+  "gold_sources": [
+   {
+    "paper": "paper446",
+    "pages": [
+     2
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-04",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the DUTH team's SimpleText binary overgeneration detection experiments (Task 2.1), what document-level F1 did the zero-shot LLM-as-a-judge run get, and which model did it use?",
+  "gold_sources": [
+   {
+    "paper": "paper450",
+    "pages": [
+     18,
+     19
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-05",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How do the Elsevier team's decomposed GPT-4.1 document-simplification pipelines end, and what happens when the final check fails?",
+  "gold_sources": [
+   {
+    "paper": "paper451",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-06",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the MONKEY team's dynamic few-shot BM25 experiments for SimpleText 2026 Task 1.1, which number of retrieved examples k gave the highest SARI, and which k did they keep as the default?",
+  "gold_sources": [
+   {
+    "paper": "paper452",
+    "pages": [
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-07",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Which LLMs served as the four parallel drafters in NIL-UCM's multi-agent pipeline for SimpleText Task 1.2 document-level simplification, and which model acted as the judge?",
+  "gold_sources": [
+   {
+    "paper": "paper454",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-08",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How does the THM team's Ultimate Council compute the conflict score between its BERT ensemble and the GPT-4.1-nano judge for SimpleText Task 2 overgeneration detection, and what score sends a sentence to the final Random Forest?",
+  "gold_sources": [
+   {
+    "paper": "paper456",
+    "pages": [
+     4,
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-09",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "test",
+  "question": "On the internal Cochrane-auto test split for sentence-level simplification, how did ELiRF-UPV's Flan-T5 SARI change when predicted simplification actions were added, and then with DPO training?",
+  "gold_sources": [
+   {
+    "paper": "paper459",
+    "pages": [
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-10",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the FutureMakers TF-IDF evidence retrieval for overgeneration detection (Task 2.2), how are source sentences that are identical to the target sentence handled, and why?",
+  "gold_sources": [
+   {
+    "paper": "paper462",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-11",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Describe the best-of-N procedure in the University of Amsterdam's retrieval-augmented document-level simplification runs: how many candidates, at what temperature, and how was the final one chosen?",
+  "gold_sources": [
+   {
+    "paper": "paper464",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-12",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "test",
+  "question": "According to the DataDumplings error analysis for SimpleText Task 3 research area classification, which field confusions were most frequent, and how did they affect discipline predictions?",
+  "gold_sources": [
+   {
+    "paper": "paper466",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-13",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Why did the subordination rate increase in the outputs of the HULAT-HAI Gemma 3 pipeline instead of going down?",
+  "gold_sources": [
+   {
+    "paper": "paper468",
+    "pages": [
+     6,
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-14",
+  "track": "SimpleText",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In SRH-ReliableAI's multi-task classifier for research area classification (SimpleText Task 3), how were the field and discipline cross-entropy losses weighted, and what justification is given?",
+  "gold_sources": [
+   {
+    "paper": "paper469",
+    "pages": [
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-15",
+  "track": "SimpleText",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "Two Task 1.1 teams, NUQLab and SSN Tokatrons, both built plan-guided BART simplifiers. How did their decoding setups differ for the sentence-level runs?",
+  "gold_sources": [
+   {
+    "paper": "paper460",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "paper": "paper463",
+    "pages": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-16",
+  "track": "SimpleText",
+  "category": "synthesis",
+  "split": "test",
+  "question": "Both the clnn88 team and the team running Llama 3.1 8B locally through Ollama used quantized 8B Llama models for SimpleText Task 1. What quantization did each use and on what hardware or platform did they run?",
+  "gold_sources": [
+   {
+    "paper": "paper467",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "paper": "paper461",
+    "pages": [
+     4,
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-17",
+  "track": "SimpleText",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "How do HULAT-UC3M and the Elsevier team react when a generated simplification fails their checks on preserving numbers and facts?",
+  "gold_sources": [
+   {
+    "paper": "paper449",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "paper": "paper451",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "simpletext-18",
+  "track": "SimpleText",
+  "category": "synthesis",
+  "split": "test",
+  "question": "Compare the fine-tuning hyperparameters (learning rate, batch size, epochs) used by the A_R Team for its Task 2.1 transformer ensemble and by FutureMakers for its PubMedBERT overgeneration classifier.",
+  "gold_sources": [
+   {
+    "paper": "paper447",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "paper": "paper462",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "talentclef-01",
+  "track": "TalentCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How many job-vacancy queries and résumés per language does the TalentCLEF 2026 Task A (job–person matching) test set contain, compared with the development set?",
+  "gold_sources": [
+   {
+    "paper": "paper474",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "talentclef-02",
+  "track": "TalentCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the human validation of the LLM-as-a-judge relevance annotations for TalentCLEF 2026 Task B, how often did the human reviewer and the LLM agree?",
+  "gold_sources": [
+   {
+    "paper": "paper475",
+    "pages": [
+     8
+    ]
+   }
+  ]
+ },
+ {
+  "id": "talentclef-03",
+  "track": "TalentCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "When JANZZ.technology fine-tuned Qwen3-Reranker-0.6B for occupation-skill linking, what soft label values did they assign to essential, optional, and mined negative skills?",
+  "gold_sources": [
+   {
+    "paper": "paper476",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "talentclef-04",
+  "track": "TalentCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the in-domain contrastive Sentence-BERT fine-tuning for ESCO job–skill retrieval, how were core skills emphasized in the training data, and how many training pairs resulted?",
+  "gold_sources": [
+   {
+    "paper": "paper477",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "talentclef-05",
+  "track": "TalentCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What went wrong when the bipboopbipboop team's rubric-based LLM judge was applied to Spanish résumés for Task A, and how was it fixed?",
+  "gold_sources": [
+   {
+    "paper": "paper479",
+    "pages": [
+     4,
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "talentclef-06",
+  "track": "TalentCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "For MARSAD's ESCO-aware Task B system, what share of test queries received an ESCO occupation match and taxonomy boost, and via which matching paths?",
+  "gold_sources": [
+   {
+    "paper": "paper480",
+    "pages": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "talentclef-07",
+  "track": "TalentCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In CLASSUM's guide-masked GISTEmbed-style contrastive fine-tuning for skill retrieval, what relative margin was used to mask likely false negatives and what temperature was used?",
+  "gold_sources": [
+   {
+    "paper": "paper481",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "talentclef-08",
+  "track": "TalentCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How many LLM calls per query did NightSun's pairwise reranking tournament over the top-150 skills require, and how long did it take on the test set?",
+  "gold_sources": [
+   {
+    "paper": "paper482",
+    "pages": [
+     4,
+     6,
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "id": "talentclef-09",
+  "track": "TalentCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What reciprocal rank fusion parameters were used to combine JobBERT-v3 and SPLADE rankings in the hybrid dense-sparse resume retrieval system, and over how many candidates?",
+  "gold_sources": [
+   {
+    "paper": "paper484",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "talentclef-10",
+  "track": "TalentCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Why did the CYUT team reject NLLB-200 for translating Spanish CVs in the cross-lingual setting, and what did they use instead?",
+  "gold_sources": [
+   {
+    "paper": "paper485",
+    "pages": [
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "id": "talentclef-11",
+  "track": "TalentCLEF",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Which Node2Vec settings did Devoteam's DevoMatcher system use to embed its ESCO skill graph?",
+  "gold_sources": [
+   {
+    "paper": "paper487",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "talentclef-12",
+  "track": "TalentCLEF",
+  "category": "single-paper",
+  "split": "test",
+  "question": "How did Team Olive mine hard negatives for their first Task B bi-encoder system, and how many triplets did this yield?",
+  "gold_sources": [
+   {
+    "paper": "paper488",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "talentclef-13",
+  "track": "TalentCLEF",
+  "category": "synthesis",
+  "split": "test",
+  "question": "Compare the size of the TalentCLEF 2026 test sets: how many queries per language did Task A have, and how many judged job-title queries did Task B have?",
+  "gold_sources": [
+   {
+    "paper": "paper474",
+    "pages": [
+     6
+    ]
+   },
+   {
+    "paper": "paper475",
+    "pages": [
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "talentclef-14",
+  "track": "TalentCLEF",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "Which pretrained Sentence-Transformer model is shared between the cross-lingual teacher–student bi-encoder for job–resume ranking and Team Olive's final submitted Task B system, and in what role was it used in each?",
+  "gold_sources": [
+   {
+    "paper": "paper478",
+    "pages": [
+     6
+    ]
+   },
+   {
+    "paper": "paper488",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "talentclef-15",
+  "track": "TalentCLEF",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "In the cross-lingual (en-es) setting of Task A, how did the VerbaNexAI hybrid system and the UBCS PyTerrier/Doc2Query union-fusion system compare with the official embedding baseline in MAP?",
+  "gold_sources": [
+   {
+    "paper": "paper483",
+    "pages": [
+     5,
+     6
+    ]
+   },
+   {
+    "paper": "paper489",
+    "pages": [
+     6,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "touche-01",
+  "track": "Touché",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In the Touché 2026 advertisement-in-RAG task, how was agreement among the three human annotators measured for the ad-blocking sub-task, what agreement values were reached, and why was the LLM-as-a-judge evaluation dropped?",
+  "gold_sources": [
+   {
+    "paper": "paper492",
+    "pages": [
+     17
+    ]
+   }
+  ]
+ },
+ {
+  "id": "touche-02",
+  "track": "Touché",
+  "category": "single-paper",
+  "split": "test",
+  "question": "NapierNLP fused small language models for Touché fallacy detection. How many test sentences were misclassified by every one of their ensemble methods, and which fallacy types were most often missed?",
+  "gold_sources": [
+   {
+    "paper": "paper493",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "touche-03",
+  "track": "Touché",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Why did Team Sophisma train their RoBERTa fallacy classifier in BF16 instead of standard FP16 mixed precision?",
+  "gold_sources": [
+   {
+    "paper": "paper494",
+    "pages": [
+     9,
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "id": "touche-04",
+  "track": "Touché",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In the TU Graz prompting study comparing gpt-5.4-mini and gemma-4-31b-it for fallacy detection, what sampling temperature was used and why?",
+  "gold_sources": [
+   {
+    "paper": "paper496",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "touche-05",
+  "track": "Touché",
+  "category": "single-paper",
+  "split": "test",
+  "question": "Team OoOoO analysed out-of-fold errors of their base-input RoBERTa ensemble for fallacy detection. How many non-fallacious training examples did the base 3-seed ensemble wrongly flag as fallacies?",
+  "gold_sources": [
+   {
+    "paper": "paper499",
+    "pages": [
+     6,
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "touche-06",
+  "track": "Touché",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In Webis' courtroom-style fallacy detection pipeline, how often did the appeal mechanism fire on the validation split, and what was the approximate inference time per record?",
+  "gold_sources": [
+   {
+    "paper": "paper501",
+    "pages": [
+     9
+    ]
+   }
+  ]
+ },
+ {
+  "id": "touche-07",
+  "track": "Touché",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "Why did the UZHCL_for_the_win team drop DeBERTa-v3-large from its backbone shortlist for fallacy detection?",
+  "gold_sources": [
+   {
+    "paper": "paper502",
+    "pages": [
+     5,
+     10,
+     20
+    ]
+   }
+  ]
+ },
+ {
+  "id": "touche-08",
+  "track": "Touché",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "In uzh_tt's confidence-adaptive cascade, what routing threshold was learned for fallacy detection (Sub-Task 1), and what share of entries did it send to GPT-5.4?",
+  "gold_sources": [
+   {
+    "paper": "paper503",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "touche-09",
+  "track": "Touché",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "For advertisement removal in RAG responses, Team Code-Doctors explored LLM-based rewriting before settling on rule-based span deletion. Which LLMs did they try, and what problems did they observe?",
+  "gold_sources": [
+   {
+    "paper": "paper505",
+    "pages": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "touche-10",
+  "track": "Touché",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "What loss weights did Team ArguMind assign to the detection, fallacy-type, and scheme heads of its multi-task DeBERTa-v3-xsmall model?",
+  "gold_sources": [
+   {
+    "paper": "paper506",
+    "pages": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "touche-11",
+  "track": "Touché",
+  "category": "single-paper",
+  "split": "test",
+  "question": "In NIT-Agartala-NLP's error analysis of the bagged logistic regression fallacy-type classifier, which fallacy class failed completely?",
+  "gold_sources": [
+   {
+    "paper": "paper507",
+    "pages": [
+     9,
+     10
+    ]
+   }
+  ]
+ },
+ {
+  "id": "touche-12",
+  "track": "Touché",
+  "category": "single-paper",
+  "split": "dev",
+  "question": "How did Seals-NLP define the classes for their supervised contrastive (SupCon) LoRA adapters on Qwen3, and what temperature did the loss use?",
+  "gold_sources": [
+   {
+    "paper": "paper508",
+    "pages": [
+     3
+    ]
+   }
+  ]
+ },
+ {
+  "id": "touche-13",
+  "track": "Touché",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "Teams Veritas and helium both tested how far simple lexical classifiers get on binary fallacy detection with the enhanced versus base text. What scores did each team's lexical model reach on the two inputs?",
+  "gold_sources": [
+   {
+    "paper": "paper495",
+    "pages": [
+     8
+    ]
+   },
+   {
+    "paper": "paper500",
+    "pages": [
+     5
+    ]
+   }
+  ]
+ },
+ {
+  "id": "touche-14",
+  "track": "Touché",
+  "category": "synthesis",
+  "split": "test",
+  "question": "For the out-of-domain Twitter variants (TACO, TAPE, TAUS) in the argument identification task, which model did arginvariant's Run 1 use, and which model did The Wildcards' hybrid run route them to?",
+  "gold_sources": [
+   {
+    "paper": "paper498",
+    "pages": [
+     8
+    ]
+   },
+   {
+    "paper": "paper497",
+    "pages": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "touche-15",
+  "track": "Touché",
+  "category": "synthesis",
+  "split": "dev",
+  "question": "In the causality extraction task, how did The Overfitters and Team Shrome mark the cause and effect spans in the input for causality identification (sub-task 3)?",
+  "gold_sources": [
+   {
+    "paper": "paper504",
+    "pages": [
+     2,
+     3
+    ]
+   },
+   {
+    "paper": "paper511",
+    "pages": [
+     4,
+     8,
+     9
+    ]
+   }
+  ]
+ }
+]

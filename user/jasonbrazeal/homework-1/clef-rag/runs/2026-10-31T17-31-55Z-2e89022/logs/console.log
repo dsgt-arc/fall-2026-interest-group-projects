@@ -1,0 +1,199 @@
+[10:31:55] baseline: starting (full, {'candidates': 20, 'semantic_weight': 0.5, 'rrf_c': 60, 'prepend_intro': True, 'top_k': 6, 'shuffle': False})
+[10:32:05] baseline: retrieval 25/180
+[10:32:11] baseline: retrieval 50/180
+[10:32:17] baseline: retrieval 75/180
+[10:32:24] baseline: retrieval 100/180
+[10:32:30] baseline: retrieval 125/180
+[10:32:36] baseline: retrieval 150/180
+[10:32:43] baseline: retrieval 175/180
+[10:32:44] baseline: retrieval 180/180
+[10:32:47] baseline: generation 10/60
+[10:32:47] baseline: generation 20/60
+[10:32:47] baseline: generation 30/60
+[10:32:47] baseline: generation 40/60
+[10:32:48] baseline: generation 50/60
+[10:33:04] baseline: generation 60/60
+[10:33:04] baseline: judging 10/43
+[10:33:04] baseline: judging 20/43
+[10:33:04] baseline: judging 30/43
+[10:33:04] baseline: judging 40/43
+[10:33:49] baseline: judging 43/43
+[10:33:49] baseline: done; nDCG@6 0.481
+[10:33:50] dim-512: starting (dim-512, {'candidates': 20, 'semantic_weight': 0.5, 'rrf_c': 60, 'prepend_intro': True, 'top_k': 6, 'shuffle': False})
+[10:34:03] dim-512: retrieval 25/180
+[10:34:09] dim-512: retrieval 50/180
+[10:34:16] dim-512: retrieval 75/180
+[10:34:22] dim-512: retrieval 100/180
+[10:34:29] dim-512: retrieval 125/180
+[10:34:35] dim-512: retrieval 150/180
+[10:34:41] dim-512: retrieval 175/180
+[10:34:42] dim-512: retrieval 180/180
+[10:34:45] dim-512: generation 10/60
+[10:34:46] dim-512: generation 20/60
+[10:34:46] dim-512: generation 30/60
+[10:34:46] dim-512: generation 40/60
+[10:34:46] dim-512: generation 50/60
+[10:34:57] dim-512: generation 60/60
+[10:34:57] dim-512: judging 10/45
+[10:34:57] dim-512: judging 20/45
+[10:34:57] dim-512: judging 30/45
+[10:34:57] dim-512: judging 40/45
+[10:35:06] dim-512: judging 45/45
+[10:35:07] dim-512: done; nDCG@6 0.487
+[10:35:07] dim-256: starting (dim-256, {'candidates': 20, 'semantic_weight': 0.5, 'rrf_c': 60, 'prepend_intro': True, 'top_k': 6, 'shuffle': False})
+[10:35:20] dim-256: retrieval 25/180
+[10:35:26] dim-256: retrieval 50/180
+[10:35:32] dim-256: retrieval 75/180
+[10:35:39] dim-256: retrieval 100/180
+[10:35:45] dim-256: retrieval 125/180
+[10:35:52] dim-256: retrieval 150/180
+[10:35:58] dim-256: retrieval 175/180
+[10:35:59] dim-256: retrieval 180/180
+[10:36:02] dim-256: generation 10/60
+[10:36:03] dim-256: generation 20/60
+[10:36:03] dim-256: generation 30/60
+[10:36:03] dim-256: generation 40/60
+[10:36:04] dim-256: generation 50/60
+[10:36:57] dim-256: generation 60/60
+[10:36:57] dim-256: judging 10/48
+[10:36:57] dim-256: judging 20/48
+[10:36:57] dim-256: judging 30/48
+[10:36:57] dim-256: judging 40/48
+[10:37:21] dim-256: judging 48/48
+[10:37:22] dim-256: done; nDCG@6 0.500
+[10:37:22] dim-128: starting (dim-128, {'candidates': 20, 'semantic_weight': 0.5, 'rrf_c': 60, 'prepend_intro': True, 'top_k': 6, 'shuffle': False})
+[10:37:37] dim-128: retrieval 25/180
+[10:37:44] dim-128: retrieval 50/180
+[10:37:51] dim-128: retrieval 75/180
+[10:37:57] dim-128: retrieval 100/180
+[10:38:04] dim-128: retrieval 125/180
+[10:38:11] dim-128: retrieval 150/180
+[10:38:17] dim-128: retrieval 175/180
+[10:38:19] dim-128: retrieval 180/180
+[10:38:22] dim-128: generation 10/60
+[10:38:22] dim-128: generation 20/60
+[10:38:23] dim-128: generation 30/60
+[10:38:37] dim-128: generation 40/60
+[10:38:37] dim-128: generation 50/60
+[10:38:49] dim-128: generation 60/60
+[10:38:49] dim-128: judging 10/44
+[10:38:49] dim-128: judging 20/44
+[10:38:49] dim-128: judging 30/44
+[10:38:49] dim-128: judging 40/44
+[10:39:12] dim-128: judging 44/44
+[10:39:13] dim-128: done; nDCG@6 0.485
+[10:39:13] candidates-10: starting (full, {'candidates': 10, 'semantic_weight': 0.5, 'rrf_c': 60, 'prepend_intro': True, 'top_k': 6, 'shuffle': False})
+[10:39:29] candidates-10: retrieval 25/180
+[10:39:37] candidates-10: retrieval 50/180
+[10:39:44] candidates-10: retrieval 75/180
+[10:39:51] candidates-10: retrieval 100/180
+[10:39:57] candidates-10: retrieval 125/180
+[10:40:03] candidates-10: retrieval 150/180
+[10:40:11] candidates-10: retrieval 175/180
+[10:40:12] candidates-10: retrieval 180/180
+[10:43:21] candidates-10: generation 10/60
+[10:46:44] candidates-10: generation 20/60
+[10:49:49] candidates-10: generation 30/60
+[10:52:11] candidates-10: generation 40/60
+[10:55:13] candidates-10: generation 50/60
+[10:57:37] candidates-10: generation 60/60
+[10:57:37] candidates-10: judging 10/45
+[10:57:37] candidates-10: judging 20/45
+[10:57:37] candidates-10: judging 30/45
+[10:57:54] candidates-10: judging 40/45
+[10:58:58] candidates-10: judging 45/45
+[10:59:00] candidates-10: done; nDCG@6 0.496
+[10:59:02] candidates-50: starting (full, {'candidates': 50, 'semantic_weight': 0.5, 'rrf_c': 60, 'prepend_intro': True, 'top_k': 6, 'shuffle': False})
+[10:59:18] candidates-50: retrieval 25/180
+[10:59:24] candidates-50: retrieval 50/180
+[10:59:31] candidates-50: retrieval 75/180
+[10:59:37] candidates-50: retrieval 100/180
+[10:59:44] candidates-50: retrieval 125/180
+[10:59:50] candidates-50: retrieval 150/180
+[10:59:56] candidates-50: retrieval 175/180
+[10:59:57] candidates-50: retrieval 180/180
+[11:03:12] candidates-50: generation 10/60
+[11:05:15] candidates-50: generation 20/60
+[11:08:35] candidates-50: generation 30/60
+[11:10:46] candidates-50: generation 40/60
+[11:13:01] candidates-50: generation 50/60
+[11:15:08] candidates-50: generation 60/60
+[11:15:09] candidates-50: judging 10/45
+[11:15:09] candidates-50: judging 20/45
+[11:15:09] candidates-50: judging 30/45
+[11:15:50] candidates-50: judging 40/45
+[11:16:41] candidates-50: judging 45/45
+[11:16:44] candidates-50: done; nDCG@6 0.482
+[11:16:46] dense-only: starting (full, {'candidates': 20, 'semantic_weight': 1.0, 'rrf_c': 60, 'prepend_intro': True, 'top_k': 6, 'shuffle': False})
+[11:17:03] dense-only: retrieval 25/180
+[11:17:09] dense-only: retrieval 50/180
+[11:17:15] dense-only: retrieval 75/180
+[11:17:22] dense-only: retrieval 100/180
+[11:17:29] dense-only: retrieval 125/180
+[11:17:35] dense-only: retrieval 150/180
+[11:17:41] dense-only: retrieval 175/180
+[11:17:43] dense-only: retrieval 180/180
+[11:20:52] dense-only: generation 10/60
+[11:23:59] dense-only: generation 20/60
+[11:26:03] dense-only: generation 30/60
+[11:28:23] dense-only: generation 40/60
+[11:31:03] dense-only: generation 50/60
+[11:33:15] dense-only: generation 60/60
+[11:33:16] dense-only: judging 10/42
+[11:33:16] dense-only: judging 20/42
+[11:33:16] dense-only: judging 30/42
+[11:34:04] dense-only: judging 40/42
+[11:34:09] dense-only: judging 42/42
+[11:34:12] dense-only: done; nDCG@6 0.470
+[11:34:15] bm25-only: starting (full, {'candidates': 20, 'semantic_weight': 0.0, 'rrf_c': 60, 'prepend_intro': True, 'top_k': 6, 'shuffle': False})
+[11:34:30] bm25-only: retrieval 25/180
+[11:34:36] bm25-only: retrieval 50/180
+[11:34:42] bm25-only: retrieval 75/180
+[11:34:48] bm25-only: retrieval 100/180
+[11:34:54] bm25-only: retrieval 125/180
+[11:35:01] bm25-only: retrieval 150/180
+[11:35:08] bm25-only: retrieval 175/180
+[11:35:09] bm25-only: retrieval 180/180
+[11:37:41] bm25-only: generation 10/60
+[11:39:20] bm25-only: generation 20/60
+[11:41:13] bm25-only: generation 30/60
+[11:43:57] bm25-only: generation 40/60
+[11:46:08] bm25-only: generation 50/60
+[11:47:55] bm25-only: generation 60/60
+[11:47:55] bm25-only: judging 10/38
+[11:47:55] bm25-only: judging 20/38
+[11:47:55] bm25-only: judging 30/38
+[11:48:41] bm25-only: judging 38/38
+[11:48:43] bm25-only: done; nDCG@6 0.459
+[11:48:45] no-intro: starting (full, {'candidates': 20, 'semantic_weight': 0.5, 'rrf_c': 60, 'prepend_intro': False, 'top_k': 6, 'shuffle': False})
+[11:49:02] no-intro: retrieval 25/180
+[11:49:09] no-intro: retrieval 50/180
+[11:49:15] no-intro: retrieval 75/180
+[11:49:21] no-intro: retrieval 100/180
+[11:49:28] no-intro: retrieval 125/180
+[11:49:34] no-intro: retrieval 150/180
+[11:49:41] no-intro: retrieval 175/180
+[11:49:42] no-intro: retrieval 180/180
+[11:52:45] no-intro: generation 10/60
+[11:54:31] no-intro: generation 20/60
+[11:57:33] no-intro: generation 30/60
+[12:00:07] no-intro: generation 40/60
+[12:02:47] no-intro: generation 50/60
+[12:04:48] no-intro: generation 60/60
+[12:04:48] no-intro: judging 10/43
+[12:04:48] no-intro: judging 20/43
+[12:04:48] no-intro: judging 30/43
+[12:05:18] no-intro: judging 40/43
+[12:05:33] no-intro: judging 43/43
+[12:05:35] no-intro: done; nDCG@6 0.711
+[12:05:38] shuffled-control: starting (full, {'candidates': 20, 'semantic_weight': 0.5, 'rrf_c': 60, 'prepend_intro': False, 'top_k': 6, 'shuffle': True})
+[12:05:53] shuffled-control: retrieval 25/180
+[12:05:54] shuffled-control: retrieval 50/180
+[12:05:54] shuffled-control: retrieval 75/180
+[12:05:54] shuffled-control: retrieval 100/180
+[12:05:54] shuffled-control: retrieval 125/180
+[12:05:55] shuffled-control: retrieval 150/180
+[12:05:55] shuffled-control: retrieval 175/180
+[12:05:55] shuffled-control: retrieval 180/180
+[12:05:55] shuffled-control: done; nDCG@6 0.000
+[12:05:55] Summary: runs/2026-10-31T17-31-55Z-2e89022/summary.md

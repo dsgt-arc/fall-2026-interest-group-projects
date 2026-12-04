@@ -1,0 +1,3 @@
+# Keep marimo from running the notebook on open; use Run all instead.
+[tool.marimo.runtime]
+auto_instantiate = false

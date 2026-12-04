@@ -1,0 +1,229 @@
+{
+  "system": "baseline",
+  "fingerprint": "a6c257af19c1703025ddbd105468b52bc23e1f6c4b51911a65eb73146275bd9e",
+  "embedding": {
+    "model": "embeddinggemma:300m",
+    "dimensions": null
+  },
+  "retriever": {
+    "candidates": 20,
+    "semantic_weight": 0.5,
+    "rrf_c": 60,
+    "prepend_intro": true,
+    "top_k": 6,
+    "shuffle": false
+  },
+  "generation_enabled": true,
+  "index": {
+    "directory": "/dsgt-arc/fall-2026-interest-group-projects/homework_1/clef-rag/index",
+    "generation": "build-24ab04d2f1214ed19513a0a0f5e9291e",
+    "chunks": 21046,
+    "dimensions": null,
+    "size_bytes": 344420944,
+    "ingest_seconds": 538.21
+  },
+  "retrieval": {
+    "n": 120,
+    "at_k": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "map": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.275,
+        "recall": 0.6466666666666666,
+        "hit_rate": 0.75,
+        "mrr": 0.3458333333333333,
+        "map": 0.30319444444444443,
+        "ndcg": 0.4098888614089894
+      },
+      "6": {
+        "precision": 0.16666666666666666,
+        "recall": 0.7397222222222222,
+        "hit_rate": 0.8583333333333333,
+        "mrr": 0.37041666666666667,
+        "map": 0.3317013888888889,
+        "ndcg": 0.45151457576653353
+      }
+    },
+    "recall_at_depth": {
+      "20": 0.9705555555555556,
+      "50": 0.986111111111111,
+      "100": 0.9888888888888889
+    },
+    "paper_recall": {
+      "1": 0.725,
+      "3": 0.8791666666666667,
+      "6": 0.9458333333333333,
+      "20": 0.9916666666666667,
+      "50": 1.0,
+      "100": 1.0
+    },
+    "primary": {
+      "metric": "ndcg@6",
+      "value": 0.45151457576653353
+    },
+    "by_category": {
+      "single-paper": {
+        "n": 95,
+        "at_k": {
+          "1": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "hit_rate": 0.0,
+            "mrr": 0.0,
+            "map": 0.0,
+            "ndcg": 0.0
+          },
+          "3": {
+            "precision": 0.26666666666666666,
+            "recall": 0.719298245614035,
+            "hit_rate": 0.7684210526315789,
+            "mrr": 0.3543859649122807,
+            "map": 0.333187134502924,
+            "ndcg": 0.4413074023399985
+          },
+          "6": {
+            "precision": 0.15438596491228068,
+            "recall": 0.7982456140350876,
+            "hit_rate": 0.8526315789473684,
+            "mrr": 0.37333333333333335,
+            "map": 0.3564766081871345,
+            "ndcg": 0.476519581380307
+          }
+        },
+        "recall_at_depth": {
+          "20": 0.9842105263157894,
+          "50": 0.9894736842105263,
+          "100": 0.9894736842105263
+        },
+        "paper_recall": {
+          "1": 0.7894736842105263,
+          "3": 0.9263157894736842,
+          "6": 0.9894736842105263,
+          "20": 0.9894736842105263,
+          "50": 1.0,
+          "100": 1.0
+        }
+      },
+      "synthesis": {
+        "n": 25,
+        "at_k": {
+          "1": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "hit_rate": 0.0,
+            "mrr": 0.0,
+            "map": 0.0,
+            "ndcg": 0.0
+          },
+          "3": {
+            "precision": 0.30666666666666664,
+            "recall": 0.37066666666666664,
+            "hit_rate": 0.68,
+            "mrr": 0.3133333333333333,
+            "map": 0.1892222222222222,
+            "ndcg": 0.29049840587115483
+          },
+          "6": {
+            "precision": 0.21333333333333332,
+            "recall": 0.5173333333333333,
+            "hit_rate": 0.88,
+            "mrr": 0.3593333333333333,
+            "map": 0.23755555555555552,
+            "ndcg": 0.3564955544341943
+          }
+        },
+        "recall_at_depth": {
+          "20": 0.9186666666666666,
+          "50": 0.9733333333333333,
+          "100": 0.9866666666666667
+        },
+        "paper_recall": {
+          "1": 0.48,
+          "3": 0.7,
+          "6": 0.78,
+          "20": 1.0,
+          "50": 1.0,
+          "100": 1.0
+        }
+      }
+    },
+    "latency_seconds": {
+      "method": "sequential primary search, warm caches",
+      "n": 20,
+      "mean": 0.14440208379892283,
+      "p50": 0.14484117049869383,
+      "p95": 0.1892259979940718,
+      "p50_under_load": 0.49385
+    },
+    "errors": 0
+  },
+  "generation": {
+    "n": 40,
+    "errors": 0,
+    "judge_errors": 0,
+    "chain_failures": 0,
+    "answerable": 34,
+    "unanswerable": 6,
+    "primary": {
+      "answer_score": 0.6029411764705882,
+      "citation_recall": 0.8703703703703703
+    },
+    "abstention": {
+      "answer_rate_answerable": 0.7647058823529411,
+      "abstention_rate_unanswerable": 0.8333333333333334
+    },
+    "groundedness": {
+      "n": 27,
+      "citation_precision": 0.9424803591470258,
+      "citation_recall": 0.8703703703703703
+    },
+    "correctness": {
+      "n": 26,
+      "mean": 0.7884615384615384,
+      "labels": {
+        "partial": 9,
+        "incorrect": 1,
+        "correct": 16
+      }
+    },
+    "completeness": {
+      "mean": 0.8076923076923077,
+      "labels": {
+        "partial": 10,
+        "complete": 16
+      }
+    },
+    "relevance": {
+      "mean": 1.0,
+      "labels": {
+        "relevant": 26
+      }
+    },
+    "conciseness": {
+      "mean_words": 63.55555555555556,
+      "unsolicited_rate": 0.1111111111111111
+    },
+    "diagnostic": {
+      "grounded_correct": 16,
+      "grounded_not_correct": 5,
+      "ungrounded_not_correct": 5
+    },
+    "reference_status": {
+      "drafted": 40
+    },
+    "cache": {
+      "generations_reused": 0,
+      "judgments_reused": 0
+    },
+    "seconds": {
+      "generation_mean": 53.572725000000005,
+      "judge_mean": 76.49703571428572
+    }
+  }
+}
