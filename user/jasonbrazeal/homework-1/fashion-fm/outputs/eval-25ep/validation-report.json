@@ -1,0 +1,28 @@
+{
+  "checkpoint": "outputs/train-25ep/latest.pt",
+  "weights": "ema",
+  "seed": 2026,
+  "samples": 160,
+  "samples_per_class": 16,
+  "sample_steps": 40,
+  "guidance_scale": 2.0,
+  "classifier_test_accuracy": 0.9026,
+  "condition_accuracy": 0.9750000238418579,
+  "mean_target_probability": 0.9559866786003113,
+  "within_class_pairwise_mse": 0.3568786680698395,
+  "nearest_training_mse_min": 0.01491562183946371,
+  "nearest_training_mse_mean": 0.07854585349559784,
+  "exact_training_copies": 0,
+  "per_class_accuracy": {
+    "t-shirt/top": 0.9375,
+    "trouser": 1.0,
+    "pullover": 0.9375,
+    "dress": 1.0,
+    "coat": 1.0,
+    "sandal": 1.0,
+    "shirt": 0.875,
+    "sneaker": 1.0,
+    "bag": 1.0,
+    "ankle boot": 1.0
+  }
+}
