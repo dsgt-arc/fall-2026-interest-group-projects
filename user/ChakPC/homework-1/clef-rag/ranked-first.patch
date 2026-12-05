@@ -1,0 +1,12 @@
+diff --git a/homework_1/clef-rag/src/clef_rag/retrieve.py b/homework_1/clef-rag/src/clef_rag/retrieve.py
+--- a/homework_1/clef-rag/src/clef_rag/retrieve.py
++++ b/homework_1/clef-rag/src/clef_rag/retrieve.py
+@@ -89,7 +89,7 @@ class Retriever:
+                     )
+                 )
+         selected = []
+-        for document in introductions + ranked:
++        for document in ranked + introductions:
+             item = source_record(document)
+             if not any(overlaps(item, previous) for previous in selected):
+                 item["source_id"] = f"S{len(selected) + 1}"

@@ -1,0 +1,56 @@
+[
+  {
+    "epoch": 10,
+    "checkpoint": "outputs/fashion-fm-10/epoch-0010.pt",
+    "train_probe_flow_mse": 0.23889881990393813,
+    "validation_flow_mse": 0.24077568770428093
+  },
+  {
+    "epoch": 15,
+    "checkpoint": "outputs/fashion-fm-50/epoch-0015.pt",
+    "train_probe_flow_mse": 0.2328568669533243,
+    "validation_flow_mse": 0.23446119160554846
+  },
+  {
+    "epoch": 20,
+    "checkpoint": "outputs/fashion-fm-50/epoch-0020.pt",
+    "train_probe_flow_mse": 0.2282422616141183,
+    "validation_flow_mse": 0.23020407104492188
+  },
+  {
+    "epoch": 25,
+    "checkpoint": "outputs/fashion-fm-50/epoch-0025.pt",
+    "train_probe_flow_mse": 0.22534883584781568,
+    "validation_flow_mse": 0.22716463174625318
+  },
+  {
+    "epoch": 30,
+    "checkpoint": "outputs/fashion-fm-50/epoch-0030.pt",
+    "train_probe_flow_mse": 0.22336109706333707,
+    "validation_flow_mse": 0.22495447275589925
+  },
+  {
+    "epoch": 35,
+    "checkpoint": "outputs/fashion-fm-50/epoch-0035.pt",
+    "train_probe_flow_mse": 0.22175842907963966,
+    "validation_flow_mse": 0.22371794221839125
+  },
+  {
+    "epoch": 40,
+    "checkpoint": "outputs/fashion-fm-50/epoch-0040.pt",
+    "train_probe_flow_mse": 0.22067191050003987,
+    "validation_flow_mse": 0.22265339504942602
+  },
+  {
+    "epoch": 45,
+    "checkpoint": "outputs/fashion-fm-50/epoch-0045.pt",
+    "train_probe_flow_mse": 0.21990988781987406,
+    "validation_flow_mse": 0.221820660026706
+  },
+  {
+    "epoch": 50,
+    "checkpoint": "outputs/fashion-fm-50/epoch-0050.pt",
+    "train_probe_flow_mse": 0.21938779932138872,
+    "validation_flow_mse": 0.22139025006975446
+  }
+]

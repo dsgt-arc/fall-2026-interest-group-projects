@@ -1,0 +1,2755 @@
+{
+  "updated_utc": "2026-12-05T16:01:30+00:00",
+  "raw_report_root": "/home/hice1/pchakrabarti6/scratch/clef-rag/baseline-2e89022",
+  "index_generation": "build-fa3fe2011a1b4258ba77388432faf902",
+  "original_questions_sha256": "938bb169550ae8020792cc262fcaa2cf452bd22d3840250afe1e834f4236f689",
+  "starter_questions_sha256": "cab9bca1d98457196389c6560e528e1d5f6c33255c049a95b195653161be53a9",
+  "models": {
+    "embeddinggemma:300m": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+    "gemma3:4b": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7"
+  },
+  "reference": {
+    "stock_original_retrieval": {
+      "report": "original-v1/retrieval-evaluation.json",
+      "case_seconds": 225.063,
+      "metrics": {
+        "cases_run": 10,
+        "errors": 0,
+        "retrieval_passed": 7,
+        "retrieval_eligible": 10,
+        "retrieval_checked": 10,
+        "retrieval_metrics": {
+          "1": {
+            "precision": 0.1,
+            "recall": 0.1,
+            "hit_rate": 0.1,
+            "mrr": 0.1,
+            "map": 0.1,
+            "ndcg": 0.1
+          },
+          "3": {
+            "precision": 0.2,
+            "recall": 0.55,
+            "hit_rate": 0.6,
+            "mrr": 0.33333333333333337,
+            "map": 0.31666666666666665,
+            "ndcg": 0.3830292610668559
+          },
+          "6": {
+            "precision": 0.13333333333333333,
+            "recall": 0.7,
+            "hit_rate": 0.7,
+            "mrr": 0.35,
+            "map": 0.35,
+            "ndcg": 0.4404907234594746
+          }
+        },
+        "catalog_passed": 0,
+        "abstention_passed": 0,
+        "answerable_questions_supported": 0,
+        "retrieval_unscored": 0
+      }
+    },
+    "stock_original_full": {
+      "report": "original-v1/evaluation-final.json",
+      "case_seconds": 994.64,
+      "metrics": {
+        "cases_run": 10,
+        "errors": 2,
+        "retrieval_passed": 6,
+        "retrieval_eligible": 10,
+        "retrieval_checked": 8,
+        "retrieval_metrics": {
+          "1": {
+            "precision": 0.125,
+            "recall": 0.125,
+            "hit_rate": 0.125,
+            "mrr": 0.125,
+            "map": 0.125,
+            "ndcg": 0.125
+          },
+          "3": {
+            "precision": 0.20833333333333331,
+            "recall": 0.625,
+            "hit_rate": 0.625,
+            "mrr": 0.375,
+            "map": 0.375,
+            "ndcg": 0.44046487678572877
+          },
+          "6": {
+            "precision": 0.125,
+            "recall": 0.75,
+            "hit_rate": 0.75,
+            "mrr": 0.3958333333333333,
+            "map": 0.3958333333333333,
+            "ndcg": 0.48499077517423156
+          }
+        },
+        "catalog_passed": 0,
+        "abstention_passed": 0,
+        "answerable_questions_supported": 7,
+        "retrieval_unscored": 2
+      }
+    },
+    "stock_starter_full": {
+      "report": "reports/evaluation.json",
+      "case_seconds": 604.802,
+      "metrics": {
+        "cases_run": 20,
+        "errors": 0,
+        "retrieval_passed": 12,
+        "retrieval_eligible": 12,
+        "retrieval_checked": 12,
+        "retrieval_metrics": {
+          "1": {
+            "precision": 1.0,
+            "recall": 0.9166666666666666,
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "map": 0.9166666666666666,
+            "ndcg": 1.0
+          },
+          "3": {
+            "precision": 0.38888888888888884,
+            "recall": 1.0,
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "map": 1.0,
+            "ndcg": 1.0
+          },
+          "6": {
+            "precision": 0.19444444444444442,
+            "recall": 1.0,
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "map": 1.0,
+            "ndcg": 1.0
+          }
+        },
+        "catalog_passed": 4,
+        "abstention_passed": 4,
+        "answerable_questions_supported": 11,
+        "retrieval_unscored": 0
+      }
+    },
+    "ranked_original_retrieval": {
+      "report": "ranked-first-v1/ranked-4b-retrieval.json",
+      "case_seconds": 12.387,
+      "metrics": {
+        "cases_run": 10,
+        "errors": 0,
+        "retrieval_passed": 7,
+        "retrieval_eligible": 10,
+        "retrieval_checked": 10,
+        "retrieval_metrics": {
+          "1": {
+            "precision": 0.4,
+            "recall": 0.35,
+            "hit_rate": 0.4,
+            "mrr": 0.4,
+            "map": 0.35,
+            "ndcg": 0.4
+          },
+          "3": {
+            "precision": 0.2,
+            "recall": 0.55,
+            "hit_rate": 0.6,
+            "mrr": 0.5,
+            "map": 0.45,
+            "ndcg": 0.4875006699908374
+          },
+          "6": {
+            "precision": 0.13333333333333333,
+            "recall": 0.7,
+            "hit_rate": 0.7,
+            "mrr": 0.52,
+            "map": 0.495,
+            "ndcg": 0.5525927629715506
+          }
+        },
+        "catalog_passed": 0,
+        "abstention_passed": 0,
+        "answerable_questions_supported": 0,
+        "retrieval_unscored": 0
+      }
+    }
+  },
+  "best_original_answer_configuration": "ranked-count-citations",
+  "experiments": {
+    "ranked-c10": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 6,
+        "candidates": 20,
+        "semantic_weight": 0.5,
+        "rrf_c": 10,
+        "one_per_page": false,
+        "scoped_counts": false,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 12000,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-c10/settings.json",
+      "results": {
+        "retrieve": {
+          "report": "tuning-v1/ranked-c10-retrieve.json",
+          "case_seconds": 10.756,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 6,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4,
+                "recall": 0.35,
+                "hit_rate": 0.4,
+                "mrr": 0.4,
+                "map": 0.35,
+                "ndcg": 0.4
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.45,
+                "ndcg": 0.4875006699908374
+              },
+              "6": {
+                "precision": 0.11666666666666665,
+                "recall": 0.6,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.475,
+                "ndcg": 0.5139074822480965
+              },
+              "8": {
+                "precision": 0.0875,
+                "recall": 0.6,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.475,
+                "ndcg": 0.5139074822480965
+              },
+              "10": {
+                "precision": 0.07,
+                "recall": 0.6,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.475,
+                "ndcg": 0.5139074822480965
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        }
+      }
+    },
+    "ranked-check": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 6,
+        "candidates": 20,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": false,
+        "answer_parts": false,
+        "verify_coverage": true,
+        "evidence_bytes": 12000,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-check/settings.json",
+      "results": {
+        "full": {
+          "report": "tuning-v1/ranked-check-full.json",
+          "case_seconds": 567.797,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 2,
+            "retrieval_passed": 7,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 8,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.5,
+                "recall": 0.4375,
+                "hit_rate": 0.5,
+                "mrr": 0.5,
+                "map": 0.4375,
+                "ndcg": 0.5
+              },
+              "3": {
+                "precision": 0.25,
+                "recall": 0.6875,
+                "hit_rate": 0.75,
+                "mrr": 0.625,
+                "map": 0.5625,
+                "ndcg": 0.6093758374885467
+              },
+              "6": {
+                "precision": 0.16666666666666666,
+                "recall": 0.875,
+                "hit_rate": 0.875,
+                "mrr": 0.65,
+                "map": 0.61875,
+                "ndcg": 0.6907409537144382
+              },
+              "8": {
+                "precision": 0.125,
+                "recall": 0.875,
+                "hit_rate": 0.875,
+                "mrr": 0.65,
+                "map": 0.61875,
+                "ndcg": 0.6907409537144382
+              },
+              "10": {
+                "precision": 0.1,
+                "recall": 0.875,
+                "hit_rate": 0.875,
+                "mrr": 0.65,
+                "map": 0.61875,
+                "ndcg": 0.6907409537144382
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 8,
+            "retrieval_unscored": 2
+          },
+          "manual_outcomes": {
+            "error": 2,
+            "complete": 7,
+            "partial": 1
+          },
+          "manual_review": "tuning-v1/ranked-check-manual.json"
+        }
+      }
+    },
+    "ranked-count-citations": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 10,
+        "candidates": 20,
+        "named_candidates": 40,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": true,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 21000,
+        "review_tokens": 600,
+        "expand_count_questions": true,
+        "cite_exact_counts": true,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-count-citations/settings.json",
+      "results": {
+        "full": {
+          "report": "tuning-v1/ranked-count-citations-full.json",
+          "case_seconds": 586.07,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 9,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4,
+                "recall": 0.35,
+                "hit_rate": 0.4,
+                "mrr": 0.4,
+                "map": 0.35,
+                "ndcg": 0.4
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.45,
+                "ndcg": 0.4875006699908374
+              },
+              "6": {
+                "precision": 0.15,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "8": {
+                "precision": 0.1125,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "10": {
+                "precision": 0.1,
+                "recall": 0.9,
+                "hit_rate": 0.9,
+                "mrr": 0.5466666666666666,
+                "map": 0.5216666666666667,
+                "ndcg": 0.6171199643141416
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 10,
+            "retrieval_unscored": 0
+          },
+          "manual_outcomes": {
+            "complete": 9,
+            "partial": 1
+          },
+          "manual_review": "tuning-v1/ranked-count-citations-manual.json"
+        },
+        "starter-retrieve": {
+          "report": "tuning-v1/ranked-count-citations-starter-retrieve.json",
+          "case_seconds": 8.125,
+          "metrics": {
+            "cases_run": 12,
+            "errors": 0,
+            "retrieval_passed": 5,
+            "retrieval_eligible": 12,
+            "retrieval_checked": 12,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.08333333333333333,
+                "recall": 0.08333333333333333,
+                "hit_rate": 0.08333333333333333,
+                "mrr": 0.08333333333333333,
+                "map": 0.08333333333333333,
+                "ndcg": 0.08333333333333333
+              },
+              "3": {
+                "precision": 0.08333333333333333,
+                "recall": 0.25,
+                "hit_rate": 0.25,
+                "mrr": 0.15277777777777776,
+                "map": 0.15277777777777776,
+                "ndcg": 0.17757747946428815
+              },
+              "6": {
+                "precision": 0.06944444444444443,
+                "recall": 0.4166666666666667,
+                "hit_rate": 0.4166666666666667,
+                "mrr": 0.19027777777777777,
+                "map": 0.19027777777777777,
+                "ndcg": 0.2457049265732827
+              },
+              "8": {
+                "precision": 0.052083333333333336,
+                "recall": 0.4166666666666667,
+                "hit_rate": 0.4166666666666667,
+                "mrr": 0.19027777777777777,
+                "map": 0.19027777777777777,
+                "ndcg": 0.2457049265732827
+              },
+              "10": {
+                "precision": 0.041666666666666664,
+                "recall": 0.4166666666666667,
+                "hit_rate": 0.4166666666666667,
+                "mrr": 0.19027777777777777,
+                "map": 0.19027777777777777,
+                "ndcg": 0.2457049265732827
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        },
+        "starter": {
+          "report": "tuning-v1/ranked-count-citations-starter.json",
+          "case_seconds": 525.826,
+          "metrics": {
+            "cases_run": 20,
+            "errors": 0,
+            "retrieval_passed": 5,
+            "retrieval_eligible": 12,
+            "retrieval_checked": 12,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.08333333333333333,
+                "recall": 0.08333333333333333,
+                "hit_rate": 0.08333333333333333,
+                "mrr": 0.08333333333333333,
+                "map": 0.08333333333333333,
+                "ndcg": 0.08333333333333333
+              },
+              "3": {
+                "precision": 0.08333333333333333,
+                "recall": 0.25,
+                "hit_rate": 0.25,
+                "mrr": 0.15277777777777776,
+                "map": 0.15277777777777776,
+                "ndcg": 0.17757747946428815
+              },
+              "6": {
+                "precision": 0.06944444444444443,
+                "recall": 0.4166666666666667,
+                "hit_rate": 0.4166666666666667,
+                "mrr": 0.19027777777777777,
+                "map": 0.19027777777777777,
+                "ndcg": 0.2457049265732827
+              },
+              "8": {
+                "precision": 0.052083333333333336,
+                "recall": 0.4166666666666667,
+                "hit_rate": 0.4166666666666667,
+                "mrr": 0.19027777777777777,
+                "map": 0.19027777777777777,
+                "ndcg": 0.2457049265732827
+              },
+              "10": {
+                "precision": 0.041666666666666664,
+                "recall": 0.4166666666666667,
+                "hit_rate": 0.4166666666666667,
+                "mrr": 0.19027777777777777,
+                "map": 0.19027777777777777,
+                "ndcg": 0.2457049265732827
+              }
+            },
+            "catalog_passed": 4,
+            "abstention_passed": 4,
+            "answerable_questions_supported": 10,
+            "retrieval_unscored": 0
+          }
+        }
+      }
+    },
+    "ranked-count-context": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 10,
+        "candidates": 20,
+        "named_candidates": 40,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": true,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 21000,
+        "review_tokens": 600,
+        "expand_count_questions": true,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-count-context/settings.json",
+      "results": {
+        "retrieve": {
+          "report": "tuning-v1/ranked-count-context-retrieve.json",
+          "case_seconds": 11.693,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 9,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4,
+                "recall": 0.35,
+                "hit_rate": 0.4,
+                "mrr": 0.4,
+                "map": 0.35,
+                "ndcg": 0.4
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.45,
+                "ndcg": 0.4875006699908374
+              },
+              "6": {
+                "precision": 0.15,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "8": {
+                "precision": 0.1125,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "10": {
+                "precision": 0.1,
+                "recall": 0.9,
+                "hit_rate": 0.9,
+                "mrr": 0.5466666666666666,
+                "map": 0.5216666666666667,
+                "ndcg": 0.6171199643141416
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        },
+        "full": {
+          "report": "tuning-v1/ranked-count-context-full.json",
+          "case_seconds": 993.224,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 1,
+            "retrieval_passed": 8,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 9,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4444444444444444,
+                "recall": 0.3888888888888889,
+                "hit_rate": 0.4444444444444444,
+                "mrr": 0.4444444444444444,
+                "map": 0.3888888888888889,
+                "ndcg": 0.4444444444444444
+              },
+              "3": {
+                "precision": 0.2222222222222222,
+                "recall": 0.6111111111111112,
+                "hit_rate": 0.6666666666666666,
+                "mrr": 0.5555555555555556,
+                "map": 0.5,
+                "ndcg": 0.5416674111009304
+              },
+              "6": {
+                "precision": 0.16666666666666666,
+                "recall": 0.8888888888888888,
+                "hit_rate": 0.8888888888888888,
+                "mrr": 0.5962962962962962,
+                "map": 0.5685185185185184,
+                "ndcg": 0.6535705352026143
+              },
+              "8": {
+                "precision": 0.125,
+                "recall": 0.8888888888888888,
+                "hit_rate": 0.8888888888888888,
+                "mrr": 0.5962962962962962,
+                "map": 0.5685185185185184,
+                "ndcg": 0.6535705352026143
+              },
+              "10": {
+                "precision": 0.1,
+                "recall": 0.8888888888888888,
+                "hit_rate": 0.8888888888888888,
+                "mrr": 0.5962962962962962,
+                "map": 0.5685185185185184,
+                "ndcg": 0.6535705352026143
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 9,
+            "retrieval_unscored": 1
+          },
+          "manual_outcomes": {
+            "complete": 8,
+            "error": 1,
+            "partial": 1
+          },
+          "manual_review": "tuning-v1/ranked-count-context-manual.json"
+        }
+      }
+    },
+    "ranked-count-extra-opening": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 10,
+        "candidates": 20,
+        "named_candidates": 40,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "reserve_openings": "all",
+        "extra_opening_for_counts": true,
+        "scoped_counts": true,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 21000,
+        "review_tokens": 600,
+        "expand_count_questions": true,
+        "cite_exact_counts": true,
+        "short_wide_review": false,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-count-extra-opening/settings.json",
+      "results": {
+        "retrieve": {
+          "report": "tuning-v1/ranked-count-extra-opening-retrieve.json",
+          "case_seconds": 19.272,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 9,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4,
+                "recall": 0.35,
+                "hit_rate": 0.4,
+                "mrr": 0.4,
+                "map": 0.35,
+                "ndcg": 0.4
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.45,
+                "ndcg": 0.4875006699908374
+              },
+              "6": {
+                "precision": 0.15,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "8": {
+                "precision": 0.1125,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "10": {
+                "precision": 0.1,
+                "recall": 0.9,
+                "hit_rate": 0.9,
+                "mrr": 0.5466666666666666,
+                "map": 0.5216666666666667,
+                "ndcg": 0.6171199643141416
+              },
+              "11": {
+                "precision": 0.09090909090909091,
+                "recall": 0.9,
+                "hit_rate": 0.9,
+                "mrr": 0.5466666666666666,
+                "map": 0.5216666666666667,
+                "ndcg": 0.6171199643141416
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        },
+        "full": {
+          "report": "tuning-v1/ranked-count-extra-opening-full.json",
+          "case_seconds": 639.535,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 1,
+            "retrieval_passed": 8,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 9,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4444444444444444,
+                "recall": 0.3888888888888889,
+                "hit_rate": 0.4444444444444444,
+                "mrr": 0.4444444444444444,
+                "map": 0.3888888888888889,
+                "ndcg": 0.4444444444444444
+              },
+              "3": {
+                "precision": 0.2222222222222222,
+                "recall": 0.6111111111111112,
+                "hit_rate": 0.6666666666666666,
+                "mrr": 0.5555555555555556,
+                "map": 0.5,
+                "ndcg": 0.5416674111009304
+              },
+              "6": {
+                "precision": 0.16666666666666666,
+                "recall": 0.8888888888888888,
+                "hit_rate": 0.8888888888888888,
+                "mrr": 0.5962962962962962,
+                "map": 0.5685185185185184,
+                "ndcg": 0.6535705352026143
+              },
+              "8": {
+                "precision": 0.125,
+                "recall": 0.8888888888888888,
+                "hit_rate": 0.8888888888888888,
+                "mrr": 0.5962962962962962,
+                "map": 0.5685185185185184,
+                "ndcg": 0.6535705352026143
+              },
+              "10": {
+                "precision": 0.1,
+                "recall": 0.8888888888888888,
+                "hit_rate": 0.8888888888888888,
+                "mrr": 0.5962962962962962,
+                "map": 0.5685185185185184,
+                "ndcg": 0.6535705352026143
+              },
+              "11": {
+                "precision": 0.09090909090909091,
+                "recall": 0.8888888888888888,
+                "hit_rate": 0.8888888888888888,
+                "mrr": 0.5962962962962962,
+                "map": 0.5685185185185184,
+                "ndcg": 0.6535705352026143
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 7,
+            "retrieval_unscored": 1
+          },
+          "manual_outcomes": {
+            "abstention": 2,
+            "complete": 5,
+            "error": 1,
+            "partial": 2
+          },
+          "manual_review": "tuning-v1/ranked-count-extra-opening-manual.json"
+        },
+        "starter-retrieve": {
+          "report": "tuning-v1/ranked-count-extra-opening-starter-retrieve.json",
+          "case_seconds": 8.609,
+          "metrics": {
+            "cases_run": 12,
+            "errors": 0,
+            "retrieval_passed": 12,
+            "retrieval_eligible": 12,
+            "retrieval_checked": 12,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.08333333333333333,
+                "recall": 0.08333333333333333,
+                "hit_rate": 0.08333333333333333,
+                "mrr": 0.08333333333333333,
+                "map": 0.08333333333333333,
+                "ndcg": 0.08333333333333333
+              },
+              "3": {
+                "precision": 0.08333333333333333,
+                "recall": 0.25,
+                "hit_rate": 0.25,
+                "mrr": 0.15277777777777776,
+                "map": 0.15277777777777776,
+                "ndcg": 0.17757747946428815
+              },
+              "6": {
+                "precision": 0.18055555555555555,
+                "recall": 0.9166666666666666,
+                "hit_rate": 0.9166666666666666,
+                "mrr": 0.2986111111111111,
+                "map": 0.30972222222222223,
+                "ndcg": 0.45789401238918187
+              },
+              "8": {
+                "precision": 0.13541666666666666,
+                "recall": 0.9166666666666666,
+                "hit_rate": 0.9166666666666666,
+                "mrr": 0.2986111111111111,
+                "map": 0.30972222222222223,
+                "ndcg": 0.45789401238918187
+              },
+              "10": {
+                "precision": 0.11666666666666668,
+                "recall": 1.0,
+                "hit_rate": 1.0,
+                "mrr": 0.3078703703703704,
+                "map": 0.3189814814814815,
+                "ndcg": 0.48297984536118027
+              },
+              "11": {
+                "precision": 0.10606060606060606,
+                "recall": 1.0,
+                "hit_rate": 1.0,
+                "mrr": 0.3078703703703704,
+                "map": 0.3189814814814815,
+                "ndcg": 0.48297984536118027
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        },
+        "starter": {
+          "report": "tuning-v1/ranked-count-extra-opening-starter.json",
+          "case_seconds": 749.546,
+          "metrics": {
+            "cases_run": 20,
+            "errors": 0,
+            "retrieval_passed": 12,
+            "retrieval_eligible": 12,
+            "retrieval_checked": 12,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.08333333333333333,
+                "recall": 0.08333333333333333,
+                "hit_rate": 0.08333333333333333,
+                "mrr": 0.08333333333333333,
+                "map": 0.08333333333333333,
+                "ndcg": 0.08333333333333333
+              },
+              "3": {
+                "precision": 0.08333333333333333,
+                "recall": 0.25,
+                "hit_rate": 0.25,
+                "mrr": 0.15277777777777776,
+                "map": 0.15277777777777776,
+                "ndcg": 0.17757747946428815
+              },
+              "6": {
+                "precision": 0.18055555555555555,
+                "recall": 0.9166666666666666,
+                "hit_rate": 0.9166666666666666,
+                "mrr": 0.2986111111111111,
+                "map": 0.30972222222222223,
+                "ndcg": 0.45789401238918187
+              },
+              "8": {
+                "precision": 0.13541666666666666,
+                "recall": 0.9166666666666666,
+                "hit_rate": 0.9166666666666666,
+                "mrr": 0.2986111111111111,
+                "map": 0.30972222222222223,
+                "ndcg": 0.45789401238918187
+              },
+              "10": {
+                "precision": 0.11666666666666668,
+                "recall": 1.0,
+                "hit_rate": 1.0,
+                "mrr": 0.3078703703703704,
+                "map": 0.3189814814814815,
+                "ndcg": 0.48297984536118027
+              },
+              "11": {
+                "precision": 0.10606060606060606,
+                "recall": 1.0,
+                "hit_rate": 1.0,
+                "mrr": 0.3078703703703704,
+                "map": 0.3189814814814815,
+                "ndcg": 0.48297984536118027
+              }
+            },
+            "catalog_passed": 4,
+            "abstention_passed": 4,
+            "answerable_questions_supported": 11,
+            "retrieval_unscored": 0
+          }
+        }
+      }
+    },
+    "ranked-count-openings-all": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 10,
+        "candidates": 20,
+        "named_candidates": 40,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "reserve_openings": "all",
+        "scoped_counts": true,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 21000,
+        "review_tokens": 600,
+        "expand_count_questions": true,
+        "cite_exact_counts": true,
+        "short_wide_review": false,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-count-openings-all/settings.json",
+      "results": {
+        "retrieve": {
+          "report": "tuning-v1/ranked-count-openings-all-retrieve.json",
+          "case_seconds": 17.867,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 8,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4,
+                "recall": 0.35,
+                "hit_rate": 0.4,
+                "mrr": 0.4,
+                "map": 0.35,
+                "ndcg": 0.4
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.45,
+                "ndcg": 0.4875006699908374
+              },
+              "6": {
+                "precision": 0.15,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "8": {
+                "precision": 0.1125,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "10": {
+                "precision": 0.09,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        },
+        "starter-retrieve": {
+          "report": "tuning-v1/ranked-count-openings-all-starter-retrieve.json",
+          "case_seconds": 7.459,
+          "metrics": {
+            "cases_run": 12,
+            "errors": 0,
+            "retrieval_passed": 12,
+            "retrieval_eligible": 12,
+            "retrieval_checked": 12,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.08333333333333333,
+                "recall": 0.08333333333333333,
+                "hit_rate": 0.08333333333333333,
+                "mrr": 0.08333333333333333,
+                "map": 0.08333333333333333,
+                "ndcg": 0.08333333333333333
+              },
+              "3": {
+                "precision": 0.08333333333333333,
+                "recall": 0.25,
+                "hit_rate": 0.25,
+                "mrr": 0.15277777777777776,
+                "map": 0.15277777777777776,
+                "ndcg": 0.17757747946428815
+              },
+              "6": {
+                "precision": 0.18055555555555555,
+                "recall": 0.9166666666666666,
+                "hit_rate": 0.9166666666666666,
+                "mrr": 0.2986111111111111,
+                "map": 0.30972222222222223,
+                "ndcg": 0.45789401238918187
+              },
+              "8": {
+                "precision": 0.14583333333333334,
+                "recall": 1.0,
+                "hit_rate": 1.0,
+                "mrr": 0.3090277777777778,
+                "map": 0.3201388888888889,
+                "ndcg": 0.48418275212132594
+              },
+              "10": {
+                "precision": 0.11666666666666668,
+                "recall": 1.0,
+                "hit_rate": 1.0,
+                "mrr": 0.3090277777777778,
+                "map": 0.3201388888888889,
+                "ndcg": 0.48418275212132594
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        }
+      }
+    },
+    "ranked-count-openings-named": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 10,
+        "candidates": 20,
+        "named_candidates": 40,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "reserve_openings": "named",
+        "scoped_counts": true,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 21000,
+        "review_tokens": 600,
+        "expand_count_questions": true,
+        "cite_exact_counts": true,
+        "short_wide_review": false,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-count-openings-named/settings.json",
+      "results": {
+        "retrieve": {
+          "report": "tuning-v1/ranked-count-openings-named-retrieve.json",
+          "case_seconds": 17.489,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 9,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4,
+                "recall": 0.35,
+                "hit_rate": 0.4,
+                "mrr": 0.4,
+                "map": 0.35,
+                "ndcg": 0.4
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.45,
+                "ndcg": 0.4875006699908374
+              },
+              "6": {
+                "precision": 0.15,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "8": {
+                "precision": 0.1125,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "10": {
+                "precision": 0.1,
+                "recall": 0.9,
+                "hit_rate": 0.9,
+                "mrr": 0.5466666666666666,
+                "map": 0.5216666666666667,
+                "ndcg": 0.6171199643141416
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        },
+        "starter-retrieve": {
+          "report": "tuning-v1/ranked-count-openings-named-starter-retrieve.json",
+          "case_seconds": 8.305,
+          "metrics": {
+            "cases_run": 12,
+            "errors": 0,
+            "retrieval_passed": 10,
+            "retrieval_eligible": 12,
+            "retrieval_checked": 12,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.08333333333333333,
+                "recall": 0.08333333333333333,
+                "hit_rate": 0.08333333333333333,
+                "mrr": 0.08333333333333333,
+                "map": 0.08333333333333333,
+                "ndcg": 0.08333333333333333
+              },
+              "3": {
+                "precision": 0.08333333333333333,
+                "recall": 0.25,
+                "hit_rate": 0.25,
+                "mrr": 0.15277777777777776,
+                "map": 0.15277777777777776,
+                "ndcg": 0.17757747946428815
+              },
+              "6": {
+                "precision": 0.16666666666666666,
+                "recall": 0.8333333333333334,
+                "hit_rate": 0.8333333333333334,
+                "mrr": 0.28194444444444444,
+                "map": 0.29305555555555557,
+                "ndcg": 0.42565627845297005
+              },
+              "8": {
+                "precision": 0.125,
+                "recall": 0.8333333333333334,
+                "hit_rate": 0.8333333333333334,
+                "mrr": 0.28194444444444444,
+                "map": 0.29305555555555557,
+                "ndcg": 0.42565627845297005
+              },
+              "10": {
+                "precision": 0.10000000000000002,
+                "recall": 0.8333333333333334,
+                "hit_rate": 0.8333333333333334,
+                "mrr": 0.28194444444444444,
+                "map": 0.29305555555555557,
+                "ndcg": 0.42565627845297005
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        }
+      }
+    },
+    "ranked-count-short-review": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 10,
+        "candidates": 20,
+        "named_candidates": 40,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": true,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 21000,
+        "review_tokens": 600,
+        "expand_count_questions": true,
+        "cite_exact_counts": false,
+        "short_wide_review": true,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-count-short-review/settings.json",
+      "results": {
+        "full": {
+          "report": "tuning-v1/ranked-count-short-review-full.json",
+          "case_seconds": 575.087,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 9,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4,
+                "recall": 0.35,
+                "hit_rate": 0.4,
+                "mrr": 0.4,
+                "map": 0.35,
+                "ndcg": 0.4
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.45,
+                "ndcg": 0.4875006699908374
+              },
+              "6": {
+                "precision": 0.15,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "8": {
+                "precision": 0.1125,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "10": {
+                "precision": 0.1,
+                "recall": 0.9,
+                "hit_rate": 0.9,
+                "mrr": 0.5466666666666666,
+                "map": 0.5216666666666667,
+                "ndcg": 0.6171199643141416
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 10,
+            "retrieval_unscored": 0
+          },
+          "manual_outcomes": {
+            "complete": 9,
+            "partial": 1
+          },
+          "manual_review": "tuning-v1/ranked-count-short-review-manual.json"
+        }
+      }
+    },
+    "ranked-k10": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 10,
+        "candidates": 20,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": false,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 12000,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-k10/settings.json",
+      "results": {
+        "retrieve": {
+          "report": "tuning-v1/ranked-k10-retrieve.json",
+          "case_seconds": 10.799,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 9,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4,
+                "recall": 0.35,
+                "hit_rate": 0.4,
+                "mrr": 0.4,
+                "map": 0.35,
+                "ndcg": 0.4
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.45,
+                "ndcg": 0.4875006699908374
+              },
+              "6": {
+                "precision": 0.13333333333333333,
+                "recall": 0.7,
+                "hit_rate": 0.7,
+                "mrr": 0.52,
+                "map": 0.495,
+                "ndcg": 0.5525927629715506
+              },
+              "8": {
+                "precision": 0.1,
+                "recall": 0.7,
+                "hit_rate": 0.7,
+                "mrr": 0.52,
+                "map": 0.495,
+                "ndcg": 0.5525927629715506
+              },
+              "10": {
+                "precision": 0.1,
+                "recall": 0.9,
+                "hit_rate": 0.9,
+                "mrr": 0.54,
+                "map": 0.515,
+                "ndcg": 0.6104057282351282
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        },
+        "full": {
+          "report": "tuning-v1/ranked-k10-full.json",
+          "case_seconds": 796.8,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 1,
+            "retrieval_passed": 9,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 9,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4444444444444444,
+                "recall": 0.3888888888888889,
+                "hit_rate": 0.4444444444444444,
+                "mrr": 0.4444444444444444,
+                "map": 0.3888888888888889,
+                "ndcg": 0.4444444444444444
+              },
+              "3": {
+                "precision": 0.2222222222222222,
+                "recall": 0.6111111111111112,
+                "hit_rate": 0.6666666666666666,
+                "mrr": 0.5555555555555556,
+                "map": 0.5,
+                "ndcg": 0.5416674111009304
+              },
+              "6": {
+                "precision": 0.14814814814814814,
+                "recall": 0.7777777777777778,
+                "hit_rate": 0.7777777777777778,
+                "mrr": 0.5777777777777778,
+                "map": 0.55,
+                "ndcg": 0.6139919588572784
+              },
+              "8": {
+                "precision": 0.1111111111111111,
+                "recall": 0.7777777777777778,
+                "hit_rate": 0.7777777777777778,
+                "mrr": 0.5777777777777778,
+                "map": 0.55,
+                "ndcg": 0.6139919588572784
+              },
+              "10": {
+                "precision": 0.1111111111111111,
+                "recall": 1.0,
+                "hit_rate": 1.0,
+                "mrr": 0.6000000000000001,
+                "map": 0.5722222222222223,
+                "ndcg": 0.6782285869279202
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 9,
+            "retrieval_unscored": 1
+          },
+          "manual_outcomes": {
+            "error": 1,
+            "complete": 7,
+            "partial": 2
+          },
+          "manual_review": "tuning-v1/ranked-k10-manual.json"
+        }
+      }
+    },
+    "ranked-k10-budget": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 10,
+        "candidates": 20,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": false,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 21000,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-k10-budget/settings.json",
+      "results": {
+        "full": {
+          "report": "tuning-v1/ranked-k10-budget-full.json",
+          "case_seconds": 1061.154,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 3,
+            "retrieval_passed": 7,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 7,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.5714285714285714,
+                "recall": 0.5,
+                "hit_rate": 0.5714285714285714,
+                "mrr": 0.5714285714285714,
+                "map": 0.5,
+                "ndcg": 0.5714285714285714
+              },
+              "3": {
+                "precision": 0.2857142857142857,
+                "recall": 0.7857142857142857,
+                "hit_rate": 0.8571428571428571,
+                "mrr": 0.7142857142857143,
+                "map": 0.6428571428571429,
+                "ndcg": 0.6964295285583392
+              },
+              "6": {
+                "precision": 0.19047619047619047,
+                "recall": 1.0,
+                "hit_rate": 1.0,
+                "mrr": 0.7428571428571429,
+                "map": 0.7071428571428572,
+                "ndcg": 0.7894182328165008
+              },
+              "8": {
+                "precision": 0.14285714285714285,
+                "recall": 1.0,
+                "hit_rate": 1.0,
+                "mrr": 0.7428571428571429,
+                "map": 0.7071428571428572,
+                "ndcg": 0.7894182328165008
+              },
+              "10": {
+                "precision": 0.1142857142857143,
+                "recall": 1.0,
+                "hit_rate": 1.0,
+                "mrr": 0.7428571428571429,
+                "map": 0.7071428571428572,
+                "ndcg": 0.7894182328165008
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 7,
+            "retrieval_unscored": 3
+          },
+          "manual_outcomes": {
+            "error": 3,
+            "partial": 3,
+            "complete": 4
+          },
+          "manual_review": "tuning-v1/ranked-k10-budget-manual.json"
+        }
+      }
+    },
+    "ranked-k10-budget-review600": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 10,
+        "candidates": 20,
+        "named_candidates": null,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": false,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 21000,
+        "review_tokens": 600,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-k10-budget-review600/settings.json",
+      "results": {
+        "full": {
+          "report": "tuning-v1/ranked-k10-budget-review600-full.json",
+          "case_seconds": 684.34,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 1,
+            "retrieval_passed": 9,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 9,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4444444444444444,
+                "recall": 0.3888888888888889,
+                "hit_rate": 0.4444444444444444,
+                "mrr": 0.4444444444444444,
+                "map": 0.3888888888888889,
+                "ndcg": 0.4444444444444444
+              },
+              "3": {
+                "precision": 0.2222222222222222,
+                "recall": 0.6111111111111112,
+                "hit_rate": 0.6666666666666666,
+                "mrr": 0.5555555555555556,
+                "map": 0.5,
+                "ndcg": 0.5416674111009304
+              },
+              "6": {
+                "precision": 0.14814814814814814,
+                "recall": 0.7777777777777778,
+                "hit_rate": 0.7777777777777778,
+                "mrr": 0.5777777777777778,
+                "map": 0.55,
+                "ndcg": 0.6139919588572784
+              },
+              "8": {
+                "precision": 0.1111111111111111,
+                "recall": 0.7777777777777778,
+                "hit_rate": 0.7777777777777778,
+                "mrr": 0.5777777777777778,
+                "map": 0.55,
+                "ndcg": 0.6139919588572784
+              },
+              "10": {
+                "precision": 0.1111111111111111,
+                "recall": 1.0,
+                "hit_rate": 1.0,
+                "mrr": 0.6000000000000001,
+                "map": 0.5722222222222223,
+                "ndcg": 0.6782285869279202
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 8,
+            "retrieval_unscored": 1
+          },
+          "manual_outcomes": {
+            "error": 1,
+            "abstention": 1,
+            "complete": 7,
+            "partial": 1
+          },
+          "manual_review": "tuning-v1/ranked-k10-budget-review600-manual.json"
+        }
+      }
+    },
+    "ranked-k10-named-pool": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 10,
+        "candidates": 20,
+        "named_candidates": 40,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": true,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 21000,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-k10-named-pool/settings.json",
+      "results": {
+        "retrieve": {
+          "report": "tuning-v1/ranked-k10-named-pool-retrieve.json",
+          "case_seconds": 18.119,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 10,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4,
+                "recall": 0.35,
+                "hit_rate": 0.4,
+                "mrr": 0.4,
+                "map": 0.35,
+                "ndcg": 0.4
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.45,
+                "ndcg": 0.4875006699908374
+              },
+              "6": {
+                "precision": 0.15,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "8": {
+                "precision": 0.1125,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "10": {
+                "precision": 0.11000000000000001,
+                "recall": 1.0,
+                "hit_rate": 1.0,
+                "mrr": 0.5566666666666666,
+                "map": 0.5316666666666666,
+                "ndcg": 0.6460264469459304
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        },
+        "full": {
+          "report": "tuning-v1/ranked-k10-named-pool-full.json",
+          "case_seconds": 784.387,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 2,
+            "retrieval_passed": 8,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 8,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.375,
+                "recall": 0.3125,
+                "hit_rate": 0.375,
+                "mrr": 0.375,
+                "map": 0.3125,
+                "ndcg": 0.375
+              },
+              "3": {
+                "precision": 0.20833333333333331,
+                "recall": 0.5625,
+                "hit_rate": 0.625,
+                "mrr": 0.5,
+                "map": 0.4375,
+                "ndcg": 0.4843758374885467
+              },
+              "6": {
+                "precision": 0.16666666666666666,
+                "recall": 0.875,
+                "hit_rate": 0.875,
+                "mrr": 0.5458333333333333,
+                "map": 0.5145833333333333,
+                "ndcg": 0.6102668521029411
+              },
+              "8": {
+                "precision": 0.125,
+                "recall": 0.875,
+                "hit_rate": 0.875,
+                "mrr": 0.5458333333333333,
+                "map": 0.5145833333333333,
+                "ndcg": 0.6102668521029411
+              },
+              "10": {
+                "precision": 0.1125,
+                "recall": 1.0,
+                "hit_rate": 1.0,
+                "mrr": 0.5583333333333333,
+                "map": 0.5270833333333333,
+                "ndcg": 0.646399955392677
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 7,
+            "retrieval_unscored": 2
+          },
+          "manual_outcomes": {
+            "complete": 5,
+            "abstention": 1,
+            "error": 2,
+            "partial": 2
+          },
+          "manual_review": "tuning-v1/ranked-k10-named-pool-manual.json"
+        }
+      }
+    },
+    "ranked-k8": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 8,
+        "candidates": 20,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": false,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 12000,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-k8/settings.json",
+      "results": {
+        "retrieve": {
+          "report": "tuning-v1/ranked-k8-retrieve.json",
+          "case_seconds": 11.338,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 7,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4,
+                "recall": 0.35,
+                "hit_rate": 0.4,
+                "mrr": 0.4,
+                "map": 0.35,
+                "ndcg": 0.4
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.45,
+                "ndcg": 0.4875006699908374
+              },
+              "6": {
+                "precision": 0.13333333333333333,
+                "recall": 0.7,
+                "hit_rate": 0.7,
+                "mrr": 0.52,
+                "map": 0.495,
+                "ndcg": 0.5525927629715506
+              },
+              "8": {
+                "precision": 0.1,
+                "recall": 0.7,
+                "hit_rate": 0.7,
+                "mrr": 0.52,
+                "map": 0.495,
+                "ndcg": 0.5525927629715506
+              },
+              "10": {
+                "precision": 0.08,
+                "recall": 0.7,
+                "hit_rate": 0.7,
+                "mrr": 0.52,
+                "map": 0.495,
+                "ndcg": 0.5525927629715506
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        }
+      }
+    },
+    "ranked-lex75": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 6,
+        "candidates": 20,
+        "semantic_weight": 0.25,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": false,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 12000,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-lex75/settings.json",
+      "results": {
+        "retrieve": {
+          "report": "tuning-v1/ranked-lex75-retrieve.json",
+          "case_seconds": 11.391,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 7,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.6,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.6,
+                "map": 0.55,
+                "ndcg": 0.6
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.6,
+                "map": 0.55,
+                "ndcg": 0.5613147192765459
+              },
+              "6": {
+                "precision": 0.13333333333333333,
+                "recall": 0.7,
+                "hit_rate": 0.7,
+                "mrr": 0.62,
+                "map": 0.595,
+                "ndcg": 0.6264068122572591
+              },
+              "8": {
+                "precision": 0.1,
+                "recall": 0.7,
+                "hit_rate": 0.7,
+                "mrr": 0.62,
+                "map": 0.595,
+                "ndcg": 0.6264068122572591
+              },
+              "10": {
+                "precision": 0.08,
+                "recall": 0.7,
+                "hit_rate": 0.7,
+                "mrr": 0.62,
+                "map": 0.595,
+                "ndcg": 0.6264068122572591
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        }
+      }
+    },
+    "ranked-page-cap": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 6,
+        "candidates": 20,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": true,
+        "scoped_counts": false,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 12000,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-page-cap/settings.json",
+      "results": {
+        "retrieve": {
+          "report": "tuning-v1/ranked-page-cap-retrieve.json",
+          "case_seconds": 11.456,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 7,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4,
+                "recall": 0.35,
+                "hit_rate": 0.4,
+                "mrr": 0.4,
+                "map": 0.35,
+                "ndcg": 0.4
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.45,
+                "ndcg": 0.4875006699908374
+              },
+              "6": {
+                "precision": 0.13333333333333333,
+                "recall": 0.7,
+                "hit_rate": 0.7,
+                "mrr": 0.52,
+                "map": 0.495,
+                "ndcg": 0.5525927629715506
+              },
+              "8": {
+                "precision": 0.1,
+                "recall": 0.7,
+                "hit_rate": 0.7,
+                "mrr": 0.52,
+                "map": 0.495,
+                "ndcg": 0.5525927629715506
+              },
+              "10": {
+                "precision": 0.08,
+                "recall": 0.7,
+                "hit_rate": 0.7,
+                "mrr": 0.52,
+                "map": 0.495,
+                "ndcg": 0.5525927629715506
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        }
+      }
+    },
+    "ranked-parts": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 6,
+        "candidates": 20,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": false,
+        "answer_parts": true,
+        "verify_coverage": false,
+        "evidence_bytes": 12000,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-parts/settings.json",
+      "results": {
+        "full": {
+          "report": "tuning-v1/ranked-parts-full.json",
+          "case_seconds": 449.319,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 2,
+            "retrieval_passed": 7,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 8,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.5,
+                "recall": 0.4375,
+                "hit_rate": 0.5,
+                "mrr": 0.5,
+                "map": 0.4375,
+                "ndcg": 0.5
+              },
+              "3": {
+                "precision": 0.25,
+                "recall": 0.6875,
+                "hit_rate": 0.75,
+                "mrr": 0.625,
+                "map": 0.5625,
+                "ndcg": 0.6093758374885467
+              },
+              "6": {
+                "precision": 0.16666666666666666,
+                "recall": 0.875,
+                "hit_rate": 0.875,
+                "mrr": 0.65,
+                "map": 0.61875,
+                "ndcg": 0.6907409537144382
+              },
+              "8": {
+                "precision": 0.125,
+                "recall": 0.875,
+                "hit_rate": 0.875,
+                "mrr": 0.65,
+                "map": 0.61875,
+                "ndcg": 0.6907409537144382
+              },
+              "10": {
+                "precision": 0.1,
+                "recall": 0.875,
+                "hit_rate": 0.875,
+                "mrr": 0.65,
+                "map": 0.61875,
+                "ndcg": 0.6907409537144382
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 8,
+            "retrieval_unscored": 2
+          },
+          "manual_outcomes": {
+            "error": 2,
+            "complete": 7,
+            "partial": 1
+          },
+          "manual_review": "tuning-v1/ranked-parts-manual.json"
+        }
+      }
+    },
+    "ranked-pool40": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 6,
+        "candidates": 40,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": false,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 12000,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-pool40/settings.json",
+      "results": {
+        "retrieve": {
+          "report": "tuning-v1/ranked-pool40-retrieve.json",
+          "case_seconds": 11.307,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 8,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4,
+                "recall": 0.35,
+                "hit_rate": 0.4,
+                "mrr": 0.4,
+                "map": 0.35,
+                "ndcg": 0.4
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.45,
+                "ndcg": 0.4875006699908374
+              },
+              "6": {
+                "precision": 0.15,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "8": {
+                "precision": 0.1125,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "10": {
+                "precision": 0.09,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        }
+      }
+    },
+    "ranked-pool40-k10": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 10,
+        "candidates": 40,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": false,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 12000,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-pool40-k10/settings.json",
+      "results": {
+        "retrieve": {
+          "report": "tuning-v1/ranked-pool40-k10-retrieve.json",
+          "case_seconds": 10.896,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 8,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4,
+                "recall": 0.35,
+                "hit_rate": 0.4,
+                "mrr": 0.4,
+                "map": 0.35,
+                "ndcg": 0.4
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.45,
+                "ndcg": 0.4875006699908374
+              },
+              "6": {
+                "precision": 0.15,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "8": {
+                "precision": 0.1125,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "10": {
+                "precision": 0.09,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        }
+      }
+    },
+    "ranked-pool40-lex75": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 6,
+        "candidates": 40,
+        "semantic_weight": 0.25,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": false,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 12000,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-pool40-lex75/settings.json",
+      "results": {
+        "retrieve": {
+          "report": "tuning-v1/ranked-pool40-lex75-retrieve.json",
+          "case_seconds": 10.994,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 7,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.6,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.6,
+                "map": 0.55,
+                "ndcg": 0.6
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.6,
+                "map": 0.55,
+                "ndcg": 0.5613147192765459
+              },
+              "6": {
+                "precision": 0.13333333333333333,
+                "recall": 0.7,
+                "hit_rate": 0.7,
+                "mrr": 0.6166666666666667,
+                "map": 0.5833333333333333,
+                "ndcg": 0.6187761816691645
+              },
+              "8": {
+                "precision": 0.1,
+                "recall": 0.7,
+                "hit_rate": 0.7,
+                "mrr": 0.6166666666666667,
+                "map": 0.5833333333333333,
+                "ndcg": 0.6187761816691645
+              },
+              "10": {
+                "precision": 0.08,
+                "recall": 0.7,
+                "hit_rate": 0.7,
+                "mrr": 0.6166666666666667,
+                "map": 0.5833333333333333,
+                "ndcg": 0.6187761816691645
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        }
+      }
+    },
+    "ranked-pool40-scope": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 6,
+        "candidates": 40,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": true,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 12000,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-pool40-scope/settings.json",
+      "results": {
+        "full": {
+          "report": "tuning-v1/ranked-pool40-scope-full.json",
+          "case_seconds": 953.095,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 8,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4,
+                "recall": 0.35,
+                "hit_rate": 0.4,
+                "mrr": 0.4,
+                "map": 0.35,
+                "ndcg": 0.4
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.45,
+                "ndcg": 0.4875006699908374
+              },
+              "6": {
+                "precision": 0.15,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "8": {
+                "precision": 0.1125,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              },
+              "10": {
+                "precision": 0.09,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5366666666666666,
+                "map": 0.5116666666666666,
+                "ndcg": 0.5882134816823529
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 9,
+            "retrieval_unscored": 0
+          },
+          "manual_outcomes": {
+            "abstention": 1,
+            "complete": 6,
+            "partial": 3
+          },
+          "manual_review": "tuning-v1/ranked-pool40-scope-manual.json"
+        }
+      }
+    },
+    "ranked-pool40-sem75": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 6,
+        "candidates": 40,
+        "semantic_weight": 0.75,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": false,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 12000,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-pool40-sem75/settings.json",
+      "results": {
+        "retrieve": {
+          "report": "tuning-v1/ranked-pool40-sem75-retrieve.json",
+          "case_seconds": 11.396,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 8,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4,
+                "recall": 0.35,
+                "hit_rate": 0.4,
+                "mrr": 0.4,
+                "map": 0.35,
+                "ndcg": 0.4
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.4833333333333333,
+                "map": 0.4333333333333333,
+                "ndcg": 0.4744076946336916
+              },
+              "6": {
+                "precision": 0.15,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5283333333333333,
+                "map": 0.5033333333333333,
+                "ndcg": 0.5825674434217442
+              },
+              "8": {
+                "precision": 0.1125,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5283333333333333,
+                "map": 0.5033333333333333,
+                "ndcg": 0.5825674434217442
+              },
+              "10": {
+                "precision": 0.09,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5283333333333333,
+                "map": 0.5033333333333333,
+                "ndcg": 0.5825674434217442
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        }
+      }
+    },
+    "ranked-reference-repeat": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 6,
+        "candidates": 20,
+        "named_candidates": null,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": false,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 12000,
+        "review_tokens": 300,
+        "expand_count_questions": false,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-reference-repeat/settings.json",
+      "results": {
+        "full": {
+          "report": "tuning-v1/ranked-reference-repeat-full.json",
+          "case_seconds": 786.433,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 1,
+            "retrieval_passed": 7,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 9,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4444444444444444,
+                "recall": 0.3888888888888889,
+                "hit_rate": 0.4444444444444444,
+                "mrr": 0.4444444444444444,
+                "map": 0.3888888888888889,
+                "ndcg": 0.4444444444444444
+              },
+              "3": {
+                "precision": 0.2222222222222222,
+                "recall": 0.6111111111111112,
+                "hit_rate": 0.6666666666666666,
+                "mrr": 0.5555555555555556,
+                "map": 0.5,
+                "ndcg": 0.5416674111009304
+              },
+              "6": {
+                "precision": 0.14814814814814814,
+                "recall": 0.7777777777777778,
+                "hit_rate": 0.7777777777777778,
+                "mrr": 0.5777777777777778,
+                "map": 0.55,
+                "ndcg": 0.6139919588572784
+              },
+              "8": {
+                "precision": 0.1111111111111111,
+                "recall": 0.7777777777777778,
+                "hit_rate": 0.7777777777777778,
+                "mrr": 0.5777777777777778,
+                "map": 0.55,
+                "ndcg": 0.6139919588572784
+              },
+              "10": {
+                "precision": 0.08888888888888889,
+                "recall": 0.7777777777777778,
+                "hit_rate": 0.7777777777777778,
+                "mrr": 0.5777777777777778,
+                "map": 0.55,
+                "ndcg": 0.6139919588572784
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 9,
+            "retrieval_unscored": 1
+          },
+          "manual_outcomes": {
+            "error": 1,
+            "complete": 7,
+            "partial": 2
+          },
+          "manual_review": "tuning-v1/ranked-reference-repeat-manual.json"
+        },
+        "starter": {
+          "report": "tuning-v1/ranked-reference-repeat-starter.json",
+          "case_seconds": 567.403,
+          "metrics": {
+            "cases_run": 20,
+            "errors": 0,
+            "retrieval_passed": 5,
+            "retrieval_eligible": 12,
+            "retrieval_checked": 12,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.08333333333333333,
+                "recall": 0.08333333333333333,
+                "hit_rate": 0.08333333333333333,
+                "mrr": 0.08333333333333333,
+                "map": 0.08333333333333333,
+                "ndcg": 0.08333333333333333
+              },
+              "3": {
+                "precision": 0.08333333333333333,
+                "recall": 0.25,
+                "hit_rate": 0.25,
+                "mrr": 0.15277777777777776,
+                "map": 0.15277777777777776,
+                "ndcg": 0.17757747946428815
+              },
+              "6": {
+                "precision": 0.06944444444444443,
+                "recall": 0.4166666666666667,
+                "hit_rate": 0.4166666666666667,
+                "mrr": 0.19027777777777777,
+                "map": 0.19027777777777777,
+                "ndcg": 0.2457049265732827
+              },
+              "8": {
+                "precision": 0.052083333333333336,
+                "recall": 0.4166666666666667,
+                "hit_rate": 0.4166666666666667,
+                "mrr": 0.19027777777777777,
+                "map": 0.19027777777777777,
+                "ndcg": 0.2457049265732827
+              },
+              "10": {
+                "precision": 0.041666666666666664,
+                "recall": 0.4166666666666667,
+                "hit_rate": 0.4166666666666667,
+                "mrr": 0.19027777777777777,
+                "map": 0.19027777777777777,
+                "ndcg": 0.2457049265732827
+              }
+            },
+            "catalog_passed": 4,
+            "abstention_passed": 4,
+            "answerable_questions_supported": 11,
+            "retrieval_unscored": 0
+          }
+        }
+      }
+    },
+    "ranked-scope": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 6,
+        "candidates": 20,
+        "semantic_weight": 0.5,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": true,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 12000,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-scope/settings.json",
+      "results": {
+        "full": {
+          "report": "tuning-v1/ranked-scope-full.json",
+          "case_seconds": 495.646,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 7,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4,
+                "recall": 0.35,
+                "hit_rate": 0.4,
+                "mrr": 0.4,
+                "map": 0.35,
+                "ndcg": 0.4
+              },
+              "3": {
+                "precision": 0.2,
+                "recall": 0.55,
+                "hit_rate": 0.6,
+                "mrr": 0.5,
+                "map": 0.45,
+                "ndcg": 0.4875006699908374
+              },
+              "6": {
+                "precision": 0.13333333333333333,
+                "recall": 0.7,
+                "hit_rate": 0.7,
+                "mrr": 0.52,
+                "map": 0.495,
+                "ndcg": 0.5525927629715506
+              },
+              "8": {
+                "precision": 0.1,
+                "recall": 0.7,
+                "hit_rate": 0.7,
+                "mrr": 0.52,
+                "map": 0.495,
+                "ndcg": 0.5525927629715506
+              },
+              "10": {
+                "precision": 0.08,
+                "recall": 0.7,
+                "hit_rate": 0.7,
+                "mrr": 0.52,
+                "map": 0.495,
+                "ndcg": 0.5525927629715506
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 9,
+            "retrieval_unscored": 0
+          },
+          "manual_outcomes": {
+            "abstention": 1,
+            "complete": 7,
+            "partial": 2
+          },
+          "manual_review": "tuning-v1/ranked-scope-manual.json"
+        }
+      }
+    },
+    "ranked-sem75": {
+      "settings": {
+        "order": "ranked",
+        "top_k": 6,
+        "candidates": 20,
+        "semantic_weight": 0.75,
+        "rrf_c": 60,
+        "one_per_page": false,
+        "scoped_counts": false,
+        "answer_parts": false,
+        "verify_coverage": false,
+        "evidence_bytes": 12000,
+        "base_commit": "2e89022eefe19e3d739c1bb0e0b8bdb48b1d9591"
+      },
+      "complete_settings": "tuning-v1/configs/ranked-sem75/settings.json",
+      "results": {
+        "retrieve": {
+          "report": "tuning-v1/ranked-sem75-retrieve.json",
+          "case_seconds": 10.944,
+          "metrics": {
+            "cases_run": 10,
+            "errors": 0,
+            "retrieval_passed": 8,
+            "retrieval_eligible": 10,
+            "retrieval_checked": 10,
+            "retrieval_metrics": {
+              "1": {
+                "precision": 0.4,
+                "recall": 0.35,
+                "hit_rate": 0.4,
+                "mrr": 0.4,
+                "map": 0.35,
+                "ndcg": 0.4
+              },
+              "3": {
+                "precision": 0.16666666666666666,
+                "recall": 0.45,
+                "hit_rate": 0.5,
+                "mrr": 0.45,
+                "map": 0.4,
+                "ndcg": 0.4244076946336916
+              },
+              "6": {
+                "precision": 0.15,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5166666666666667,
+                "map": 0.4916666666666667,
+                "ndcg": 0.5725705372164315
+              },
+              "8": {
+                "precision": 0.1125,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5166666666666667,
+                "map": 0.4916666666666667,
+                "ndcg": 0.5725705372164315
+              },
+              "10": {
+                "precision": 0.09,
+                "recall": 0.8,
+                "hit_rate": 0.8,
+                "mrr": 0.5166666666666667,
+                "map": 0.4916666666666667,
+                "ndcg": 0.5725705372164315
+              }
+            },
+            "catalog_passed": 0,
+            "abstention_passed": 0,
+            "answerable_questions_supported": 0,
+            "retrieval_unscored": 0
+          }
+        }
+      }
+    }
+  }
+}
