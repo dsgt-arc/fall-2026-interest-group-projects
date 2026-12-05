@@ -1,0 +1,149 @@
+{
+ "dev": {
+  "shipped": {
+   "ndcg": 0.546213056280896,
+   "reciprocal_rank": 0.4275862068965517,
+   "hit": 0.9655172413793104,
+   "paper_hit": 0.9655172413793104,
+   "median_seconds": 2.627,
+   "n": 29,
+   "errors": 0
+  },
+  "norerank": {
+   "ndcg": 0.8147502121071201,
+   "reciprocal_rank": 0.8045977011494252,
+   "hit": 0.9655172413793104,
+   "paper_hit": 0.9655172413793104,
+   "median_seconds": 1.151,
+   "n": 29,
+   "errors": 0,
+   "vs_shipped": {
+    "wins": 27,
+    "ties": 1,
+    "losses": 1,
+    "delta_ndcg": 0.2685371558262239,
+    "ci95": [
+     0.21137986018939486,
+     0.3258901111905043
+    ]
+   }
+  },
+  "improved": {
+   "ndcg": 0.9242858735282315,
+   "reciprocal_rank": 0.9396551724137931,
+   "hit": 1.0,
+   "paper_hit": 1.0,
+   "median_seconds": 6.877,
+   "n": 29,
+   "errors": 0,
+   "vs_shipped": {
+    "wins": 28,
+    "ties": 0,
+    "losses": 1,
+    "delta_ndcg": 0.3780728172473354,
+    "ci95": [
+     0.321549554850111,
+     0.4321996863215588
+    ]
+   }
+  }
+ },
+ "test (held out)": {
+  "shipped": {
+   "ndcg": 0.4492648213195113,
+   "reciprocal_rank": 0.3142857142857142,
+   "hit": 0.8571428571428571,
+   "paper_hit": 0.9285714285714286,
+   "median_seconds": 2.627,
+   "n": 14,
+   "errors": 0
+  },
+  "norerank": {
+   "ndcg": 0.651658044520693,
+   "reciprocal_rank": 0.5833333333333333,
+   "hit": 0.8571428571428571,
+   "paper_hit": 0.9285714285714286,
+   "median_seconds": 1.1745,
+   "n": 14,
+   "errors": 0,
+   "vs_shipped": {
+    "wins": 12,
+    "ties": 2,
+    "losses": 0,
+    "delta_ndcg": 0.20239322320118175,
+    "ci95": [
+     0.11128609257656487,
+     0.2939234192548131
+    ]
+   }
+  },
+  "improved": {
+   "ndcg": 0.7423420900510267,
+   "reciprocal_rank": 0.7023809523809523,
+   "hit": 0.8571428571428571,
+   "paper_hit": 0.9285714285714286,
+   "median_seconds": 6.996,
+   "n": 14,
+   "errors": 0,
+   "vs_shipped": {
+    "wins": 11,
+    "ties": 3,
+    "losses": 0,
+    "delta_ndcg": 0.2930772687315154,
+    "ci95": [
+     0.1814067695567457,
+     0.406158576196371
+    ]
+   }
+  }
+ },
+ "pilot (provided)": {
+  "shipped": {
+   "ndcg": 1.0,
+   "reciprocal_rank": 1.0,
+   "hit": 1.0,
+   "paper_hit": 1.0,
+   "median_seconds": 0.0395,
+   "n": 12,
+   "errors": 0
+  },
+  "norerank": {
+   "ndcg": 0.49013174632539364,
+   "reciprocal_rank": 0.3152777777777778,
+   "hit": 1.0,
+   "paper_hit": 1.0,
+   "median_seconds": 0.018,
+   "n": 12,
+   "errors": 0,
+   "vs_shipped": {
+    "wins": 0,
+    "ties": 1,
+    "losses": 11,
+    "delta_ndcg": -0.5098682536746063,
+    "ci95": [
+     -0.5834285728571171,
+     -0.40090843768469225
+    ]
+   }
+  },
+  "improved": {
+   "ndcg": 0.5320624928505385,
+   "reciprocal_rank": 0.3666666666666667,
+   "hit": 1.0,
+   "paper_hit": 1.0,
+   "median_seconds": 5.677,
+   "n": 12,
+   "errors": 0,
+   "vs_shipped": {
+    "wins": 0,
+    "ties": 1,
+    "losses": 11,
+    "delta_ndcg": -0.4679375071494614,
+    "ci95": [
+     -0.5491854873129197,
+     -0.36095475358112056
+    ]
+   }
+  }
+ }
+}

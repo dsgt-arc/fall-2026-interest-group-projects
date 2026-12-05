@@ -1,0 +1,795 @@
+[
+ {
+  "id": "u01",
+  "split": "dev",
+  "category": "content",
+  "question": "Which LLM did MedCascade use to generate exact and ideal answers for BioASQ?",
+  "gold_sources": [
+   {
+    "paper": "paper8",
+    "pages": [
+     7
+    ]
+   }
+  ],
+  "expected_answer": "Llama-3.1-70B-Instruct.",
+  "style": "named",
+  "source_track": "BioASQ",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u02",
+  "split": "dev",
+  "category": "content",
+  "question": "How can a biomedical QA system verify that snippets extracted by an LLM really correspond to spans in the source abstract?",
+  "gold_sources": [
+   {
+    "paper": "paper8",
+    "pages": [
+     7
+    ]
+   }
+  ],
+  "expected_answer": "A post-processing step using sliding-window fuzzy matching to locate the closest matching span and correct the snippet.",
+  "style": "descriptive",
+  "source_track": "BioASQ",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u03",
+  "split": "dev",
+  "category": "content",
+  "question": "Which embedding model does CHASTE use to retrieve similar training sentences as in-context examples?",
+  "gold_sources": [
+   {
+    "paper": "paper21",
+    "pages": [
+     4
+    ]
+   }
+  ],
+  "expected_answer": "NeuML/pubmedbert-base-embeddings (sentence-BERT based).",
+  "style": "named",
+  "source_track": "BioASQ",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u04",
+  "split": "test",
+  "category": "content",
+  "question": "How many unique BioASQ question identifiers were used to train the question-embedding mapper in q-MAP, and how were they split?",
+  "gold_sources": [
+   {
+    "paper": "paper33",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "expected_answer": "5,488 question IDs from BioASQ 2023-2025, split ~70/15/15 (3,836 / 820 / 832 question-document pairs).",
+  "style": "named",
+  "source_track": "BioASQ",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u05",
+  "split": "test",
+  "category": "content",
+  "question": "In scientific web claim source retrieval, which team found that cross-encoder reranking and three-model RRF with BGE-M3 did not beat a simple dense+BM25 hybrid, and what did they submit?",
+  "gold_sources": [
+   {
+    "paper": "paper83",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "expected_answer": "Team AKSH; they submitted only E5 + BM25 with a global alpha of 0.81.",
+  "style": "descriptive",
+  "source_track": "CheckThat!",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u06",
+  "split": "dev",
+  "category": "content",
+  "question": "How are trace ranking and verdict classification evaluated in the CheckThat! numerical claim verifier task?",
+  "gold_sources": [
+   {
+    "paper": "paper92",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "expected_answer": "Trace ranking with Recall@5, verdict classification with Macro-F1; combined into an official Combined measure.",
+  "style": "named",
+  "source_track": "CheckThat!",
+  "multi_source_likely": true
+ },
+ {
+  "id": "u07",
+  "split": "dev",
+  "category": "content",
+  "question": "How did team 2e1b produce Spanish and Arabic verifier submissions without target-language training data?",
+  "gold_sources": [
+   {
+    "paper": "paper57",
+    "pages": [
+     6
+    ]
+   }
+  ],
+  "expected_answer": "Zero-shot cross-lingual transfer from English-trained checkpoints, averaging Qwen3-1.7B and Qwen3-4B pointwise verifiers; no fine-tuning, translation or external data.",
+  "style": "named",
+  "source_track": "CheckThat!",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u08",
+  "split": "dev",
+  "category": "content",
+  "question": "In the Voight-Kampff AI-text detection task, what happened to the evasion rate of a historical-register attack when the detector was retrained on Project Gutenberg passages?",
+  "gold_sources": [
+   {
+    "paper": "paper102",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "expected_answer": "It slightly increased, to 0.846.",
+  "style": "named",
+  "source_track": "ELOQUENT",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u09",
+  "split": "dev",
+  "category": "content",
+  "question": "What acceptance threshold and maximum number of attempts did SHADE use when filtering generated texts with a surrogate detector?",
+  "gold_sources": [
+   {
+    "paper": "paper109",
+    "pages": [
+     7
+    ]
+   }
+  ],
+  "expected_answer": "Threshold 0.2 and at most 10 attempts (sampling with temperature 0.8, top-p 0.9).",
+  "style": "named",
+  "source_track": "ELOQUENT",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u10",
+  "split": "test",
+  "category": "content",
+  "question": "In a sexism detection system that uses eye-tracking and heart-rate features, why was mutual information used instead of chi-squared for feature selection?",
+  "gold_sources": [
+   {
+    "paper": "paper178",
+    "pages": [
+     6
+    ]
+   }
+  ],
+  "expected_answer": "Chi-squared is designed for discrete data and gives incorrect results on continuous signals like eye-tracking and heart rate.",
+  "style": "descriptive",
+  "source_track": "EXIST",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u11",
+  "split": "test",
+  "category": "content",
+  "question": "Who introduced Gated Multimodal Units, and what advantages do scalar gates have over attention-based fusion?",
+  "gold_sources": [
+   {
+    "paper": "paper183",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "expected_answer": "Arevalo et al.; lower parameter count and direct interpretability of modality weights.",
+  "style": "descriptive",
+  "source_track": "EXIST",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u12",
+  "split": "test",
+  "category": "content",
+  "question": "What Macro F1 did SafetyNLP's text-only Twitter-XLM-R model achieve on EXIST Subtask 2.2 (source intention) with hard labels?",
+  "gold_sources": [
+   {
+    "paper": "paper180",
+    "pages": [
+     6
+    ]
+   }
+  ],
+  "expected_answer": "0.4508 Macro F1 (rank 55/183).",
+  "style": "named",
+  "source_track": "EXIST",
+  "multi_source_likely": false,
+  "note": "Answer is in a table"
+ },
+ {
+  "id": "u13",
+  "split": "dev",
+  "category": "content",
+  "question": "Which market-momentum features were added alongside news sentiment in the TextSentinels FinMMEval Task 3 trading system?",
+  "gold_sources": [
+   {
+    "paper": "paper191",
+    "pages": [
+     3
+    ]
+   }
+  ],
+  "expected_answer": "rsi (14-day rolling window), sentiment_change, and prev_return.",
+  "style": "named",
+  "source_track": "FinMMEval",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u14",
+  "split": "dev",
+  "category": "content",
+  "question": "How many questions are in the FinMMEval 2026 Task 1 final test set, and in which languages?",
+  "gold_sources": [
+   {
+    "paper": "paper184",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "expected_answer": "800 questions: 200 each in English, Chinese, Arabic and Hindi.",
+  "style": "named",
+  "source_track": "FinMMEval",
+  "multi_source_likely": true
+ },
+ {
+  "id": "u15",
+  "split": "dev",
+  "category": "content",
+  "question": "When prompting LLMs for person-place relation extraction in HIPE, how are non-standard labels such as LIKELY or MAYBE handled?",
+  "gold_sources": [
+   {
+    "paper": "paper215",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "expected_answer": "Mapped to PROBABLE; other unrecognized values default to FALSE; for isAt any non-TRUE value becomes FALSE.",
+  "style": "named",
+  "source_track": "HIPE",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u16",
+  "split": "dev",
+  "category": "content",
+  "question": "Which two detectors form the max-probability ensemble for deepfake detection, and what is each specialized for?",
+  "gold_sources": [
+   {
+    "paper": "paper266",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "expected_answer": "SigLIP+DINOv2 for full-image AI-generated content, GenD DINOv3 for face manipulation; plus a pHash short-circuit for the team's own submissions.",
+  "style": "descriptive",
+  "source_track": "ImageCLEF",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u17",
+  "split": "dev",
+  "category": "content",
+  "question": "In a multimodal brain tumor classification system, when is an LLM prediction used instead of the Dirichlet combiner's output?",
+  "gold_sources": [
+   {
+    "paper": "paper242",
+    "pages": [
+     3
+    ]
+   }
+  ],
+  "expected_answer": "Only when the combiner's maximum-class confidence falls below a tuned threshold (confidence gating).",
+  "style": "descriptive",
+  "source_track": "ImageCLEF",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u18",
+  "split": "dev",
+  "category": "content",
+  "question": "Why would a GAN generating synthetic CT images for privacy use GroupNorm instead of BatchNorm?",
+  "gold_sources": [
+   {
+    "paper": "paper287",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "expected_answer": "BatchNorm depends on batch-level statistics, argued to act as an implicit privacy leakage channel.",
+  "style": "descriptive",
+  "source_track": "ImageCLEF",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u19",
+  "split": "test",
+  "category": "content",
+  "question": "How many training queries per language were provided for JOKER humor-aware retrieval, and how many positive qrels did that yield?",
+  "gold_sources": [
+   {
+    "paper": "paper302",
+    "pages": [
+     3
+    ]
+   }
+  ],
+  "expected_answer": "10 queries per language; 25 positive qrels for English and 60 for Hinglish.",
+  "style": "named",
+  "source_track": "JOKER",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u20",
+  "split": "dev",
+  "category": "content",
+  "question": "Which configuration performed best in TUKE Satira's English-to-French wordplay translation, and what score did it get?",
+  "gold_sources": [
+   {
+    "paper": "paper312",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "expected_answer": "Direct CVO prompting without retrieval or classification: 33.16, fifth in the final standings.",
+  "style": "named",
+  "source_track": "JOKER",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u21",
+  "split": "dev",
+  "category": "content",
+  "question": "For BirdCLEF+ 2026 training, which way of cropping audio examples worked best?",
+  "gold_sources": [
+   {
+    "paper": "paper349",
+    "pages": [
+     4
+    ]
+   }
+  ],
+  "expected_answer": "Random 5-second crops beat energy-aware (RMS) and start-of-recording cropping; longer windows hurt.",
+  "style": "named",
+  "source_track": "LifeCLEF",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u22",
+  "split": "test",
+  "category": "content",
+  "question": "How can plant species predictions from other quadrats at the same location be combined with a quadrat's own image prediction?",
+  "gold_sources": [
+   {
+    "paper": "paper337",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "expected_answer": "A per-source location prior fused as alpha*P_img + (1-alpha)*P_loc, aggregating siblings by max or similarity-weighted (tau=0.10).",
+  "style": "descriptive",
+  "source_track": "LifeCLEF",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u23",
+  "split": "test",
+  "category": "content",
+  "question": "How many students created LongEval topics in the CIR team's manual topic creation, and how many submissions resulted?",
+  "gold_sources": [
+   {
+    "paper": "paper377",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "expected_answer": "15 graduate students (8 female, 7 male), 31 submissions.",
+  "style": "named",
+  "source_track": "LongEval",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u24",
+  "split": "dev",
+  "category": "content",
+  "question": "What balanced accuracy did the SYN2 watermark detector v1 achieve on the official test set, and which attack was hardest?",
+  "gold_sources": [
+   {
+    "paper": "paper402",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "expected_answer": "BAcc 0.720 on the official test set; L4 (T5 paraphrase) was the most challenging attack.",
+  "style": "named",
+  "source_track": "PAN",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u25",
+  "split": "dev",
+  "category": "content",
+  "question": "Why include a fragile TF-IDF + logistic regression component in an ensemble for robust AI-generated text detection?",
+  "gold_sources": [
+   {
+    "paper": "paper408",
+    "pages": [
+     6
+    ]
+   }
+  ],
+  "expected_answer": "It fails differently from the other detectors, increasing inter-detector variance under obfuscation and strengthening the disagreement signal.",
+  "style": "descriptive",
+  "source_track": "PAN",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u26",
+  "split": "test",
+  "category": "content",
+  "question": "What distinguishes the easy, medium and hard subsets of the PAN style change detection dataset?",
+  "gold_sources": [
+   {
+    "paper": "paper410",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "expected_answer": "Amount of topic variation: easy covers many topics, medium little topical variation, hard all sentences on the same topic.",
+  "style": "named",
+  "source_track": "PAN",
+  "multi_source_likely": true
+ },
+ {
+  "id": "u27",
+  "split": "test",
+  "category": "content",
+  "question": "Why process training data in batches of 80 instances when doing QUBO-based instance selection on a D-Wave quantum annealer?",
+  "gold_sources": [
+   {
+    "paper": "paper437",
+    "pages": [
+     4
+    ]
+   }
+  ],
+  "expected_answer": "Smaller batches allow high-quality minor embeddings with short chains and low QPU time (Pegasus can embed fully connected QUBOs of ~150 variables).",
+  "style": "descriptive",
+  "source_track": "QuantumCLEF",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u28",
+  "split": "dev",
+  "category": "content",
+  "question": "How many runs did team clnn88 submit to SimpleText Task 1, and how were they named?",
+  "gold_sources": [
+   {
+    "paper": "paper467",
+    "pages": [
+     4
+    ]
+   }
+  ],
+  "expected_answer": "Six runs, three for Task 1.1 and three for Task 1.2; named team_task_promptID, e.g. cln88_Task1.2_P4.",
+  "style": "named",
+  "source_track": "SimpleText",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u29",
+  "split": "dev",
+  "category": "content",
+  "question": "How many abstracts and sentences are in the Cochrane-auto 2026 test set for SimpleText?",
+  "gold_sources": [
+   {
+    "paper": "paper454",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "expected_answer": "175 Cochrane abstracts with 3,679 sentences.",
+  "style": "named",
+  "source_track": "SimpleText",
+  "multi_source_likely": true
+ },
+ {
+  "id": "u30",
+  "split": "test",
+  "category": "content",
+  "question": "In the SimpleText Task 3 training data, which field area has the most documents?",
+  "gold_sources": [
+   {
+    "paper": "paper446",
+    "pages": [
+     3
+    ]
+   }
+  ],
+  "expected_answer": "Natural Sciences with 9,409 (Physics 4,995 and Mathematics 4,001 dominate).",
+  "style": "named",
+  "source_track": "SimpleText",
+  "multi_source_likely": false,
+  "note": "Answer is in a table"
+ },
+ {
+  "id": "u31",
+  "split": "dev",
+  "category": "content",
+  "question": "What encoder backbone does Skillberg fine-tune for TalentCLEF 2026?",
+  "gold_sources": [
+   {
+    "paper": "paper491",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "expected_answer": "An instruction-tuned large multilingual E5 encoder.",
+  "style": "named",
+  "source_track": "TalentCLEF",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u32",
+  "split": "dev",
+  "category": "content",
+  "question": "In the adversarial courtroom approach to Reddit fallacy detection, what happened on the enhanced setting when the appeal was made symmetric or removed?",
+  "gold_sources": [
+   {
+    "paper": "paper501",
+    "pages": [
+     8
+    ]
+   }
+  ],
+  "expected_answer": "Both improved the score: symmetric appeal +5.5 pp, dropping the appeal +4.0 pp, because the expert witness became over-confident.",
+  "style": "descriptive",
+  "source_track": "Touché",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u33",
+  "split": "dev",
+  "category": "content",
+  "question": "How many classification heads does ArguMind's multi-task transformer use, and how is the argument scheme label obtained?",
+  "gold_sources": [
+   {
+    "paper": "paper506",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "expected_answer": "Four heads (detection, fallacy type, argument goal, argument basis); the scheme label combines the goal (epistemic/practical) and basis (internal/external) predictions.",
+  "style": "named",
+  "source_track": "Touché",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u34",
+  "split": "test",
+  "category": "content",
+  "question": "How can a conversational depression screening agent cover all 21 BDI-II symptoms without a 21-turn dialogue?",
+  "gold_sources": [
+   {
+    "paper": "paper147",
+    "pages": [
+     3
+    ]
+   }
+  ],
+  "expected_answer": "Group the symptoms into six clinical clusters and ask six open-ended questions.",
+  "style": "descriptive",
+  "source_track": "eRisk",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u35",
+  "split": "dev",
+  "category": "content",
+  "question": "Why is sparse lexical matching brittle for retrieving ADHD symptom sentences from social media?",
+  "gold_sources": [
+   {
+    "paper": "paper130",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "expected_answer": "Symptoms are expressed indirectly or casually, and ambiguous terms like 'turn' match non-symptom uses.",
+  "style": "descriptive",
+  "source_track": "eRisk",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u36",
+  "split": "dev",
+  "category": "content",
+  "question": "What is the Touché 2026 Generalizability of Argument Identification in Context task, and how many teams and runs participated?",
+  "gold_sources": [
+   {
+    "paper": "paper492",
+    "pages": [
+     1,
+     2,
+     11
+    ]
+   }
+  ],
+  "expected_answer": "Classify whether a sentence, in context and with provenance data, is an argument; 4 teams, 8 runs.",
+  "style": "named",
+  "source_track": "Touché",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u37",
+  "split": "dev",
+  "category": "content",
+  "question": "Which benchmark corpora make up the argument identification in context task, and how many sentences does each contribute?",
+  "gold_sources": [
+   {
+    "paper": "paper498",
+    "pages": [
+     3
+    ]
+   }
+  ],
+  "expected_answer": "Ten corpora (ABSTRCT, ARGUMINSCI, SCIARK, FINARG, USELEC, AEC, AFS, ACQUA, IAM, PE), each 1,700 sentences split 60/20/20 and balanced 50% Argument.",
+  "style": "named",
+  "source_track": "Touché",
+  "multi_source_likely": true
+ },
+ {
+  "id": "u38",
+  "split": "dev",
+  "category": "content",
+  "question": "How were the TACO, TAPE and TAUS evaluation variants built for argument identification, and what inter-annotator agreement did the re-annotations reach?",
+  "gold_sources": [
+   {
+    "paper": "paper492",
+    "pages": [
+     11
+    ]
+   },
+   {
+    "paper": "paper498",
+    "pages": [
+     3
+    ]
+   }
+  ],
+  "expected_answer": "The same 340 tweets annotated under three schemes (original TACO, PE guidelines, USELEC guidelines), 1,020 instances; Krippendorff's alpha 0.7355 (TAPE) and 0.7423 (TAUS).",
+  "style": "named",
+  "source_track": "Touché",
+  "multi_source_likely": true,
+  "note": "alpha values only on paper492 p11"
+ },
+ {
+  "id": "u39",
+  "split": "test",
+  "category": "content",
+  "question": "Which argument identification team routed each dataset to its best model and used DeepSeek-V4-Pro for the out-of-domain Twitter variants?",
+  "gold_sources": [
+   {
+    "paper": "paper492",
+    "pages": [
+     12
+    ]
+   }
+  ],
+  "expected_answer": "The Wildcards; runs solo (guideline-conditioned Mistral-7B), hybrid (expert routing + DeepSeek-V4-Pro), local (DeepSeek-R1-Qwen-14B instead).",
+  "style": "descriptive",
+  "source_track": "Touché",
+  "multi_source_likely": true,
+  "note": "paper497's own description not page-checked"
+ },
+ {
+  "id": "u40",
+  "split": "dev",
+  "category": "content",
+  "question": "Which fine-tuned LLMs were The Wildcards' main systems for guideline-conditioned argument identification, and how were they trained?",
+  "gold_sources": [
+   {
+    "paper": "paper497",
+    "pages": [
+     4
+    ]
+   }
+  ],
+  "expected_answer": "Mistral-7B, Llama-3.1-8B and DeepSeek-R1-14B, with separate QLoRA runs for sentence-only and guideline-conditioned input.",
+  "style": "named",
+  "source_track": "Touché",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u41",
+  "split": "dev",
+  "category": "content",
+  "question": "How can annotation guidelines be injected into a RoBERTa classifier for cross-domain argument detection, and which variant worked best?",
+  "gold_sources": [
+   {
+    "paper": "paper505",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "paper": "paper492",
+    "pages": [
+     12
+    ]
+   }
+  ],
+  "expected_answer": "Retrieve the most similar 100-word guideline chunk (all-MiniLM-L6-v2) and fine-tune on [RULE] chunk [SENTENCE] text; best was a domain identifier plus a concise Gemini-2.5-Flash guideline summary.",
+  "style": "descriptive",
+  "source_track": "Touché",
+  "multi_source_likely": false
+ },
+ {
+  "id": "u42",
+  "split": "dev",
+  "category": "content",
+  "question": "Which LLMs were used without fine-tuning in a rule-conditioned, in-context approach to argument identification?",
+  "gold_sources": [
+   {
+    "paper": "paper492",
+    "pages": [
+     11
+    ]
+   }
+  ],
+  "expected_answer": "GPT-5.2, Mistral-Medium-3.1 and Ministral-8B (team Context-Awakens).",
+  "style": "descriptive",
+  "source_track": "Touché",
+  "multi_source_likely": true,
+  "note": "paper510's own description likely elsewhere, not page-checked"
+ },
+ {
+  "id": "u43",
+  "split": "test",
+  "category": "content",
+  "question": "How did Context-Awakens test whether LLMs rely on sentence structure for argument identification, and which manipulation hurt more?",
+  "gold_sources": [
+   {
+    "paper": "paper510",
+    "pages": [
+     9
+    ]
+   }
+  ],
+  "expected_answer": "M1 removes function words and punctuation, M2 shuffles word order; shuffling caused larger mean F1 drops for all three models.",
+  "style": "named",
+  "source_track": "Touché",
+  "multi_source_likely": false
+ }
+]
