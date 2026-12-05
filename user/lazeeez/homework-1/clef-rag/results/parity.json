@@ -1,0 +1,214 @@
+{
+  "questions": 52,
+  "identical_rankings": 52,
+  "rows": [
+    {
+      "id": "paper-1",
+      "match": true
+    },
+    {
+      "id": "paper-2",
+      "match": true
+    },
+    {
+      "id": "paper-3",
+      "match": true
+    },
+    {
+      "id": "paper-4",
+      "match": true
+    },
+    {
+      "id": "paper-5",
+      "match": true
+    },
+    {
+      "id": "paper-6",
+      "match": true
+    },
+    {
+      "id": "paper-7",
+      "match": true
+    },
+    {
+      "id": "paper-8",
+      "match": true
+    },
+    {
+      "id": "synthesis-1",
+      "match": true
+    },
+    {
+      "id": "synthesis-2",
+      "match": true
+    },
+    {
+      "id": "synthesis-3",
+      "match": true
+    },
+    {
+      "id": "synthesis-4",
+      "match": true
+    },
+    {
+      "id": "heldout-1",
+      "match": true
+    },
+    {
+      "id": "heldout-2",
+      "match": true
+    },
+    {
+      "id": "heldout-3",
+      "match": true
+    },
+    {
+      "id": "heldout-4",
+      "match": true
+    },
+    {
+      "id": "heldout-5",
+      "match": true
+    },
+    {
+      "id": "heldout-6",
+      "match": true
+    },
+    {
+      "id": "heldout-7",
+      "match": true
+    },
+    {
+      "id": "heldout-8",
+      "match": true
+    },
+    {
+      "id": "heldout-9",
+      "match": true
+    },
+    {
+      "id": "heldout-10",
+      "match": true
+    },
+    {
+      "id": "heldout-11",
+      "match": true
+    },
+    {
+      "id": "heldout-12",
+      "match": true
+    },
+    {
+      "id": "heldout-13",
+      "match": true
+    },
+    {
+      "id": "heldout-14",
+      "match": true
+    },
+    {
+      "id": "heldout-15",
+      "match": true
+    },
+    {
+      "id": "heldout-16",
+      "match": true
+    },
+    {
+      "id": "heldout-17",
+      "match": true
+    },
+    {
+      "id": "heldout-18",
+      "match": true
+    },
+    {
+      "id": "heldout-19",
+      "match": true
+    },
+    {
+      "id": "heldout-20",
+      "match": true
+    },
+    {
+      "id": "heldout-21",
+      "match": true
+    },
+    {
+      "id": "heldout-22",
+      "match": true
+    },
+    {
+      "id": "heldout-23",
+      "match": true
+    },
+    {
+      "id": "heldout-24",
+      "match": true
+    },
+    {
+      "id": "heldout-25",
+      "match": true
+    },
+    {
+      "id": "heldout-26",
+      "match": true
+    },
+    {
+      "id": "heldout-27",
+      "match": true
+    },
+    {
+      "id": "heldout-28",
+      "match": true
+    },
+    {
+      "id": "heldout-29",
+      "match": true
+    },
+    {
+      "id": "heldout-30",
+      "match": true
+    },
+    {
+      "id": "heldout-31",
+      "match": true
+    },
+    {
+      "id": "heldout-32",
+      "match": true
+    },
+    {
+      "id": "heldout-33",
+      "match": true
+    },
+    {
+      "id": "heldout-34",
+      "match": true
+    },
+    {
+      "id": "heldout-35",
+      "match": true
+    },
+    {
+      "id": "heldout-36",
+      "match": true
+    },
+    {
+      "id": "heldout-37",
+      "match": true
+    },
+    {
+      "id": "heldout-38",
+      "match": true
+    },
+    {
+      "id": "heldout-39",
+      "match": true
+    },
+    {
+      "id": "heldout-40",
+      "match": true
+    }
+  ]
+}

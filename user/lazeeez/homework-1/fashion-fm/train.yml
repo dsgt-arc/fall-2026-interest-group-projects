@@ -1,0 +1,24 @@
+# The starter's configs/train.yml with two changes: epochs 1 -> 30, and a separate output folder.
+# Run from homework_1/fashion-fm/:
+#   uv run fashion-fm train --config ../../user/lazeeez/homework-1/fashion-fm/train.yml
+training:
+  data_dir: data
+  output_dir: outputs/lazeeez-30ep
+  epochs: 30
+  batch_size: 256
+  workers: 4
+  max_train_samples: null
+  learning_rate: 0.0002
+  cosine_min_lr: 0.00001
+  weight_decay: 0.0001
+  max_grad_norm: 1.0
+  cfg_dropout: 0.1
+  ema_decay: 0.99
+  timesteps: 1000
+  save_every: 5
+  sample_steps: 30
+  seed: 42
+  device: auto
+  mixed_precision: true
+  data_parallel: false
+  resume: true

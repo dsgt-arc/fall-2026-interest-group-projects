@@ -1,0 +1,620 @@
+{
+  "chat_model": "gemma3:4b",
+  "final_config": {
+    "name": "final",
+    "dense": "exact",
+    "dim": 768,
+    "k_dense": 20,
+    "k_lexical": 20,
+    "w_dense": 0.3,
+    "w_lexical": 0.7,
+    "rrf_c": 60,
+    "prepend_intro": "named",
+    "top_k": 6
+  },
+  "rows": [
+    {
+      "question": "What does the JOKER lab ask participants to do with humor translation?",
+      "original": {
+        "answer": "I don't have enough evidence in the available corpus to answer this question.",
+        "supported": false,
+        "cited": [],
+        "retrieved": [
+          [
+            "paper306",
+            1
+          ],
+          [
+            "paper306",
+            13
+          ],
+          [
+            "paper305",
+            25
+          ],
+          [
+            "paper305",
+            1
+          ],
+          [
+            "paper308",
+            5
+          ],
+          [
+            "paper303",
+            13
+          ]
+        ],
+        "seconds": 4.6
+      },
+      "improved": {
+        "answer": "The JOKER lab asks participants to submit translations of puns from English to French. [S5]\n\nThe JOKER lab asks participants to evaluate translations based on naturalness and humorous effect. [S2]\n\nThe JOKER lab asks participants to detect template openers, punctuation signals, length signals, and capitalization play in the submitted translations. [S3]",
+        "supported": true,
+        "cited": [
+          [
+            "paper305",
+            25,
+            "Overview of the CLEF 2026 JOKER Task 4: Humor Generation in English, French, and Spanish"
+          ],
+          [
+            "paper308",
+            5,
+            "Cairo University at the CLEF 2026 JOKER Track Heuristic Pun-Morphology Features and Tree Ensembles for Humor-Aware Information Retrieval"
+          ],
+          [
+            "paper303",
+            2,
+            "Overview of the CLEF 2026 JOKER Task 2: Pun Translation from English to French"
+          ]
+        ],
+        "retrieved": [
+          [
+            "paper306",
+            13
+          ],
+          [
+            "paper305",
+            25
+          ],
+          [
+            "paper308",
+            5
+          ],
+          [
+            "paper308",
+            5
+          ],
+          [
+            "paper303",
+            2
+          ],
+          [
+            "paper306",
+            3
+          ]
+        ],
+        "seconds": 11.1
+      }
+    },
+    {
+      "question": "How is quantum annealing used in the QuantumCLEF tasks?",
+      "original": {
+        "answer": "Team SYZYGY used quantum annealing to solve feature selection as a Quadratic Unconstrained Binary Optimization (QUBO) problem on a D-Wave quantum annealer. [S1]\n\nThe SYZYGY team submitted both quantum annealing (QA) and simulated annealing (SA) variants of a QUBO formulation for the QuantumCLEF 2026 tasks. [S4]\n\nIn Task 2, the SYZYGY team’s QA submission achieved Macro-F1 = 64.8±8.9 at 67.62% reduction, ranking 1st among pure quantum annealing entries. [S4]",
+        "supported": true,
+        "cited": [
+          [
+            "paper440",
+            1,
+            "Team SYZYGY at QuantumCLEF 2026: Feature Selection Using Quantum Annealing"
+          ],
+          [
+            "paper437",
+            1,
+            "Cluster-Aware QUBO Instance Selection with Representativeness Scoring and Noise Pre-Filtering for the QuantumCLEF 2026 Sentiment Classification Task"
+          ]
+        ],
+        "retrieved": [
+          [
+            "paper440",
+            1
+          ],
+          [
+            "paper440",
+            2
+          ],
+          [
+            "paper436",
+            4
+          ],
+          [
+            "paper437",
+            1
+          ],
+          [
+            "paper436",
+            5
+          ],
+          [
+            "paper436",
+            3
+          ]
+        ],
+        "seconds": 11.3
+      },
+      "improved": {
+        "answer": "Team SYZYGY used quantum annealing to identify optimal feature subsets for the IR and RS tasks by transforming input data into a QUBO formulation and solving it on a quantum annealer. [S1]\n\nQuantum annealing was compared against classical benchmarks, specifically simulated annealing, to evaluate performance and computational efficiency in the QuantumCLEF 2026 tasks. [S1]\n\nParticipants were required to submit runs using both quantum annealing and simulated annealing for each task, with simulated annealing recommended for development due to limited quantum resources. [S5]",
+        "supported": true,
+        "cited": [
+          [
+            "paper440",
+            2,
+            "Team SYZYGY at QuantumCLEF 2026: Feature Selection Using Quantum Annealing"
+          ],
+          [
+            "paper436",
+            5,
+            "QuantumCLEF 2026: Overview of the Third Quantum Computing Challenge for Information Retrieval and Recommender Systems at CLEF"
+          ]
+        ],
+        "retrieved": [
+          [
+            "paper440",
+            2
+          ],
+          [
+            "paper437",
+            1
+          ],
+          [
+            "paper436",
+            4
+          ],
+          [
+            "paper443",
+            2
+          ],
+          [
+            "paper436",
+            5
+          ],
+          [
+            "paper436",
+            3
+          ]
+        ],
+        "seconds": 10.3
+      }
+    },
+    {
+      "question": "How does LongEval measure whether retrieval effectiveness changes over time?",
+      "original": {
+        "answer": "LongEval measures retrieval effectiveness by evaluating systems across multiple snapshots derived from a dynamically growing test collection. [S1]\n\nSystem rankings across time proved highly dynamic, indicating variability in effectiveness as the target corpus evolved. [S2]\n\nModels exhibit a general degradation in simulator performance over time, suggesting the presence of temporal effects. [S4]",
+        "supported": true,
+        "cited": [
+          [
+            "paper374",
+            1,
+            "Extended Overview of the CLEF 2026 LongEval Lab on Longitudinal Evaluation of Model Performance"
+          ],
+          [
+            "paper374",
+            9,
+            "Extended Overview of the CLEF 2026 LongEval Lab on Longitudinal Evaluation of Model Performance"
+          ],
+          [
+            "paper374",
+            19,
+            "Extended Overview of the CLEF 2026 LongEval Lab on Longitudinal Evaluation of Model Performance"
+          ]
+        ],
+        "retrieved": [
+          [
+            "paper374",
+            1
+          ],
+          [
+            "paper374",
+            9
+          ],
+          [
+            "paper374",
+            9
+          ],
+          [
+            "paper374",
+            19
+          ],
+          [
+            "paper384",
+            3
+          ],
+          [
+            "paper384",
+            1
+          ]
+        ],
+        "seconds": 17.7
+      },
+      "improved": {
+        "answer": "Maintaining retrieval effectiveness over time remains a complex challenge, as evidenced by fluctuating average system effectiveness and highly dynamic rankings across snapshots. [S1]\n\nLLMs cannot capture temporal dependence in relevance due to their static nature, leading to minimal variation in effectiveness across snapshots compared to dynamic DCTR qrels. [S2]\n\nDespite competitive effectiveness in individual settings, approaches lack robustness over time and struggle to generalize reliably across different snapshot conditions, exhibiting a general degradation in performance over time. [S3]",
+        "supported": true,
+        "cited": [
+          [
+            "paper374",
+            9,
+            "Extended Overview of the CLEF 2026 LongEval Lab on Longitudinal Evaluation of Model Performance"
+          ],
+          [
+            "paper374",
+            9,
+            "Extended Overview of the CLEF 2026 LongEval Lab on Longitudinal Evaluation of Model Performance"
+          ],
+          [
+            "paper374",
+            19,
+            "Extended Overview of the CLEF 2026 LongEval Lab on Longitudinal Evaluation of Model Performance"
+          ]
+        ],
+        "retrieved": [
+          [
+            "paper374",
+            9
+          ],
+          [
+            "paper374",
+            9
+          ],
+          [
+            "paper374",
+            19
+          ],
+          [
+            "paper384",
+            1
+          ],
+          [
+            "paper384",
+            3
+          ],
+          [
+            "paper374",
+            7
+          ]
+        ],
+        "seconds": 11.2
+      }
+    },
+    {
+      "question": "What kinds of items are matched in the TalentCLEF job title and skill tasks?",
+      "original": {
+        "answer": "The TalentCLEF 2026 Task B involves matching job titles with relevant skills from the ESCO taxonomy, distinguishing between core and contextual skills. [S1]\n\nTo determine if a skill is core, a six-gate test is used, requiring the skill to be a universal requirement and disqualifying if a worker lacking it would be rejected from approximately 95% of job openings. [S2]\n\nSkills are classified as core if they are essential for the specific deliverable of a job title, and contextual skills are optional unless they directly relate to the occupation’s primary mission. [S2][S4]",
+        "supported": true,
+        "cited": [
+          [
+            "paper475",
+            1,
+            "Overview of TalentCLEF 2026: Task B — Job-Skill Matching with Skill Type Classification"
+          ],
+          [
+            "paper475",
+            26,
+            "Overview of TalentCLEF 2026: Task B — Job-Skill Matching with Skill Type Classification"
+          ],
+          [
+            "paper475",
+            28,
+            "Overview of TalentCLEF 2026: Task B — Job-Skill Matching with Skill Type Classification"
+          ]
+        ],
+        "retrieved": [
+          [
+            "paper475",
+            1
+          ],
+          [
+            "paper475",
+            26
+          ],
+          [
+            "paper484",
+            1
+          ],
+          [
+            "paper475",
+            28
+          ],
+          [
+            "paper491",
+            1
+          ],
+          [
+            "paper481",
+            12
+          ]
+        ],
+        "seconds": 9.6
+      },
+      "improved": {
+        "answer": "The TalentCLEF 2026 Task A matches full job descriptions to candidate resumes. [S1]\n\nThe TalentCLEF 2026 Task B matches jobs to skills, including a classification of skills as Core or Contextual. [S2]\n\nSystems in the TalentCLEF 2026 tasks match textual evidence to explicit competency requirements, utilizing techniques like structured document understanding and evidence fusion. [S3]",
+        "supported": true,
+        "cited": [
+          [
+            "paper484",
+            1,
+            "Hybrid Dense-Sparse Retrieval and Re-Ranking for Multilingual Resume Retrieval from Job Descriptions"
+          ],
+          [
+            "paper491",
+            1,
+            "Skillberg at TalentCLEF 2026: Cross-Framework Knowledge-Graph Grounded Multilingual Encoders for Job–Person and Job–Skill Matching"
+          ],
+          [
+            "paper474",
+            17,
+            "Overview of TalentCLEF 2026: Task A — Contextualized Job–Person Matching"
+          ]
+        ],
+        "retrieved": [
+          [
+            "paper484",
+            1
+          ],
+          [
+            "paper491",
+            1
+          ],
+          [
+            "paper474",
+            17
+          ],
+          [
+            "paper474",
+            12
+          ],
+          [
+            "paper486",
+            1
+          ],
+          [
+            "paper475",
+            25
+          ]
+        ],
+        "seconds": 10.1
+      }
+    },
+    {
+      "question": "Which signals do eRisk systems use to detect early signs of depression from user posts?",
+      "original": {
+        "answer": "eRisk systems use BDI-II symptom similarity to estimate the semantic relevance of user posts. [S1]\n\neRisk systems use a dynamic buffer to retain symptom-relevant writings over time. [S1]\n\neRisk systems use 21 symptom-level classifiers to construct a structured user representation reflecting the clinical dimensions of depression. [S1]",
+        "supported": true,
+        "cited": [
+          [
+            "paper131",
+            1,
+            "LCDAA@eRisk 2026: Symptom-Level Evidence for Contextualized Early Detection of Depression"
+          ]
+        ],
+        "retrieved": [
+          [
+            "paper131",
+            1
+          ],
+          [
+            "paper131",
+            2
+          ],
+          [
+            "paper121",
+            4
+          ],
+          [
+            "paper131",
+            2
+          ],
+          [
+            "paper143",
+            2
+          ],
+          [
+            "paper143",
+            1
+          ]
+        ],
+        "seconds": 9.0
+      },
+      "improved": {
+        "answer": "eRisk systems use TF-IDF lexical representations combined with a temporal evidence accumulation strategy to detect early signs of depression. [S1]\n\nLCDAA@eRisk 2026 uses embedding-based similarity to identify symptom-relevant writings, retains the most informative evidence through a dynamic buffer, and constructs a structured user representation based on standardized depression symptom dimensions. [S3]\n\nThe system filters depression posts using two successive filters, the E5 model and a fine-tuned MentalBERT, based on BDI-II symptom similarity. [S5]",
+        "supported": true,
+        "cited": [
+          [
+            "paper143",
+            2,
+            "Early Depression Detection from Contextualized Online Conversations using Sequential Modeling"
+          ],
+          [
+            "paper131",
+            2,
+            "LCDAA@eRisk 2026: Symptom-Level Evidence for Contextualized Early Detection of Depression"
+          ],
+          [
+            "paper121",
+            4,
+            "Contextualized Early Detection of Depression on Social Media using BDI-II Guided Screening and MentalBERT Ensemble"
+          ]
+        ],
+        "retrieved": [
+          [
+            "paper143",
+            2
+          ],
+          [
+            "paper143",
+            1
+          ],
+          [
+            "paper131",
+            2
+          ],
+          [
+            "paper131",
+            2
+          ],
+          [
+            "paper121",
+            4
+          ],
+          [
+            "paper131",
+            2
+          ]
+        ],
+        "seconds": 12.1
+      }
+    },
+    {
+      "question": "What features or models do PAN systems use to detect AI-generated text?",
+      "original": {
+        "answer": "The MiPV AI-IR team uses a heterogeneous ensemble combining lexical, linguistic, probabilistic, and semantic signals to detect AI-generated text. [S1]\n\nThe lexical subsystem of MiPV AI-IR detects recurring expressions, discourse markers, and uniform lexical choices. [S1]\n\nThe linguistic subsystem of MiPV AI-IR detects regular sentence lengths, repeated sentence openings, limited punctuation variation, and consistently formal writing patterns. [S1]",
+        "supported": true,
+        "cited": [
+          [
+            "paper427",
+            1,
+            "MiPV AI-IR at PAN 2026: Not Just Black Boxes, Interpretable AI-Generated Text Detection with Heterogeneous Signals"
+          ]
+        ],
+        "retrieved": [
+          [
+            "paper427",
+            1
+          ],
+          [
+            "paper427",
+            5
+          ],
+          [
+            "paper427",
+            4
+          ],
+          [
+            "paper433",
+            3
+          ],
+          [
+            "paper433",
+            3
+          ],
+          [
+            "paper406",
+            1
+          ]
+        ],
+        "seconds": 9.9
+      },
+      "improved": {
+        "error": "The answer hit its output limit. Try a narrower question.",
+        "seconds": 5.2
+      }
+    },
+    {
+      "question": "How are person-place relations evaluated in the HIPE task?",
+      "original": {
+        "answer": "The HIPE 2026 task requires systems to determine if a person was at a location before or around the time of publication, classifying this as either TRUE, PROBABLE, or FALSE. [S1][S2]\n\nA system must produce both labels (at vs. isAt) for every (person, place) pair in every article, with isAt=TRUE logically implying at=TRUE. [S2]\n\nThe Accuracy profile of the evaluation considers predictive performance on the Impresso test sets, the main and binary macro-recall, and the efficiency profile considers rank over accuracy, model parameter count, and deployed model size. [S3]",
+        "supported": true,
+        "cited": [
+          [
+            "paper220",
+            1,
+            "Where Were They? Person-Place Relation Extraction in Multilingual Historical Archives"
+          ],
+          [
+            "paper220",
+            3,
+            "Where Were They? Person-Place Relation Extraction in Multilingual Historical Archives"
+          ],
+          [
+            "paper220",
+            4,
+            "Where Were They? Person-Place Relation Extraction in Multilingual Historical Archives"
+          ]
+        ],
+        "retrieved": [
+          [
+            "paper220",
+            1
+          ],
+          [
+            "paper220",
+            3
+          ],
+          [
+            "paper220",
+            4
+          ],
+          [
+            "paper219",
+            1
+          ],
+          [
+            "paper220",
+            3
+          ],
+          [
+            "paper223",
+            8
+          ]
+        ],
+        "seconds": 14.8
+      },
+      "improved": {
+        "answer": "The HIPE 2026 task requires systems to determine if a person was at a location before or around publication, with answers categorized as TRUE, PROBABLE, or FALSE for the first question, and TRUE or FALSE for the second. [S1]\n\nA system predicting all pairs as FALSE achieves a GMR of approximately 0.4167, representing the dominant-class baseline. [S2]\n\nThe evaluation of submissions includes Accuracy, Efficiency, and Generalization profiles, with Accuracy based on MacroRecall_at and MacroRecall_isAt, and Generalization based on MacroRecall_at on a separate test set. [S2][S5]",
+        "supported": true,
+        "cited": [
+          [
+            "paper220",
+            3,
+            "Where Were They? Person-Place Relation Extraction in Multilingual Historical Archives"
+          ],
+          [
+            "paper220",
+            4,
+            "Where Were They? Person-Place Relation Extraction in Multilingual Historical Archives"
+          ],
+          [
+            "paper212",
+            17,
+            "Extended Overview of HIPE-2026: Evaluating Accurate and Efficient Person-Place Relation Extraction from Multilingual Historical Texts"
+          ]
+        ],
+        "retrieved": [
+          [
+            "paper220",
+            3
+          ],
+          [
+            "paper220",
+            4
+          ],
+          [
+            "paper219",
+            1
+          ],
+          [
+            "paper223",
+            8
+          ],
+          [
+            "paper212",
+            17
+          ],
+          [
+            "paper215",
+            5
+          ]
+        ],
+        "seconds": 14.9
+      }
+    }
+  ]
+}
