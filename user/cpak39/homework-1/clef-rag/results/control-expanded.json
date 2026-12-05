@@ -1,0 +1,2147 @@
+{
+  "variant": "control",
+  "question_set": "expanded",
+  "source_report": "hw1-baseline.json",
+  "index": {
+    "embedding_model": "embeddinggemma:300m",
+    "embedding_digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+    "vector_store": "chromadb",
+    "chunks": 21046,
+    "documents": 512,
+    "splitter": "RecursiveCharacterTextSplitter",
+    "chunk_bytes": 1400,
+    "overlap_bytes": 250
+  },
+  "retrieval_evaluation": {
+    "implementation": "ir-measures",
+    "cutoffs": [
+      1,
+      3,
+      6
+    ],
+    "unit": "unique paper/PDF-page pair, ordered by first retrieved occurrence",
+    "relevance": "binary; every listed gold page is relevant; unlisted pages score zero",
+    "ranking": "final retrieved passages, before answer context selection; no extra retrieval for larger cutoffs",
+    "aggregation": "macro mean over successfully scored questions with gold pages; errors excluded and counted"
+  },
+  "summary": {
+    "cases_run": 34,
+    "errors": 0,
+    "retrieval_passed": 25,
+    "retrieval_checked": 34,
+    "retrieval_metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "map": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.2549019607843137,
+        "recall": 0.6617647058823529,
+        "hit_rate": 0.7058823529411765,
+        "mrr": 0.3186274509803922,
+        "map": 0.3063725490196078,
+        "ndcg": 0.4035255693304396
+      },
+      "6": {
+        "precision": 0.14705882352941177,
+        "recall": 0.75,
+        "hit_rate": 0.7647058823529411,
+        "mrr": 0.3303921568627451,
+        "map": 0.33284313725490194,
+        "ndcg": 0.44181503578968273
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "eloquent-1",
+      "category": "paper",
+      "question": "In ELOQUENT's cultural diversity evaluation, what does a low anchored variation score across languages imply about how the model uses the specified location?",
+      "gold_pages": [
+        [
+          "paper96",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper96",
+          1
+        ],
+        [
+          "paper96",
+          3
+        ],
+        [
+          "paper104",
+          3
+        ],
+        [
+          "paper96",
+          2
+        ],
+        [
+          "paper104",
+          5
+        ],
+        [
+          "paper104",
+          6
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 10.258
+    },
+    {
+      "id": "eloquent-2",
+      "category": "paper",
+      "question": "How many released items were in the dataset for the ELOQUENT task that asks systems to write PISA-style quiz questions?",
+      "gold_pages": [
+        [
+          "paper97",
+          3
+        ],
+        [
+          "paper97",
+          4
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper97",
+          1
+        ],
+        [
+          "paper97",
+          4
+        ],
+        [
+          "paper97",
+          2
+        ],
+        [
+          "paper97",
+          3
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.25,
+          "ndcg": 0.38685280723454163
+        },
+        "6": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6509209298071326
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.937
+    },
+    {
+      "id": "eloquent-3",
+      "category": "paper",
+      "question": "What is the main metric for grading PISA student responses in ELOQUENT, and why does it suit the credit categories?",
+      "gold_pages": [
+        [
+          "paper98",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper98",
+          1
+        ],
+        [
+          "paper98",
+          3
+        ],
+        [
+          "paper103",
+          3
+        ],
+        [
+          "paper98",
+          2
+        ],
+        [
+          "paper108",
+          2
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.363
+    },
+    {
+      "id": "exist-1",
+      "category": "paper",
+      "question": "How did EXIST distinguish direct sexism from judgmental posts in its source-intention task?",
+      "gold_pages": [
+        [
+          "paper152",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper157",
+          1
+        ],
+        [
+          "paper157",
+          18
+        ],
+        [
+          "paper164",
+          4
+        ],
+        [
+          "paper157",
+          4
+        ],
+        [
+          "paper152",
+          3
+        ],
+        [
+          "paper157",
+          7
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.2,
+          "average_precision": 0.2,
+          "ndcg": 0.38685280723454163
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 6.909
+    },
+    {
+      "id": "exist-2",
+      "category": "paper",
+      "question": "Which labels did Team Marsad oversample for memes and for videos, respectively, in EXIST?",
+      "gold_pages": [
+        [
+          "paper153",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper153",
+          1
+        ],
+        [
+          "paper153",
+          7
+        ],
+        [
+          "paper153",
+          3
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.789
+    },
+    {
+      "id": "exist-3",
+      "category": "paper",
+      "question": "Which Team Marsad model performed best in cross-validation for identifying sexist memes in EXIST, and what was its macro F1?",
+      "gold_pages": [
+        [
+          "paper153",
+          4
+        ],
+        [
+          "paper153",
+          5
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper153",
+          1
+        ],
+        [
+          "paper153",
+          7
+        ],
+        [
+          "paper153",
+          4
+        ],
+        [
+          "paper153",
+          5
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.16666666666666666,
+          "ndcg": 0.3065735963827292
+        },
+        "6": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.41666666666666663,
+          "ndcg": 0.5706417189553201
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.948
+    },
+    {
+      "id": "finmmeval-1",
+      "category": "paper",
+      "question": "Which FinMMEval multiple-choice finance language split included questions with only two options, and how many did it have?",
+      "gold_pages": [
+        [
+          "paper184",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper184",
+          1
+        ],
+        [
+          "paper184",
+          2
+        ],
+        [
+          "paper184",
+          3
+        ],
+        [
+          "paper192",
+          1
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.197
+    },
+    {
+      "id": "finmmeval-2",
+      "category": "paper",
+      "question": "How many held-out questions remained in each difficulty tier of the FinMMEval financial short-answer task after items in the public release were removed?",
+      "gold_pages": [
+        [
+          "paper185",
+          2
+        ],
+        [
+          "paper185",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper185",
+          1
+        ],
+        [
+          "paper185",
+          2
+        ],
+        [
+          "paper185",
+          3
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5833333333333333,
+          "ndcg": 0.6934264036172708
+        },
+        "6": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5833333333333333,
+          "ndcg": 0.6934264036172708
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.066
+    },
+    {
+      "id": "finmmeval-3",
+      "category": "paper",
+      "question": "How did the FinMMEval live financial agent leaderboard combine returns from BTC and TSLA when their scoring windows were different lengths?",
+      "gold_pages": [
+        [
+          "paper186",
+          4
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper186",
+          1
+        ],
+        [
+          "paper186",
+          2
+        ],
+        [
+          "paper186",
+          4
+        ],
+        [
+          "paper207",
+          6
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.929
+    },
+    {
+      "id": "hipe-1",
+      "category": "paper",
+      "question": "Suppose a HIPE newspaper article reports that someone visited a city the previous year. How should that affect at and isAt for that person and city?",
+      "gold_pages": [
+        [
+          "paper212",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper212",
+          1
+        ],
+        [
+          "paper212",
+          3
+        ],
+        [
+          "paper218",
+          7
+        ],
+        [
+          "paper222",
+          18
+        ],
+        [
+          "paper220",
+          3
+        ],
+        [
+          "paper212",
+          8
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 8.067
+    },
+    {
+      "id": "hipe-2",
+      "category": "paper",
+      "question": "What kinds of historical documents make up the two HIPE 2026 corpus domains?",
+      "gold_pages": [
+        [
+          "paper212",
+          4
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper218",
+          1
+        ],
+        [
+          "paper218",
+          5
+        ],
+        [
+          "paper212",
+          29
+        ],
+        [
+          "paper212",
+          2
+        ],
+        [
+          "paper214",
+          3
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 6.548
+    },
+    {
+      "id": "hipe-3",
+      "category": "paper",
+      "question": "How many prompt variants did DistilledGemma compare during HIPE model selection, and which prompting style was used to assess the candidate models?",
+      "gold_pages": [
+        [
+          "paper213",
+          5
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper213",
+          1
+        ],
+        [
+          "paper213",
+          5
+        ],
+        [
+          "paper213",
+          6
+        ],
+        [
+          "paper213",
+          4
+        ],
+        [
+          "paper219",
+          5
+        ],
+        [
+          "paper219",
+          12
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 6.749
+    },
+    {
+      "id": "joker-1",
+      "category": "paper",
+      "question": "How many active English and Hinglish queries were used to test humor-aware retrieval in the JOKER track?",
+      "gold_pages": [
+        [
+          "paper302",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper302",
+          1
+        ],
+        [
+          "paper302",
+          3
+        ],
+        [
+          "paper302",
+          11
+        ],
+        [
+          "paper311",
+          9
+        ],
+        [
+          "paper311",
+          1
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.921
+    },
+    {
+      "id": "joker-2",
+      "category": "paper",
+      "question": "What did human annotators mark inside the French translations that contained wordplay in JOKER's English pun dataset?",
+      "gold_pages": [
+        [
+          "paper303",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper303",
+          1
+        ],
+        [
+          "paper303",
+          9
+        ],
+        [
+          "paper303",
+          4
+        ],
+        [
+          "paper303",
+          12
+        ],
+        [
+          "paper307",
+          10
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 7.864
+    },
+    {
+      "id": "joker-3",
+      "category": "paper",
+      "question": "How did JOKER's names-based wordplay translation task account for valid French translations absent from its reference answers?",
+      "gold_pages": [
+        [
+          "paper304",
+          4
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper304",
+          1
+        ],
+        [
+          "paper304",
+          4
+        ],
+        [
+          "paper304",
+          8
+        ],
+        [
+          "paper309",
+          4
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 6.625
+    },
+    {
+      "id": "lifeclef-1",
+      "category": "paper",
+      "question": "How were animal identity clusters scored in AnimalCLEF, and what score represents a random assignment?",
+      "gold_pages": [
+        [
+          "paper316",
+          4
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper316",
+          1
+        ],
+        [
+          "paper316",
+          4
+        ],
+        [
+          "paper332",
+          2
+        ],
+        [
+          "paper366",
+          7
+        ],
+        [
+          "paper327",
+          2
+        ],
+        [
+          "paper327",
+          3
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.088
+    },
+    {
+      "id": "lifeclef-2",
+      "category": "paper",
+      "question": "Why did BirdCLEF+ Pantanal use insect sonotypes, and how many insect categories were represented that way?",
+      "gold_pages": [
+        [
+          "paper317",
+          4
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper317",
+          1
+        ],
+        [
+          "paper317",
+          4
+        ],
+        [
+          "paper317",
+          11
+        ],
+        [
+          "paper330",
+          5
+        ],
+        [
+          "paper322",
+          2
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.673
+    },
+    {
+      "id": "lifeclef-3",
+      "category": "paper",
+      "question": "Where did PlantCLEF get its extra unlabeled pseudo-quadrat training images, and how many were there?",
+      "gold_pages": [
+        [
+          "paper320",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper360",
+          1
+        ],
+        [
+          "paper360",
+          3
+        ],
+        [
+          "paper320",
+          3
+        ],
+        [
+          "paper328",
+          4
+        ],
+        [
+          "paper328",
+          5
+        ],
+        [
+          "paper354",
+          1
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.811
+    },
+    {
+      "id": "longeval-1",
+      "category": "paper",
+      "question": "How large were the three cumulative LongEval-Sci document collections after the organizers added both newly ranked and sampled documents?",
+      "gold_pages": [
+        [
+          "paper374",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper374",
+          1
+        ],
+        [
+          "paper374",
+          3
+        ],
+        [
+          "paper384",
+          2
+        ],
+        [
+          "paper374",
+          21
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.909
+    },
+    {
+      "id": "longeval-2",
+      "category": "paper",
+      "question": "How did Team OpenWebSearch combine the LongEval relevance judgments before using them as retrieval feedback?",
+      "gold_pages": [
+        [
+          "paper375",
+          2
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper375",
+          1
+        ],
+        [
+          "paper375",
+          2
+        ],
+        [
+          "paper375",
+          3
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.119
+    },
+    {
+      "id": "longeval-3",
+      "category": "paper",
+      "question": "What does clarity measure for the LongEval task that turns query logs into evaluation topics?",
+      "gold_pages": [
+        [
+          "paper377",
+          2
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper374",
+          1
+        ],
+        [
+          "paper374",
+          13
+        ],
+        [
+          "paper374",
+          9
+        ],
+        [
+          "paper376",
+          4
+        ],
+        [
+          "paper377",
+          2
+        ],
+        [
+          "paper374",
+          24
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.2,
+          "average_precision": 0.2,
+          "ndcg": 0.38685280723454163
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.011
+    },
+    {
+      "id": "pan-1",
+      "category": "paper",
+      "question": "In PAN's text watermarking experiments, how often was a word or sentence altered at each of the four severity levels?",
+      "gold_pages": [
+        [
+          "paper387",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper387",
+          1
+        ],
+        [
+          "paper387",
+          3
+        ],
+        [
+          "paper423",
+          11
+        ],
+        [
+          "paper387",
+          4
+        ],
+        [
+          "paper423",
+          2
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.419
+    },
+    {
+      "id": "pan-2",
+      "category": "paper",
+      "question": "In PAN's multi-author style change task, how did the organizers vary the sentence similarity threshold across Easy, Medium, and Hard?",
+      "gold_pages": [
+        [
+          "paper388",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper429",
+          1
+        ],
+        [
+          "paper429",
+          2
+        ],
+        [
+          "paper414",
+          3
+        ],
+        [
+          "paper410",
+          2
+        ],
+        [
+          "paper407",
+          1
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 7.089
+    },
+    {
+      "id": "pan-3",
+      "category": "paper",
+      "question": "For PAN's reasoning trajectory source detection test set, how many examples were written by humans and how many were generated by models?",
+      "gold_pages": [
+        [
+          "paper390",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper390",
+          1
+        ],
+        [
+          "paper390",
+          3
+        ],
+        [
+          "paper390",
+          12
+        ],
+        [
+          "paper431",
+          3
+        ],
+        [
+          "paper417",
+          1
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.17
+    },
+    {
+      "id": "simpletext-1",
+      "category": "paper",
+      "question": "Which sections of Cochrane abstracts were used for document-level simplification in SimpleText's new evaluation data?",
+      "gold_pages": [
+        [
+          "paper444",
+          4
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper444",
+          1
+        ],
+        [
+          "paper444",
+          4
+        ],
+        [
+          "paper444",
+          3
+        ],
+        [
+          "paper454",
+          2
+        ],
+        [
+          "paper464",
+          2
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.22
+    },
+    {
+      "id": "simpletext-2",
+      "category": "paper",
+      "question": "What share of sentences were labeled overgeneration in the SimpleText hallucination benchmark assembled from the previous year's submissions?",
+      "gold_pages": [
+        [
+          "paper445",
+          4
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper445",
+          1
+        ],
+        [
+          "paper445",
+          10
+        ],
+        [
+          "paper456",
+          1
+        ],
+        [
+          "paper444",
+          16
+        ],
+        [
+          "paper445",
+          11
+        ],
+        [
+          "paper445",
+          12
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 7.253
+    },
+    {
+      "id": "simpletext-3",
+      "category": "paper",
+      "question": "Which field had the most training examples in the SimpleText scientific research area classification task, and what was its count?",
+      "gold_pages": [
+        [
+          "paper446",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper469",
+          1
+        ],
+        [
+          "paper469",
+          2
+        ],
+        [
+          "paper448",
+          2
+        ],
+        [
+          "paper448",
+          5
+        ],
+        [
+          "paper469",
+          7
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 7.513
+    },
+    {
+      "id": "talentclef-1",
+      "category": "paper",
+      "question": "Which languages did TalentCLEF use for contextualized vacancy-to-resume matching, and did it release a training split?",
+      "gold_pages": [
+        [
+          "paper474",
+          4
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper474",
+          1
+        ],
+        [
+          "paper474",
+          3
+        ],
+        [
+          "paper474",
+          4
+        ],
+        [
+          "paper474",
+          2
+        ],
+        [
+          "paper474",
+          5
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.346
+    },
+    {
+      "id": "talentclef-2",
+      "category": "paper",
+      "question": "In TalentCLEF's annotated software engineer example, how many skills were labeled core and how many were labeled contextual?",
+      "gold_pages": [
+        [
+          "paper475",
+          4
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper475",
+          1
+        ],
+        [
+          "paper475",
+          4
+        ],
+        [
+          "paper475",
+          25
+        ],
+        [
+          "paper475",
+          3
+        ],
+        [
+          "paper475",
+          8
+        ],
+        [
+          "paper475",
+          7
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.104
+    },
+    {
+      "id": "talentclef-3",
+      "category": "paper",
+      "question": "Which two prediction directions did the TalentCLEF semantic reranking paper use to train its first-stage occupation-skill bi-encoder?",
+      "gold_pages": [
+        [
+          "paper476",
+          3
+        ],
+        [
+          "paper476",
+          4
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper476",
+          1
+        ],
+        [
+          "paper476",
+          3
+        ],
+        [
+          "paper476",
+          4
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5833333333333333,
+          "ndcg": 0.6934264036172708
+        },
+        "6": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5833333333333333,
+          "ndcg": 0.6934264036172708
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 7.323
+    },
+    {
+      "id": "compare-1",
+      "category": "synthesis",
+      "question": "How did the official FinMMEval score differ between choosing an option and writing a short financial answer?",
+      "gold_pages": [
+        [
+          "paper184",
+          3
+        ],
+        [
+          "paper185",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper184",
+          1
+        ],
+        [
+          "paper184",
+          2
+        ],
+        [
+          "paper192",
+          4
+        ],
+        [
+          "paper188",
+          15
+        ],
+        [
+          "paper209",
+          4
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 8.088
+    },
+    {
+      "id": "compare-2",
+      "category": "synthesis",
+      "question": "What audio sources support BirdCLEF+ training and semi-supervised learning, and how do PlantCLEF's labeled training photos differ from its main test photos?",
+      "gold_pages": [
+        [
+          "paper317",
+          3
+        ],
+        [
+          "paper320",
+          2
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper340",
+          1
+        ],
+        [
+          "paper340",
+          7
+        ],
+        [
+          "paper340",
+          6
+        ],
+        [
+          "paper340",
+          9
+        ],
+        [
+          "paper340",
+          3
+        ],
+        [
+          "paper323",
+          3
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 7.451
+    },
+    {
+      "id": "compare-3",
+      "category": "synthesis",
+      "question": "In JOKER 2026, how could a single English item appear more than once in the pun translation and the name wordplay translation data?",
+      "gold_pages": [
+        [
+          "paper303",
+          3
+        ],
+        [
+          "paper304",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper312",
+          1
+        ],
+        [
+          "paper312",
+          4
+        ],
+        [
+          "paper303",
+          12
+        ],
+        [
+          "paper307",
+          14
+        ],
+        [
+          "paper303",
+          15
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 7.455
+    },
+    {
+      "id": "compare-4",
+      "category": "synthesis",
+      "question": "How do the ranking inputs and outputs differ between TalentCLEF's vacancy-to-person task and its title-to-skill task?",
+      "gold_pages": [
+        [
+          "paper474",
+          3
+        ],
+        [
+          "paper475",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper474",
+          1
+        ],
+        [
+          "paper474",
+          2
+        ],
+        [
+          "paper474",
+          3
+        ],
+        [
+          "paper478",
+          2
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.16666666666666666,
+          "ndcg": 0.3065735963827292
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 0.5,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.16666666666666666,
+          "ndcg": 0.3065735963827292
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 7.537
+    }
+  ]
+}
