@@ -1,0 +1,13 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+torch==2.10.0
+torchvision==0.25.0
+diffusers[torch]>=0.37.0
+click
+matplotlib
+numpy
+pillow
+pydantic
+pyyaml
+rich
+tqdm

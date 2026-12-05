@@ -1,0 +1,5 @@
+training:
+  epochs: 25
+  batch_size: 128
+  workers: 0
+  device: cuda

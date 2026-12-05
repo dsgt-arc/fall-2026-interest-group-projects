@@ -1,0 +1,96 @@
+{
+  "question_set": "expanded",
+  "dense_candidate_limit": 12,
+  "runs": [
+    {
+      "source_report": "hw1-dense-top12.json",
+      "index": {
+        "embedding_model": "embeddinggemma:300m",
+        "embedding_digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+        "vector_store": "chromadb",
+        "chunks": 21046,
+        "documents": 512,
+        "splitter": "RecursiveCharacterTextSplitter",
+        "chunk_bytes": 1400,
+        "overlap_bytes": 250
+      },
+      "summary": {
+        "cases_run": 34,
+        "errors": 0,
+        "retrieval_passed": 24,
+        "retrieval_checked": 34,
+        "retrieval_metrics": {
+          "1": {
+            "precision": 0.5294117647058824,
+            "recall": 0.4852941176470588,
+            "hit_rate": 0.5294117647058824,
+            "mrr": 0.5294117647058824,
+            "map": 0.4852941176470588,
+            "ndcg": 0.5294117647058824
+          },
+          "3": {
+            "precision": 0.2745098039215686,
+            "recall": 0.7058823529411765,
+            "hit_rate": 0.7352941176470589,
+            "mrr": 0.6176470588235294,
+            "map": 0.6004901960784315,
+            "ndcg": 0.6325275427494068
+          },
+          "6": {
+            "precision": 0.14705882352941177,
+            "recall": 0.7352941176470589,
+            "hit_rate": 0.7647058823529411,
+            "mrr": 0.6235294117647059,
+            "map": 0.6107843137254901,
+            "ndcg": 0.64727065555358
+          }
+        }
+      }
+    },
+    {
+      "source_report": "hw1-chunks-1400-100.json",
+      "index": {
+        "embedding_model": "embeddinggemma:300m",
+        "embedding_digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+        "vector_store": "chromadb",
+        "chunks": 19828,
+        "documents": 512,
+        "splitter": "RecursiveCharacterTextSplitter",
+        "chunk_bytes": 1400,
+        "overlap_bytes": 100
+      },
+      "summary": {
+        "cases_run": 34,
+        "errors": 0,
+        "retrieval_passed": 28,
+        "retrieval_checked": 34,
+        "retrieval_metrics": {
+          "1": {
+            "precision": 0.5294117647058824,
+            "recall": 0.47058823529411764,
+            "hit_rate": 0.5294117647058824,
+            "mrr": 0.5294117647058824,
+            "map": 0.47058823529411764,
+            "ndcg": 0.5294117647058824
+          },
+          "3": {
+            "precision": 0.29411764705882354,
+            "recall": 0.7352941176470589,
+            "hit_rate": 0.7352941176470589,
+            "mrr": 0.6225490196078431,
+            "map": 0.6151960784313726,
+            "ndcg": 0.6487231469470435
+          },
+          "6": {
+            "precision": 0.16666666666666666,
+            "recall": 0.8382352941176471,
+            "hit_rate": 0.8529411764705882,
+            "mrr": 0.6504901960784314,
+            "map": 0.6394607843137255,
+            "ndcg": 0.6932017953574527
+          }
+        }
+      }
+    }
+  ]
+}
