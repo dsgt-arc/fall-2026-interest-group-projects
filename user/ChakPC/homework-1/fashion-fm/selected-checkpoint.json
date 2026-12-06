@@ -1,0 +1,128 @@
+{
+  "selection": {
+    "epoch": 50,
+    "checkpoint": "outputs/fashion-fm-50/epoch-0050.pt",
+    "train_probe_flow_mse": 0.21938779932138872,
+    "validation_flow_mse": 0.22139025006975446
+  },
+  "candidates": [
+    {
+      "epoch": 10,
+      "checkpoint": "outputs/fashion-fm-10/epoch-0010.pt",
+      "train_probe_flow_mse": 0.23889881990393813,
+      "validation_flow_mse": 0.24077568770428093
+    },
+    {
+      "epoch": 15,
+      "checkpoint": "outputs/fashion-fm-50/epoch-0015.pt",
+      "train_probe_flow_mse": 0.2328568669533243,
+      "validation_flow_mse": 0.23446119160554846
+    },
+    {
+      "epoch": 20,
+      "checkpoint": "outputs/fashion-fm-50/epoch-0020.pt",
+      "train_probe_flow_mse": 0.2282422616141183,
+      "validation_flow_mse": 0.23020407104492188
+    },
+    {
+      "epoch": 25,
+      "checkpoint": "outputs/fashion-fm-50/epoch-0025.pt",
+      "train_probe_flow_mse": 0.22534883584781568,
+      "validation_flow_mse": 0.22716463174625318
+    },
+    {
+      "epoch": 30,
+      "checkpoint": "outputs/fashion-fm-50/epoch-0030.pt",
+      "train_probe_flow_mse": 0.22336109706333707,
+      "validation_flow_mse": 0.22495447275589925
+    },
+    {
+      "epoch": 35,
+      "checkpoint": "outputs/fashion-fm-50/epoch-0035.pt",
+      "train_probe_flow_mse": 0.22175842907963966,
+      "validation_flow_mse": 0.22371794221839125
+    },
+    {
+      "epoch": 40,
+      "checkpoint": "outputs/fashion-fm-50/epoch-0040.pt",
+      "train_probe_flow_mse": 0.22067191050003987,
+      "validation_flow_mse": 0.22265339504942602
+    },
+    {
+      "epoch": 45,
+      "checkpoint": "outputs/fashion-fm-50/epoch-0045.pt",
+      "train_probe_flow_mse": 0.21990988781987406,
+      "validation_flow_mse": 0.221820660026706
+    },
+    {
+      "epoch": 50,
+      "checkpoint": "outputs/fashion-fm-50/epoch-0050.pt",
+      "train_probe_flow_mse": 0.21938779932138872,
+      "validation_flow_mse": 0.22139025006975446
+    }
+  ],
+  "confirmation": {
+    "epoch10": {
+      "heldout_flow_mse": 0.2397799477090641,
+      "generated_sample_metrics": {
+        "checkpoint": "outputs/fashion-fm-10/epoch-0010.pt",
+        "weights": "ema",
+        "seed": 2026,
+        "samples": 160,
+        "samples_per_class": 16,
+        "sample_steps": 40,
+        "guidance_scale": 2.0,
+        "classifier_test_accuracy": 0.8914,
+        "condition_accuracy": 0.981249988079071,
+        "mean_target_probability": 0.9466328024864197,
+        "within_class_pairwise_mse": 0.3056846261024475,
+        "nearest_training_mse_min": 0.022171644493937492,
+        "nearest_training_mse_mean": 0.07778765261173248,
+        "exact_training_copies": 0,
+        "per_class_accuracy": {
+          "t-shirt/top": 1.0,
+          "trouser": 1.0,
+          "pullover": 0.9375,
+          "dress": 1.0,
+          "coat": 1.0,
+          "sandal": 1.0,
+          "shirt": 0.875,
+          "sneaker": 1.0,
+          "bag": 1.0,
+          "ankle boot": 1.0
+        }
+      }
+    },
+    "selected": {
+      "heldout_flow_mse": 0.2200497828892299,
+      "generated_sample_metrics": {
+        "checkpoint": "outputs/fashion-fm-50/epoch-0050.pt",
+        "weights": "ema",
+        "seed": 2026,
+        "samples": 160,
+        "samples_per_class": 16,
+        "sample_steps": 40,
+        "guidance_scale": 2.0,
+        "classifier_test_accuracy": 0.8914,
+        "condition_accuracy": 0.9625000357627869,
+        "mean_target_probability": 0.9468169212341309,
+        "within_class_pairwise_mse": 0.3116247057914734,
+        "nearest_training_mse_min": 0.016155945137143135,
+        "nearest_training_mse_mean": 0.07119479030370712,
+        "exact_training_copies": 0,
+        "per_class_accuracy": {
+          "t-shirt/top": 1.0,
+          "trouser": 1.0,
+          "pullover": 0.8125,
+          "dress": 0.9375,
+          "coat": 1.0,
+          "sandal": 1.0,
+          "shirt": 0.875,
+          "sneaker": 1.0,
+          "bag": 1.0,
+          "ankle boot": 1.0
+        }
+      }
+    }
+  }
+}

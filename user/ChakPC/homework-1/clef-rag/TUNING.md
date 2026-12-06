@@ -1,0 +1,21 @@
+# CLEF RAG controls
+
+These settings describe the unchanged starter at commit `2e89022`. Keep the question set, index, and other settings fixed when comparing one change.
+
+| Control | Current setting | What changing it can do |
+|---|---|---|
+| Opening passage | The first passage of each named paper is pinned. For an open search, the leading paper gets one pinned passage. | Giving that slot to the highest-ranked evidence can move a later page up. Keeping the opening passage gives the model paper context and reserves evidence space for each paper in comparisons. |
+| Final evidence depth | Up to 6 passages. `search --top-k` sets this for that command. The stock `ask` and evaluator use 6 in code. | More slots can recover additional evidence. They also admit weaker matches and increase the text sent to the model. Fewer slots make each position more valuable. |
+| Candidate depth | Up to 20 results each from BM25 and vector search before merging. Multi-paper search interleaves up to 20 ranked rows per named paper. | A wider pool can bring in evidence both rankers had placed lower. It increases ranking work, and extra candidates may still lose in the final ranking. |
+| Keyword versus semantic weight | BM25 0.5 and vector search 0.5. The reciprocal-rank fusion constant is 60. | More BM25 weight favors exact terms, names, and IDs. More vector weight favors paraphrases. Lowering the fusion constant puts more emphasis on the very top of each list. |
+| Overlap suppression | On the same PDF page, one passage is skipped when it overlaps more than half of the shorter passage. | A lower threshold removes more repeated evidence and can create room for other pages. A higher threshold keeps more context from neighboring passages. |
+| Question routing | Exact patterns handle some metadata requests. Phrases such as `how many` can trigger a model classifier, which requires any returned track to match a catalog label. | Tightening when the metadata classifier runs could prevent falsely routing content questions. Recheck the stock catalog-count cases after changing it. |
+| Paper, author, and track filters | Optional CLI or question-set filters. The answer path can also infer a track or named paper from the question. | A correct filter removes unrelated hits. A narrow filter can hide relevant evidence from another paper or track. |
+| Chunk size and overlap | Up to 1,400 UTF-8 bytes per chunk and up to 250 bytes of overlap. Title and track count toward the 1,900-byte embedding limit. | Smaller chunks are more focused. Larger chunks can keep related sentences together. More overlap protects facts split at boundaries and increases repeated text and storage. These changes require a new index. |
+| Answer context | 12,000 bytes of serialized evidence minus the question length, inside an 8,192-token model context. | Extra space helps when relevant passages are being dropped before generation. It increases answer latency and can bring in distracting details. |
+| Answer model and sampling | This run used `gemma3:4b`. The starter also allows `gemma3:12b`. Temperature is 0.1 and seed is 42. | The bigger model may combine evidence and check citations better, with higher memory and runtime cost. Changing model or sampling is a separate experiment from retrieval. |
+| Model output caps | The router allows 250 output tokens, the evidence check 200, and the citation reviewer 300. The default chat output cap is 900. | A higher cap may let a truncated structured response finish. It can increase runtime, and a short explicit output format may still be preferable for a small question. |
+| Citation review | The model checks evidence sufficiency, generates cited claims, checks them, and can attempt one correction. | A stricter review can catch more unsupported claims and withhold more valid answers. Loosening review can recover some answers and admit more citation errors. |
+| Scoring depth and ingest batch | `evaluate --k 1 3 6` sets scoring cutoffs. Ingest uses batches of 16 by default. | Change the scoring depth to examine another rank. Ingest batch size controls runtime and memory during index creation. |
+
+The baseline uses `embeddinggemma:300m`, the starter's allowed embedding model. Both indexing and query embedding use that same model.

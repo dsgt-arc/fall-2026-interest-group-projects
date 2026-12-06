@@ -1,0 +1,167 @@
+[
+  {
+    "id": "orig-01",
+    "category": "paper",
+    "question": "For JOKER's English-to-French pun translation in paper303, how many translations did the organizers annotate by hand, and how did they choose submissions to annotate?",
+    "gold_sources": [
+      {
+        "paper": "paper303",
+        "pages": [
+          5
+        ]
+      }
+    ],
+    "expected_answer": "They manually annotated 948 French translations of 100 English puns. They sampled the top three runs per team by the location-based metric and removed duplicate and untranslated outputs.",
+    "papers": [
+      "paper303"
+    ]
+  },
+  {
+    "id": "orig-02",
+    "category": "paper",
+    "question": "For the English and Hinglish humor-aware search task, which metric determined ranking performance, and at what three depths was nDCG reported?",
+    "gold_sources": [
+      {
+        "paper": "paper302",
+        "pages": [
+          6
+        ]
+      }
+    ],
+    "expected_answer": "Mean Average Precision (MAP) was primary. nDCG was reported at ranks 5, 10, and 100.",
+    "track": "JOKER"
+  },
+  {
+    "id": "orig-03",
+    "category": "paper",
+    "question": "How many evaluation clips came from the hidden one-minute soundscape recordings in BirdCLEF+ 2026, and how long was each clip?",
+    "gold_sources": [
+      {
+        "paper": "paper317",
+        "pages": [
+          5
+        ]
+      }
+    ],
+    "expected_answer": "The hidden test contained 7,200 evaluation segments of 5 seconds each, drawn from about 600 one-minute soundscapes."
+  },
+  {
+    "id": "orig-04",
+    "category": "paper",
+    "question": "In Team OpenWebSearch's 2026 scientific-search relevance-feedback experiment, what relevance scale did the language-model judges use, and how did the team merge their judgments?",
+    "gold_sources": [
+      {
+        "paper": "paper375",
+        "pages": [
+          2
+        ]
+      }
+    ],
+    "expected_answer": "Judges used a 0–3 scale, from not relevant to highly relevant. The team merged the four rankings with reciprocal rank fusion using ranx."
+  },
+  {
+    "id": "orig-05",
+    "category": "paper",
+    "question": "For SimpleText subtask 2.1 on detecting hallucinated text, which three metrics are reported, and at which two levels?",
+    "gold_sources": [
+      {
+        "paper": "paper445",
+        "pages": [
+          6
+        ]
+      }
+    ],
+    "expected_answer": "Precision, recall, and F1 are reported at both the sentence and document level.",
+    "track": "SimpleText"
+  },
+  {
+    "id": "orig-06",
+    "category": "synthesis",
+    "question": "Compare the two TalentCLEF overviews in paper474 and paper475. How were Spanish job descriptions told to handle gender in translation, and how did the graded job-skill evaluation distinguish core and contextual skills?",
+    "gold_sources": [
+      {
+        "paper": "paper474",
+        "pages": [
+          6
+        ]
+      },
+      {
+        "paper": "paper475",
+        "pages": [
+          3
+        ]
+      }
+    ],
+    "expected_answer": "The job-description translation prompts required gender-neutral, inclusive Spanish phrasing. The graded job-skill evaluation assigned core skills grade 2 and contextual skills grade 1.",
+    "papers": [
+      "paper474",
+      "paper475"
+    ],
+    "track": "TalentCLEF"
+  },
+  {
+    "id": "orig-07",
+    "category": "paper",
+    "question": "In the CLEF 2026 fallacy classification benchmark, which score kept rare classes visible, and which subset of arguments was scored for fallacy classification?",
+    "gold_sources": [
+      {
+        "paper": "paper492",
+        "pages": [
+          5
+        ]
+      }
+    ],
+    "expected_answer": "The primary metric was macro-averaged F1, which gives each class equal weight. Fallacy classification was evaluated on fallacious arguments."
+  },
+  {
+    "id": "orig-08",
+    "category": "paper",
+    "question": "In paper212's Domain A analysis, was higher OCR quality associated with better per-document accuracy for the top-five ensemble, and was the correlation statistically significant?",
+    "gold_sources": [
+      {
+        "paper": "paper212",
+        "pages": [
+          25
+        ]
+      }
+    ],
+    "expected_answer": "No. The report found a negative, non-significant Spearman correlation between OCR score and per-document accuracy.",
+    "papers": [
+      "paper212"
+    ]
+  },
+  {
+    "id": "orig-09",
+    "category": "paper",
+    "question": "For the document clustering task in paper436, what conventional baseline and distance measure were used, and which three cluster counts were tried?",
+    "gold_sources": [
+      {
+        "paper": "paper436",
+        "pages": [
+          7
+        ]
+      }
+    ],
+    "expected_answer": "The baseline was k-medoids clustering with cosine distance. Runs used 10, 25, or 50 clusters.",
+    "papers": [
+      "paper436"
+    ]
+  },
+  {
+    "id": "orig-10",
+    "category": "paper",
+    "question": "According to the SimpleText Task 3 abstract in paper446, what exact-match accuracies did the best systems reach for discipline and field area?",
+    "gold_sources": [
+      {
+        "paper": "paper446",
+        "pages": [
+          1
+        ]
+      }
+    ],
+    "expected_answer": "The best approach reached 65% exact-match accuracy for discipline and 85% for field area.",
+    "papers": [
+      "paper446"
+    ]
+  }
+]

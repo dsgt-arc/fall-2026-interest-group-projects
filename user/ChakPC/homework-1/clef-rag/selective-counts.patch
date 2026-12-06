@@ -1,0 +1,111 @@
+--- a/homework_1/clef-rag/src/clef_rag/answer.py
++++ b/homework_1/clef-rag/src/clef_rag/answer.py
+@@ -131,6 +131,12 @@
+     ) and paper_references(question, db):
+         route["operation"] = "papers"
+         return route
++    # Count facts inside a named paper using that paper's passages.
++    if count and paper_references(question, db) and not re.search(
++        r"\b(?:how many|number of|count)\s+(?:(?:listed|downloaded|indexed|available|supporting)\s+)*(?:papers|documents|pdfs|tracks|labs)\b",
++        lower,
++    ):
++        return route
+     # Content questions bypass classification; metadata-like wording uses a
+     # constrained operation schema rather than model-generated SQL.
+     if not re.search(
+@@ -213,7 +219,7 @@
+ def select_evidence(question, results):
+     # Conservative byte budget for predominantly English PDF text. Ollama's
+     # actual prompt token count can be inspected during evaluation.
+-    budget = 12000 - len(question.encode("utf-8"))
++    budget = (21000 if len(results) > 6 else 12000) - len(question.encode("utf-8"))
+     chosen = []
+     for result in results:
+         size = len(json.dumps(result, ensure_ascii=False).encode("utf-8"))
+@@ -282,6 +288,9 @@
+         "metric, split and ranking in evidence. Distinguish participant-reported results from official overviews. "
+         "If search finds papers on a topic, describe them as examples; do not claim an exhaustive list."
+     )
++    if re.search(r"\b(how many|number of|count)\b", question, re.IGNORECASE):
++        system += (" For exact counts, cite the excerpt that explicitly reports the requested total. "
++                   "Cite one excerpt when it directly supports the claim.")
+     if _feedback:
+         system += (
+             " Correct the previous attempt using this citation-review feedback: "
+@@ -382,7 +391,7 @@
+             },
+             "required": ["reason", "supported", "unsupported_sources"],
+         },
+-        max_tokens=300,
++        max_tokens=600,
+     )
+     if not isinstance(review, dict) or review.get("supported") is not True:
+         if _feedback is None:
+--- a/homework_1/clef-rag/src/clef_rag/retrieve.py
++++ b/homework_1/clef-rag/src/clef_rag/retrieve.py
+@@ -42,7 +42,10 @@
+     def __init__(self, index, models):
+         self.index, self.models = index, models
+
+-    def search(self, question, *, track=None, author=None, paper_ids=None, top_k=6):
++    def search(self, question, *, track=None, author=None, paper_ids=None, top_k=None):
++        count_question = bool(re.search(r"\b(how many|number of|count)\b", question, re.IGNORECASE))
++        if top_k is None:
++            top_k = 10 if count_question else 6
+         store = self.index.vectorstore(self.models)
+         catalog = list_documents(
+             self.index.db, track=track, author=author, paper_ids=paper_ids
+@@ -64,18 +67,20 @@
+         chunks = self.index.documents([d["id"] for d in catalog])
+         if not chunks:
+             return []
++        candidate_count = 40 if paper_ids and count_question else 20
+         if paper_ids and len(paper_ids) > 1:
+             groups = [
+                 self._rank(
+                     question,
+                     store,
+                     [d for d in chunks if d.metadata["document_id"] == paper_id],
++                    candidate_count,
+                 )
+                 for paper_id in paper_ids
+             ]
+-            ranked = [group[i] for i in range(20) for group in groups if len(group) > i]
++            ranked = [group[i] for i in range(candidate_count) for group in groups if len(group) > i]
+         else:
+-            ranked = self._rank(question, store, chunks)
++            ranked = self._rank(question, store, chunks, candidate_count)
+         leading_ids = paper_ids or (
+             [ranked[0].metadata["document_id"]] if ranked else []
+         )
+@@ -90,7 +95,7 @@
+                     )
+                 )
+         selected = []
+-        for document in introductions + ranked:
++        for document in ranked + introductions:
+             item = source_record(document)
+             if not any(overlaps(item, previous) for previous in selected):
+                 item["source_id"] = f"S{len(selected) + 1}"
+@@ -100,18 +105,18 @@
+                 break
+         return selected
+
+-    def _rank(self, question, store, documents):
++    def _rank(self, question, store, documents, candidate_count):
+         if not documents:
+             return []
+         ids = sorted({d.metadata["document_id"] for d in documents})
+         semantic = store.as_retriever(
+             search_kwargs={
+-                "k": min(20, len(documents)),
++                "k": min(candidate_count, len(documents)),
+                 "filter": {"document_id": {"$in": ids}},
+             }
+         )
+         lexical = BM25Retriever.from_documents(
+-            documents, k=min(20, len(documents)), preprocess_func=lexical_tokens
++            documents, k=min(candidate_count, len(documents)), preprocess_func=lexical_tokens
+         )
+         ensemble = EnsembleRetriever(
+             retrievers=[semantic, lexical], weights=[0.5, 0.5], c=60, id_key="chunk_id"

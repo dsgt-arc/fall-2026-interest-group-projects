@@ -1,0 +1,28 @@
+{
+  "checkpoint": "models/fashion-fm-best.pt",
+  "weights": "ema",
+  "seed": 2026,
+  "samples": 160,
+  "samples_per_class": 16,
+  "sample_steps": 40,
+  "guidance_scale": 2.0,
+  "classifier_test_accuracy": 0.8914,
+  "condition_accuracy": 0.925000011920929,
+  "mean_target_probability": 0.8850059509277344,
+  "within_class_pairwise_mse": 0.3060227036476135,
+  "nearest_training_mse_min": 0.033607326447963715,
+  "nearest_training_mse_mean": 0.1007484644651413,
+  "exact_training_copies": 0,
+  "per_class_accuracy": {
+    "t-shirt/top": 1.0,
+    "trouser": 1.0,
+    "pullover": 0.9375,
+    "dress": 1.0,
+    "coat": 1.0,
+    "sandal": 0.9375,
+    "shirt": 0.4375,
+    "sneaker": 0.9375,
+    "bag": 1.0,
+    "ankle boot": 1.0
+  }
+}
