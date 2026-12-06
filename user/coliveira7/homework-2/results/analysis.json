@@ -1,0 +1,233 @@
+{
+  "validation_queries": 162,
+  "validation": {
+    "BM25": {
+      "nDCG@10": 0.7313083343567832,
+      "Recall@10": 0.8487654320987654,
+      "MRR@10": 0.6964898099157357
+    },
+    "TF-IDF": {
+      "nDCG@10": 0.6313125909715783,
+      "Recall@10": 0.8240740740740741,
+      "MRR@10": 0.5743092298647854
+    },
+    "Custom model": {
+      "nDCG@10": 0.570729677151308,
+      "Recall@10": 0.6347736625514403,
+      "MRR@10": 0.5604154418969234
+    },
+    "MiniLM": {
+      "nDCG@10": 0.6420492784377578,
+      "Recall@10": 0.750514403292181,
+      "MRR@10": 0.6094307270233196
+    },
+    "MiniLM + LoRA": {
+      "nDCG@10": 0.6691335722586209,
+      "Recall@10": 0.8132716049382716,
+      "MRR@10": 0.6308617479913776
+    },
+    "EmbeddingGemma": {
+      "nDCG@10": 0.9051372860592406,
+      "Recall@10": 0.9876543209876543,
+      "MRR@10": 0.8798745835782872
+    }
+  },
+  "validation_by_positive_count": {
+    "1 positive": {
+      "queries": 153,
+      "BM25": {
+        "nDCG@10": 0.7495428896230553,
+        "Recall@10": 0.8627450980392157,
+        "MRR@10": 0.7137047411557216
+      },
+      "TF-IDF": {
+        "nDCG@10": 0.6482457295830483,
+        "Recall@10": 0.8431372549019608,
+        "MRR@10": 0.587177093059446
+      },
+      "Custom model": {
+        "nDCG@10": 0.5763690759898199,
+        "Recall@10": 0.6405228758169934,
+        "MRR@10": 0.5559549745824255
+      },
+      "MiniLM": {
+        "nDCG@10": 0.6589718495514729,
+        "Recall@10": 0.7647058823529411,
+        "MRR@10": 0.6241466957153231
+      },
+      "MiniLM + LoRA": {
+        "nDCG@10": 0.6850187614639345,
+        "Recall@10": 0.8300653594771242,
+        "MRR@10": 0.6383779437701006
+      },
+      "EmbeddingGemma": {
+        "nDCG@10": 0.9123512898155312,
+        "Recall@10": 0.9869281045751634,
+        "MRR@10": 0.8880589272746136
+      }
+    },
+    "2+ positives": {
+      "queries": 9,
+      "BM25": {
+        "nDCG@10": 0.4213208948301591,
+        "Recall@10": 0.6111111111111112,
+        "MRR@10": 0.4038359788359789
+      },
+      "TF-IDF": {
+        "nDCG@10": 0.3434492345765892,
+        "Recall@10": 0.5,
+        "MRR@10": 0.35555555555555557
+      },
+      "Custom model": {
+        "nDCG@10": 0.47485989689660446,
+        "Recall@10": 0.537037037037037,
+        "MRR@10": 0.6362433862433863
+      },
+      "MiniLM": {
+        "nDCG@10": 0.3543655695046014,
+        "Recall@10": 0.5092592592592592,
+        "MRR@10": 0.3592592592592593
+      },
+      "MiniLM + LoRA": {
+        "nDCG@10": 0.39908535576829135,
+        "Recall@10": 0.5277777777777778,
+        "MRR@10": 0.5030864197530864
+      },
+      "EmbeddingGemma": {
+        "nDCG@10": 0.782499222202302,
+        "Recall@10": 1.0,
+        "MRR@10": 0.7407407407407407
+      }
+    }
+  },
+  "lora_minus_minilm_validation": {
+    "nDCG@10": {
+      "mean_difference": 0.027084293820863102,
+      "ci95": [
+        -0.004978189051611575,
+        0.05958550884138846
+      ],
+      "wins": 29,
+      "ties": 112,
+      "losses": 21
+    },
+    "Recall@10": {
+      "mean_difference": 0.06275720164609054,
+      "ci95": [
+        0.013374485596707824,
+        0.11522633744855967
+      ],
+      "wins": 15,
+      "ties": 142,
+      "losses": 5
+    },
+    "MRR@10": {
+      "mean_difference": 0.021431020968058004,
+      "ci95": [
+        -0.013282321673525376,
+        0.055820534489515974
+      ],
+      "wins": 30,
+      "ties": 113,
+      "losses": 19
+    }
+  },
+  "costs": {
+    "BM25": {
+      "parameters": 0,
+      "trainable_parameters": 0,
+      "index_mb": 7.274711608886719,
+      "cpu_query_ms": 2.3370840000030446
+    },
+    "TF-IDF": {
+      "parameters": 0,
+      "trainable_parameters": 0,
+      "index_mb": 7.274711608886719,
+      "cpu_query_ms": 2.6367481975262588
+    },
+    "Custom model": {
+      "parameters": 4237824,
+      "trainable_parameters": 4237824,
+      "embedding_dim": 128,
+      "index_mb": 2.53076171875,
+      "corpus_encode_s_gpu": 2.9457055909997507,
+      "peak_gpu_mb_while_encoding": 1247.40478515625,
+      "gpu_query_ms": 2.248274499834224,
+      "cpu_query_ms": 0.9857959998953447
+    },
+    "MiniLM + LoRA": {
+      "parameters": 22786944,
+      "trainable_parameters": 73728,
+      "embedding_dim": 384,
+      "index_mb": 7.59228515625,
+      "corpus_encode_s_gpu": 6.061536078999779,
+      "peak_gpu_mb_while_encoding": 1333.033203125,
+      "gpu_query_ms": 5.646680499921786,
+      "cpu_query_ms": 6.8192945000191685
+    },
+    "EmbeddingGemma": {
+      "parameters": 307581696,
+      "trainable_parameters": 0,
+      "embedding_dim": 768,
+      "index_mb": 15.1845703125,
+      "corpus_encode_s_gpu": 60.7847342820005,
+      "peak_gpu_mb_while_encoding": 3566.86767578125,
+      "gpu_query_ms": 28.10335500043948,
+      "cpu_query_ms": 48.068980000152806
+    },
+    "MiniLM": {
+      "parameters": 22713216,
+      "trainable_parameters": 0,
+      "embedding_dim": 384,
+      "index_mb": 7.59228515625,
+      "corpus_encode_s_gpu": 6.061536078999779,
+      "peak_gpu_mb_while_encoding": 1333.033203125,
+      "gpu_query_ms": 5.646680499921786,
+      "cpu_query_ms": 6.8192945000191685
+    }
+  },
+  "seed_runs": [
+    {
+      "method": "Custom model",
+      "seed": 1,
+      "train_seconds": 217.08362028100055,
+      "best_epoch": 43,
+      "epochs": 50,
+      "Recall@10": 0.6538065843621399,
+      "MRR@10": 0.5563932980599648,
+      "nDCG@10": 0.5759995564372449
+    },
+    {
+      "method": "MiniLM + LoRA",
+      "seed": 1,
+      "train_seconds": 208.4845602360001,
+      "best_epoch": 7,
+      "epochs": 20,
+      "Recall@10": 0.8040123456790124,
+      "MRR@10": 0.6319321967470116,
+      "nDCG@10": 0.670530609972763
+    },
+    {
+      "method": "Custom model",
+      "seed": 2,
+      "train_seconds": 221.3400349220001,
+      "best_epoch": 47,
+      "epochs": 50,
+      "Recall@10": 0.6743827160493828,
+      "MRR@10": 0.5387517146776406,
+      "nDCG@10": 0.5690038805037556
+    },
+    {
+      "method": "MiniLM + LoRA",
+      "seed": 2,
+      "train_seconds": 203.89370744700045,
+      "best_epoch": 19,
+      "epochs": 20,
+      "Recall@10": 0.8153292181069958,
+      "MRR@10": 0.641595630021556,
+      "nDCG@10": 0.6782745498733239
+    }
+  ],
+  "device": "AMD Radeon RX 7900 XTX",
+  "torch": "2.6.0+rocm6.4.2.git76481f7c"
+}
