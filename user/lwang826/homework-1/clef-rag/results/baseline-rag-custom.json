@@ -1,0 +1,1161 @@
+{
+  "index": {
+    "schema_version": 2,
+    "generation": "build-c9213df121464b47a5d147d70f41560c",
+    "created_at": "2026-12-07T08:23:48.236320+00:00",
+    "catalog_snapshot": "/storage/ice1/3/8/lwang826/fall-2026-interest-group-projects/homework_1/clef-rag/index/snapshots/20261207T015424209540Z-426780f126.html",
+    "data_dir": "/storage/ice1/3/8/lwang826/fall-2026-interest-group-projects/homework_1/clef-rag/data",
+    "embedding_model": "embeddinggemma:300m",
+    "embedding_digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+    "vector_store": "chromadb",
+    "collection": "clef_papers",
+    "chunks": 21046,
+    "documents": 512,
+    "extraction_version": "langchain-pypdf-pages-v1",
+    "splitter": "RecursiveCharacterTextSplitter",
+    "chunk_bytes": 1400,
+    "overlap_bytes": 250,
+    "extracted_documents": 508,
+    "reused_extractions": 1,
+    "new_embeddings": 21044,
+    "reused_embeddings": 2,
+    "ingestion_seconds": 1580.83
+  },
+  "model": "gemma3:4b",
+  "retrieval_evaluation": {
+    "implementation": "ir-measures",
+    "cutoffs": [
+      1,
+      3,
+      6
+    ],
+    "unit": "unique paper/PDF-page pair, ordered by first retrieved occurrence",
+    "relevance": "binary; every listed gold page is relevant; unlisted pages score zero",
+    "ranking": "final retrieved passages, before answer context selection; no extra retrieval for larger cutoffs",
+    "aggregation": "macro mean over successfully scored questions with gold pages; errors excluded and counted"
+  },
+  "results": [
+    {
+      "id": "diversity-1",
+      "category": "synthesis",
+      "question": "How do lean local RAG systems and MedCascade differ in their biomedical information retrieval strategies?",
+      "gold_pages": [
+        [
+          "paper6",
+          1
+        ],
+        [
+          "paper8",
+          1
+        ]
+      ],
+      "kind": "content",
+      "answer": "MedCascade utilizes a multi-stage cascaded retrieval and generation system, combining LLM-based query expansion, sparse retrieval, neural reranking, dense PRF reranking, snippet extraction, and LLM-based answer generation. [S1]\n\nMedCascade prioritizes retrieval quality over latency, employing parallelized reranking stages to reduce execution time. [S1][S2]\n\nLean RAG systems, exemplified by the ‘lean_rag_ft_sparse’ pipeline, rely solely on BM25 for initial document retrieval, contrasting with MedCascade’s hybrid approach that combines BM25 and dense retrieval via WSum fusion. [S6]",
+      "supported": true,
+      "sources": [
+        {
+          "url": "https://clef-staging.pages.dev/paper8.pdf",
+          "page": 1,
+          "chunk_id": "e597280b498fedfad1a1ef1bf367efd7b723ace2d11ef3935eac9959bf001d2e",
+          "proceedings_pages": "160-175",
+          "filename": "paper8.pdf",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "title": "MedCascade: A Multi-Stage Cascaded Retrieval and Generation System for Biomedical Question Answering",
+          "start_char": 0,
+          "document_id": "paper8",
+          "end_char": 1398,
+          "id": "e597280b498fedfad1a1ef1bf367efd7b723ace2d11ef3935eac9959bf001d2e",
+          "text": "MedCascade: A Multi-Stage Cascaded Retrieval and Generation System for Biomedical Question Answering ⋆ BioASQ at CLEF 2026 Artem Avdeiko1,2, Pelinsu Topaloglu 1,2, Teresa Vaccari 1,2 and Georgios Peikos 2,* 1University of Pavia, 27100 Pavia, Italy 2University of Milano-Bicocca (DISCo), 20126 Milan, Italy Abstract This paper presents MedCascade, our submission to BioASQ task 14B for biomedical question answering. The task evaluates systems across document and snippet retrieval, exact answer generation, and ideal answer generation. MedCascade combines LLM-based query expansion, sparse retrieval, neural reranking, LLM-based listwise reranking, Dense PRF reranking, snippet extraction, and LLM-based answer generation. Across the submitted batches, MedCascade-v1 achieved the strongest performance among our submitted systems. In Phase A, it ranked 9th and 4th for document retrieval in batches 3 and 4, respectively, and 8th and 7th for snippet retrieval. In Phase A+, it ranked 3rd for both exact and ideal answers in batch 3, and 1st for ideal answers in batch 4. The results suggest that high-quality evidence retrieval is important for biomedical QA, while exact answer generation remains sensitive to question type and output format. Keywords Biomedical question answering, BioASQ, Information retrieval, Retrieval augmented generation, Neural reranking, Dense pseudo relevance feedback 1",
+          "source_id": "S1",
+          "rank": 1
+        },
+        {
+          "document_id": "paper8",
+          "url": "https://clef-staging.pages.dev/paper8.pdf",
+          "page": 2,
+          "start_char": 1154,
+          "end_char": 2554,
+          "chunk_id": "aff1cc7f065f724bb1c31ca9673662e3a38bfa48721034df0ac383bd04af45ab",
+          "proceedings_pages": "160-175",
+          "filename": "paper8.pdf",
+          "title": "MedCascade: A Multi-Stage Cascaded Retrieval and Generation System for Biomedical Question Answering",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "id": "aff1cc7f065f724bb1c31ca9673662e3a38bfa48721034df0ac383bd04af45ab",
+          "text": ". MedCascade is an effectiveness-oriented biomedical QA system that prioritizes retrieval quality over latency, with the most computationally demanding reranking stages parallelized across multiple GPUs to reduce execution time. Overall, MedCascade is best viewed as an effectiveness-oriented integration of established retrieval and reranking components, empirically validated in a biomedical QA setting. We participated in BioASQ task 14B [10] test batches 2, 3, and 4, submitting several systems and MedCascade variants that differed in their retrieval, reranking, and generation components. Our submissions are summarized in Table 1, while the methodology section describes the MedCascade configuration that achieved the strongest overall performance among our submissions. The results section then reports the performance of the submitted systems across the relevant BioASQ phases and test batches. 2. Related Work MedCascade builds on prior work in biomedical QA that combines lexical retrieval, neural reranking, LLM-based query expansion, PRF, and LLM-based answer generation. This section reviews these directions, focusing on retrieval, reranking, query reformulation, and retrieval-augmented answer generation in biomedical QA. 2.1. Biomedical Evidence Retrieval First-stage retrieval in biomedical QA systems is commonly based on sparse, dense, or hybrid retrieval approaches [11, 12, 13]",
+          "source_id": "S2",
+          "rank": 2
+        },
+        {
+          "filename": "paper6.pdf",
+          "page": 6,
+          "proceedings_pages": "123-145",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "document_id": "paper6",
+          "chunk_id": "a38c85afbeced5a2b6cf7eacc98b0b9fe4cdac368efe00a5ca10df1e7a68b62f",
+          "url": "https://clef-staging.pages.dev/paper6.pdf",
+          "title": "Retrieval-Bound Generation: Lean RAG pipelines for Biomedical QA",
+          "end_char": 2463,
+          "start_char": 1184,
+          "id": "a38c85afbeced5a2b6cf7eacc98b0b9fe4cdac368efe00a5ca10df1e7a68b62f",
+          "text": ". The variants differ only in how candidate documents are retrieved and fused prior to the final re-ranking stage. The sparse-only pipeline (system namelean_rag_ft_sparse) uses BM25 as the sole retrieval component, forwarding the top-1000 BM25 candidates directly to the cross-encoder without any dense retrieval or fusion step. This variant serves as a controlled baseline that isolates the contribution of dense retrieval and fusion to overall pipeline performance. The hybrid pipeline seen in Figure1, combines BM25 and dense retrieval through WSum fusion implemented via theranx3 library. Each retriever independently produces a ranked list of top-1000candidatedocuments,whicharesubsequentlyfusedusingaweightedcombinationwith weights of 0.83 for the sparse run and 0.17 for the dense run. The weights were obtained by grid search over all combinations with step size 0.01 under min-max score normalization, targeting Recall on the BioASQ training set. The dominance of the sparse weight is consistent with the broader observation that BM25 remains a strong baseline on biomedical retrieval benchmarks, where dense models often struggle with domain shift and highly specialized terminology [16]. The top-500 fused candidates are then passed to the cross-encoder for re-ranking",
+          "source_id": "S6",
+          "rank": 6
+        }
+      ],
+      "chat_model": "gemma3:4b",
+      "chat_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+      "retrieved_sources": [
+        {
+          "url": "https://clef-staging.pages.dev/paper8.pdf",
+          "page": 1,
+          "chunk_id": "e597280b498fedfad1a1ef1bf367efd7b723ace2d11ef3935eac9959bf001d2e",
+          "proceedings_pages": "160-175",
+          "filename": "paper8.pdf",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "title": "MedCascade: A Multi-Stage Cascaded Retrieval and Generation System for Biomedical Question Answering",
+          "start_char": 0,
+          "document_id": "paper8",
+          "end_char": 1398,
+          "id": "e597280b498fedfad1a1ef1bf367efd7b723ace2d11ef3935eac9959bf001d2e",
+          "text": "MedCascade: A Multi-Stage Cascaded Retrieval and Generation System for Biomedical Question Answering ⋆ BioASQ at CLEF 2026 Artem Avdeiko1,2, Pelinsu Topaloglu 1,2, Teresa Vaccari 1,2 and Georgios Peikos 2,* 1University of Pavia, 27100 Pavia, Italy 2University of Milano-Bicocca (DISCo), 20126 Milan, Italy Abstract This paper presents MedCascade, our submission to BioASQ task 14B for biomedical question answering. The task evaluates systems across document and snippet retrieval, exact answer generation, and ideal answer generation. MedCascade combines LLM-based query expansion, sparse retrieval, neural reranking, LLM-based listwise reranking, Dense PRF reranking, snippet extraction, and LLM-based answer generation. Across the submitted batches, MedCascade-v1 achieved the strongest performance among our submitted systems. In Phase A, it ranked 9th and 4th for document retrieval in batches 3 and 4, respectively, and 8th and 7th for snippet retrieval. In Phase A+, it ranked 3rd for both exact and ideal answers in batch 3, and 1st for ideal answers in batch 4. The results suggest that high-quality evidence retrieval is important for biomedical QA, while exact answer generation remains sensitive to question type and output format. Keywords Biomedical question answering, BioASQ, Information retrieval, Retrieval augmented generation, Neural reranking, Dense pseudo relevance feedback 1",
+          "source_id": "S1",
+          "rank": 1
+        },
+        {
+          "document_id": "paper8",
+          "url": "https://clef-staging.pages.dev/paper8.pdf",
+          "page": 2,
+          "start_char": 1154,
+          "end_char": 2554,
+          "chunk_id": "aff1cc7f065f724bb1c31ca9673662e3a38bfa48721034df0ac383bd04af45ab",
+          "proceedings_pages": "160-175",
+          "filename": "paper8.pdf",
+          "title": "MedCascade: A Multi-Stage Cascaded Retrieval and Generation System for Biomedical Question Answering",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "id": "aff1cc7f065f724bb1c31ca9673662e3a38bfa48721034df0ac383bd04af45ab",
+          "text": ". MedCascade is an effectiveness-oriented biomedical QA system that prioritizes retrieval quality over latency, with the most computationally demanding reranking stages parallelized across multiple GPUs to reduce execution time. Overall, MedCascade is best viewed as an effectiveness-oriented integration of established retrieval and reranking components, empirically validated in a biomedical QA setting. We participated in BioASQ task 14B [10] test batches 2, 3, and 4, submitting several systems and MedCascade variants that differed in their retrieval, reranking, and generation components. Our submissions are summarized in Table 1, while the methodology section describes the MedCascade configuration that achieved the strongest overall performance among our submissions. The results section then reports the performance of the submitted systems across the relevant BioASQ phases and test batches. 2. Related Work MedCascade builds on prior work in biomedical QA that combines lexical retrieval, neural reranking, LLM-based query expansion, PRF, and LLM-based answer generation. This section reviews these directions, focusing on retrieval, reranking, query reformulation, and retrieval-augmented answer generation in biomedical QA. 2.1. Biomedical Evidence Retrieval First-stage retrieval in biomedical QA systems is commonly based on sparse, dense, or hybrid retrieval approaches [11, 12, 13]",
+          "source_id": "S2",
+          "rank": 2
+        },
+        {
+          "page": 9,
+          "url": "https://clef-staging.pages.dev/paper8.pdf",
+          "proceedings_pages": "160-175",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "chunk_id": "5981d8abd2f36165150e21fd96d1652e80d07a5e34011164c38451da6ea48fb5",
+          "filename": "paper8.pdf",
+          "title": "MedCascade: A Multi-Stage Cascaded Retrieval and Generation System for Biomedical Question Answering",
+          "document_id": "paper8",
+          "end_char": 3733,
+          "start_char": 2349,
+          "id": "5981d8abd2f36165150e21fd96d1652e80d07a5e34011164c38451da6ea48fb5",
+          "text": ". Therefore, differences between MedCascade-v1 and MedCascade-v2 in Table 3 mainly reflect differences in the document rankings produced before snippet extraction. In batch 3, MedCascade-v1 ranked 8th by MAP for snippet retrieval. In batch 4, MedCascade-v1 ranked 7th, while MedCascade-v2 ranked 11th, following the same trend observed in document retrieval. Since the MedCascade variants used the same snippet extraction procedure, these differences are mainly attributable to the quality of the retrieved and reranked document lists provided to the snippet extraction module. Overall, the Phase A results suggest that MedCascade-v1 provided the strongest retrieval configuration among our submitted systems, while MedCascade-v2 shows that increasing feedback size and iteration depth does not necessarily improve retrieval or snippet effectiveness. Its recall-oriented design was effective in retrieving relevant evidence, as shown by the second-best recall in batch 3 and recall close to the top-ranked run in batch 4. 4.3. Phase A+: Answer Generation with Retrieved Evidence Phase A+ evaluates the ability of the submitted systems to generate exact and ideal answers using the evidence retrieved by their own pipeline. This setting combines retrieval and generation, and therefore reflects the end-to-end behavior of the system. We report exact answer results in Table 4 and ideal",
+          "source_id": "S3",
+          "rank": 3
+        },
+        {
+          "page": 2,
+          "filename": "paper8.pdf",
+          "end_char": 1381,
+          "proceedings_pages": "160-175",
+          "start_char": 0,
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "chunk_id": "6fe05222ba8d6020fe3f52083a0ca6f5ff3b14667332b447523342cffdec595a",
+          "document_id": "paper8",
+          "url": "https://clef-staging.pages.dev/paper8.pdf",
+          "title": "MedCascade: A Multi-Stage Cascaded Retrieval and Generation System for Biomedical Question Answering",
+          "id": "6fe05222ba8d6020fe3f52083a0ca6f5ff3b14667332b447523342cffdec595a",
+          "text": "This is particularly important because RAG pipelines may underperform direct LLM-based generation when the retrieved context is not sufficiently relevant or useful for answering the question [9]. The BioASQ task 14B provides a benchmark setting for evaluating the connection between evidence retrieval and biomedical answer generation across three phases. In Phase A, systems retrieve relevant PubMed documents and snippets for biomedical questions in English, in Phase A+ they additionally provide exact and ideal answers, and in Phase B they generate updated exact and ideal answers using expert-selected relevant material. In this work, we present MedCascade, a biomedical QA system based on a cascaded retrieval and generation pipeline. Our main design goal was to combine high-recall first-stage retrieval with successive reranking stages, aiming to progressively improve precision in the final top-10 documents used for answer generation. To this aim, MedCascade combines LLM-based query expansion, lexical retrieval, semantic reranking, LLM-based listwise reranking, and a dense PRF reranking stage to improve the quality of the retrieved evidence. MedCascade is an effectiveness-oriented biomedical QA system that prioritizes retrieval quality over latency, with the most computationally demanding reranking stages parallelized across multiple GPUs to reduce execution time",
+          "source_id": "S4",
+          "rank": 4
+        },
+        {
+          "end_char": 4455,
+          "title": "MedCascade: A Multi-Stage Cascaded Retrieval and Generation System for Biomedical Question Answering",
+          "chunk_id": "a1c224c12c80404ec959eb704a6cc942fea4c6e944073836e780fc211207b438",
+          "document_id": "paper8",
+          "proceedings_pages": "160-175",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "url": "https://clef-staging.pages.dev/paper8.pdf",
+          "filename": "paper8.pdf",
+          "start_char": 3518,
+          "page": 3,
+          "id": "a1c224c12c80404ec959eb704a6cc942fea4c6e944073836e780fc211207b438",
+          "text": ". 2.4. Answer Generation in Biomedical QA RAG has become a common strategy for the answer generation phases of BioASQ, where systems use retrieved documents or snippets as context for generating exact and ideal answers. Recent systems have explored different ways of selecting and presenting this evidence to LLMs, including snippet selection, task-aware prompting, and model ensembling [37, 45, 46, 47]. For example, Kim et al. [45] show that prompting strategies should be adapted to the question type, since different types of questions may benefit from different ways of presenting snippets to the model. Ensemble approaches based on multiple proprietary LLMs have also achieved competitive performance, especially for yes/no questions [46]. These studies suggest that answer generation in biomedical QA depends not only on the choice of the LLM, but also on how retrieved evidence is selected, structured, and provided to the model.",
+          "source_id": "S5",
+          "rank": 5
+        },
+        {
+          "filename": "paper6.pdf",
+          "page": 6,
+          "proceedings_pages": "123-145",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "document_id": "paper6",
+          "chunk_id": "a38c85afbeced5a2b6cf7eacc98b0b9fe4cdac368efe00a5ca10df1e7a68b62f",
+          "url": "https://clef-staging.pages.dev/paper6.pdf",
+          "title": "Retrieval-Bound Generation: Lean RAG pipelines for Biomedical QA",
+          "end_char": 2463,
+          "start_char": 1184,
+          "id": "a38c85afbeced5a2b6cf7eacc98b0b9fe4cdac368efe00a5ca10df1e7a68b62f",
+          "text": ". The variants differ only in how candidate documents are retrieved and fused prior to the final re-ranking stage. The sparse-only pipeline (system namelean_rag_ft_sparse) uses BM25 as the sole retrieval component, forwarding the top-1000 BM25 candidates directly to the cross-encoder without any dense retrieval or fusion step. This variant serves as a controlled baseline that isolates the contribution of dense retrieval and fusion to overall pipeline performance. The hybrid pipeline seen in Figure1, combines BM25 and dense retrieval through WSum fusion implemented via theranx3 library. Each retriever independently produces a ranked list of top-1000candidatedocuments,whicharesubsequentlyfusedusingaweightedcombinationwith weights of 0.83 for the sparse run and 0.17 for the dense run. The weights were obtained by grid search over all combinations with step size 0.01 under min-max score normalization, targeting Recall on the BioASQ training set. The dominance of the sparse weight is consistent with the broader observation that BM25 remains a strong baseline on biomedical retrieval benchmarks, where dense models often struggle with domain shift and highly specialized terminology [16]. The top-500 fused candidates are then passed to the cross-encoder for re-ranking",
+          "source_id": "S6",
+          "rank": 6
+        }
+      ],
+      "manual_review": "Pending: verify factual claims and page support against expected_answer.",
+      "expected_answer": null,
+      "retrieved_pages": [
+        [
+          "paper8",
+          1
+        ],
+        [
+          "paper8",
+          2
+        ],
+        [
+          "paper8",
+          9
+        ],
+        [
+          "paper8",
+          3
+        ],
+        [
+          "paper6",
+          6
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "hit": 1.0,
+          "reciprocal_rank": 1.0,
+          "average_precision": 0.5,
+          "ndcg": 1.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "hit": 1.0,
+          "reciprocal_rank": 1.0,
+          "average_precision": 0.5,
+          "ndcg": 0.6131471927654584
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 0.5,
+          "hit": 1.0,
+          "reciprocal_rank": 1.0,
+          "average_precision": 0.5,
+          "ndcg": 0.6131471927654584
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 14.918
+    },
+    {
+      "id": "diversity-2",
+      "category": "synthesis",
+      "question": "Compare biomedical relation extraction and automated clinical diagnostic coding in terms of tasks and supported languages.",
+      "gold_pages": [
+        [
+          "paper3",
+          1
+        ],
+        [
+          "paper4",
+          1
+        ]
+      ],
+      "kind": "content",
+      "answer": "LSI_UNED at ELCardioCC 2026 used a two-phase pipeline architecture for ICD-10 coding from Greek cardiology reports, involving Named Entity Recognition (NER) and text classification. [S1]\n\nThe LSI_UNED team achieved a best F1-score of 0.83 on the test set, ranking third out of seven participating teams in the ELCardioCC 2026 shared task. [S1]\n\nRelated work includes the MIMIC-III and MIMIC-IV corpora in English, the CLEF eHealth Lab shared tasks on death certificates in French, English, Hungarian, and Italian, and resources like the CARES corpus for Spanish, CodiEsp, and Cantemist. [S2]",
+      "supported": true,
+      "sources": [
+        {
+          "chunk_id": "db10dfdfd9451e40fcd2d97739898a094192e0a25525fc9cb8bb8e31e0cfcc89",
+          "end_char": 1338,
+          "url": "https://clef-staging.pages.dev/paper34.pdf",
+          "page": 1,
+          "proceedings_pages": "539-548",
+          "title": "LSI_UNED at ELCardioCC 2026: Leveraging Clinical Entity Extraction for ICD-10 Coding in Greek Cardiology Reports",
+          "filename": "paper34.pdf",
+          "document_id": "paper34",
+          "start_char": 0,
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "id": "db10dfdfd9451e40fcd2d97739898a094192e0a25525fc9cb8bb8e31e0cfcc89",
+          "text": "LSI_UNED at ELCardioCC 2026: Leveraging Clinical Entity Extraction for ICD-10 Coding in Greek Cardiology Reports Alicia Ramirez-Arrabe1,*, Andres Duque 1,2 and Juan Martinez-Romo 1,2 1NLP & IR Group, Dpto. Lenguajes y Sistemas Informáticos, Universidad Nacional de Educación a Distancia (UNED), Madrid, 28040, Spain 2Instituto Mixto de Investigación - Escuela Nacional de Sanidad (IMIENS), Madrid, 28029, Spain Abstract This paper describes the participation of the LSI_UNED team in the ELCardioCC 2026 shared task, organized within the BioASQ Workshop at CLEF. The task focuses on automatic ICD-10 clinical coding from Greek discharge letters, a challenging scenario due to the complexity of medical terminology and the limited availability of annotated resources in low-resource languages. We addressed the task using a two-phase pipeline architecture. First, a Named Entity Recognition (NER) model was employed to identify text spans corresponding to potential ICD-10 mentions. Then, a text classification model assigned an ICD-10 code to each detected entity. Several multilingual and Greek-specific Transformer-based models were fine-tuned and evaluated. Results show that the proposed approach achieves competitive performance, obtaining a best F1-score of 0.83 on the test set and ranking third out of the seven participating teams",
+          "source_id": "S1",
+          "rank": 1
+        },
+        {
+          "filename": "paper34.pdf",
+          "proceedings_pages": "539-548",
+          "url": "https://clef-staging.pages.dev/paper34.pdf",
+          "end_char": 1399,
+          "chunk_id": "be91faf284497693588ff9e462a26bbde32be114b2d4e37fec5548a9851f974c",
+          "document_id": "paper34",
+          "page": 2,
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "title": "LSI_UNED at ELCardioCC 2026: Leveraging Clinical Entity Extraction for ICD-10 Coding in Greek Cardiology Reports",
+          "start_char": 0,
+          "id": "be91faf284497693588ff9e462a26bbde32be114b2d4e37fec5548a9851f974c",
+          "text": "and tools employed. Section 4 presents the experimental results and performance analysis. Finally, Section 5 concludes the paper and discusses directions for future work. 2. Related work In recent years, several ICD-10 coding corpora and shared tasks have been released across multiple languages, contributing to the development of automated clinical coding systems. In English, the MIMIC-III corpus [8] and its extended version MIMIC-IV [9] provide large-scale collections of discharge summaries and radiology reports from more than 350,000 patients, annotated with ICD-10 diagnosis and procedure codes. Multilingual efforts include the CLEF eHealth evaluation lab shared tasks conducted between 2016 and 2018 on coding death certificates in French, English, Hungarian, and Italian [10, 11, 12], which focused on mapping diagnostic statements to ICD-10 codes. For Spanish, relevant resources include the CARES corpus [13], consisting of radiology reports annotated with ICD-10 codes, as well as the CodiEsp shared task [14], which introduced explainable ICD coding for diagnoses and procedures, and Cantemist [15], focused on neoplasm coding in clinical narratives. In German, CLEF eHealth 2019 released a corpus of over 8,000 non-technical summaries of planned animal experiments annotated with ICD-10 codes [16], complemented by the BRONCO corpus [17] of discharge summaries with diagnosis labels",
+          "source_id": "S2",
+          "rank": 2
+        }
+      ],
+      "chat_model": "gemma3:4b",
+      "chat_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+      "retrieved_sources": [
+        {
+          "chunk_id": "db10dfdfd9451e40fcd2d97739898a094192e0a25525fc9cb8bb8e31e0cfcc89",
+          "end_char": 1338,
+          "url": "https://clef-staging.pages.dev/paper34.pdf",
+          "page": 1,
+          "proceedings_pages": "539-548",
+          "title": "LSI_UNED at ELCardioCC 2026: Leveraging Clinical Entity Extraction for ICD-10 Coding in Greek Cardiology Reports",
+          "filename": "paper34.pdf",
+          "document_id": "paper34",
+          "start_char": 0,
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "id": "db10dfdfd9451e40fcd2d97739898a094192e0a25525fc9cb8bb8e31e0cfcc89",
+          "text": "LSI_UNED at ELCardioCC 2026: Leveraging Clinical Entity Extraction for ICD-10 Coding in Greek Cardiology Reports Alicia Ramirez-Arrabe1,*, Andres Duque 1,2 and Juan Martinez-Romo 1,2 1NLP & IR Group, Dpto. Lenguajes y Sistemas Informáticos, Universidad Nacional de Educación a Distancia (UNED), Madrid, 28040, Spain 2Instituto Mixto de Investigación - Escuela Nacional de Sanidad (IMIENS), Madrid, 28029, Spain Abstract This paper describes the participation of the LSI_UNED team in the ELCardioCC 2026 shared task, organized within the BioASQ Workshop at CLEF. The task focuses on automatic ICD-10 clinical coding from Greek discharge letters, a challenging scenario due to the complexity of medical terminology and the limited availability of annotated resources in low-resource languages. We addressed the task using a two-phase pipeline architecture. First, a Named Entity Recognition (NER) model was employed to identify text spans corresponding to potential ICD-10 mentions. Then, a text classification model assigned an ICD-10 code to each detected entity. Several multilingual and Greek-specific Transformer-based models were fine-tuned and evaluated. Results show that the proposed approach achieves competitive performance, obtaining a best F1-score of 0.83 on the test set and ranking third out of the seven participating teams",
+          "source_id": "S1",
+          "rank": 1
+        },
+        {
+          "filename": "paper34.pdf",
+          "proceedings_pages": "539-548",
+          "url": "https://clef-staging.pages.dev/paper34.pdf",
+          "end_char": 1399,
+          "chunk_id": "be91faf284497693588ff9e462a26bbde32be114b2d4e37fec5548a9851f974c",
+          "document_id": "paper34",
+          "page": 2,
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "title": "LSI_UNED at ELCardioCC 2026: Leveraging Clinical Entity Extraction for ICD-10 Coding in Greek Cardiology Reports",
+          "start_char": 0,
+          "id": "be91faf284497693588ff9e462a26bbde32be114b2d4e37fec5548a9851f974c",
+          "text": "and tools employed. Section 4 presents the experimental results and performance analysis. Finally, Section 5 concludes the paper and discusses directions for future work. 2. Related work In recent years, several ICD-10 coding corpora and shared tasks have been released across multiple languages, contributing to the development of automated clinical coding systems. In English, the MIMIC-III corpus [8] and its extended version MIMIC-IV [9] provide large-scale collections of discharge summaries and radiology reports from more than 350,000 patients, annotated with ICD-10 diagnosis and procedure codes. Multilingual efforts include the CLEF eHealth evaluation lab shared tasks conducted between 2016 and 2018 on coding death certificates in French, English, Hungarian, and Italian [10, 11, 12], which focused on mapping diagnostic statements to ICD-10 codes. For Spanish, relevant resources include the CARES corpus [13], consisting of radiology reports annotated with ICD-10 codes, as well as the CodiEsp shared task [14], which introduced explainable ICD coding for diagnoses and procedures, and Cantemist [15], focused on neoplasm coding in clinical narratives. In German, CLEF eHealth 2019 released a corpus of over 8,000 non-technical summaries of planned animal experiments annotated with ICD-10 codes [16], complemented by the BRONCO corpus [17] of discharge summaries with diagnosis labels",
+          "source_id": "S2",
+          "rank": 2
+        },
+        {
+          "chunk_id": "6902ed1d18e42cc4234022f9f1c770783da07be492fd8b8074e9285f0fe91700",
+          "proceedings_pages": "539-548",
+          "page": 1,
+          "filename": "paper34.pdf",
+          "title": "LSI_UNED at ELCardioCC 2026: Leveraging Clinical Entity Extraction for ICD-10 Coding in Greek Cardiology Reports",
+          "start_char": 1158,
+          "url": "https://clef-staging.pages.dev/paper34.pdf",
+          "document_id": "paper34",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "end_char": 2481,
+          "id": "6902ed1d18e42cc4234022f9f1c770783da07be492fd8b8074e9285f0fe91700",
+          "text": ". Results show that the proposed approach achieves competitive performance, obtaining a best F1-score of 0.83 on the test set and ranking third out of the seven participating teams. Keywords Automated Clinical Coding, ICD-10 codes, Biomedical Natural Language Processing, Named Entity Recognition, Greek Electronic Health Records 1. Introduction This work presents the participation of our team, LSI_UNED, in the shared task ELCardioCC 2026 [1], developed under the 14th BioASQ Workshop [2] in the Conference and Labs of the Evaluation Forum (CLEF). This task focuses on automated clinical coding in a low-resource language setting, namely Greek. Clinical coding is a key NLP task in the biomedical domain and involves assigning standardized medical codes to information contained in clinical reports, improving healthcare information management for professionals, researchers, and institutions [3]. Since manual coding is complex, time-consuming, and error-prone [4], automated solutions based on NLP techniques are increasingly necessary. These systems identify medical terminology in clinical texts and map it to standardized coding systems such as Systematized Nomenclature of Medicine-Clinical Terms (SNOMED CT) [ 5], Current Procedural Terminology (CPT) [6], and the International Classification of Diseases (ICD) [7]",
+          "source_id": "S3",
+          "rank": 3
+        },
+        {
+          "page": 2,
+          "start_char": 0,
+          "proceedings_pages": "75-86",
+          "document_id": "paper4",
+          "url": "https://clef-staging.pages.dev/paper4.pdf",
+          "end_char": 1284,
+          "filename": "paper4.pdf",
+          "title": "Overview of ELCardioCC Task on Clinical Coding in Cardiology at BioASQ 2026",
+          "chunk_id": "987f9687e36ccdedf28d1d730da4891d31b7da171d388c32777ef5d8d7929ff8",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "id": "987f9687e36ccdedf28d1d730da4891d31b7da171d388c32777ef5d8d7929ff8",
+          "text": "of Diseases, Tenth Revision(ICD-10) is essential for clinical documentation, hospital reimbursement, epidemiological surveillance, and cardiovascular research [2, 3]. However, accurately assigning ICD-10 codes from free-text discharge summaries remains a fundamental challenge for modern healthcare systems due to the complexity of clinical narratives and the variability inherent in manual coding practices [4]. Automated clinical coding has consequently emerged as a major research area within clinical natural language processing (NLP). Recent advances in deep learning, particularly transformer-based language models, have substantially improved the automatic assignment of ICD codes from clinical text [5, 6]. Nevertheless, automated clinical coding remains a challenging multi-label classification problem due to the complexity of medical terminology, lengthy clinical documents, highly imbalanced label distributions, and the hierarchical organization of ICD-10 [7]. Furthermore, existing progress is primarily driven by English-language corpora, which limits the applicability of these systems in multilingual and resourceconstrained clinical settings, such as Greek healthcare. To address these challenges, theELCardioCCtask was introduced as part of the BioASQ Challenge [8]",
+          "source_id": "S4",
+          "rank": 4
+        },
+        {
+          "filename": "paper4.pdf",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "proceedings_pages": "75-86",
+          "start_char": 0,
+          "end_char": 1400,
+          "document_id": "paper4",
+          "chunk_id": "30efcefa11e6aea4dbcf552a29db2195d8125764d73e2532362baa7283df7905",
+          "title": "Overview of ELCardioCC Task on Clinical Coding in Cardiology at BioASQ 2026",
+          "url": "https://clef-staging.pages.dev/paper4.pdf",
+          "page": 11,
+          "id": "30efcefa11e6aea4dbcf552a29db2195d8125764d73e2532362baa7283df7905",
+          "text": "heterogeneous ensemble methods. The results demonstrate that direct optimization of the documentlevel classification objective currently offers the best performance on this benchmark, with the topperforming systems effectively combining semantic representations, knowledge-informed training strategies, and advanced optimization techniques. At the same time, the competitive performance of pipeline-based approaches highlights the continued importance of structured entity extraction and ontology-aware modeling for clinical coding. As a standardized benchmark for Greek clinical coding, ELCardioCC enables fair comparison between competing approaches and fosters the development of state-of-the-art models in low-resource clinical NLP. The release of the dataset, evaluation framework, and baseline system is expected to facilitate further advances in automated clinical coding for the Greek language. Future editions of the shared task will explore more challenging settings, including larger and more diverse collections of clinical documents, additional medical specialties, and multilingual clinical coding scenarios. Furthermore, incorporating long-context language models, retrieval-augmented architectures, and explicit exploitation of the ICD-10 ontology represents promising directions for improving coding accuracy, particularly for rare diagnoses and highly imbalanced label distributions",
+          "source_id": "S5",
+          "rank": 5
+        },
+        {
+          "title": "Overview of ELCardioCC Task on Clinical Coding in Cardiology at BioASQ 2026",
+          "proceedings_pages": "75-86",
+          "filename": "paper4.pdf",
+          "document_id": "paper4",
+          "url": "https://clef-staging.pages.dev/paper4.pdf",
+          "start_char": 1025,
+          "page": 10,
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "end_char": 2290,
+          "chunk_id": "0da324a76c682bc060313a11c7e10c3a2a4bfee6f7bf8733782cf7c585d16231",
+          "id": "0da324a76c682bc060313a11c7e10c3a2a4bfee6f7bf8733782cf7c585d16231",
+          "text": ". In addition to these shared tasks, earlier iterations of the CLEF eHealth Lab challenges have also emphasized multilingual clinical coding, using the standardized ICD-10 framework as knowledge base. The 2018 CLEF eHealth Multilingual Information Extraction Task [ 22] addressed ICD-10 coding of death certificates in French (11,932 records), Hungarian (21,176 records) and Italian (3,618 records). This task focused on mapping causes of death from medical narratives to ICD-10 codes, using datasets provided by French CépiDc, Hungarian KSH and Italian ISTAT. The CLEF eHealth Lab in 2019 [23] included a multilingual coding task in a different setting, targeting multi-label classification of German non-technical summaries of animal experiments. Participants predicted ICD-10 codes for descriptions of benefits, harms, and pressures affecting animals in biomedical research projects, with data annotated using the German ICD-10 ontology. Apart from the CLEF eHealth challenges, further independent studies have also expanded ICD- 10 coding to non-English datasets. Reys et al. [ 24] focused on Brazilian-Portuguese clinical notes, assigning diagnostic ICD-10 codes to 77,005 free-text hospital discharge summaries sourced from a Brazilian hospital. Sammani et al",
+          "source_id": "S6",
+          "rank": 6
+        }
+      ],
+      "manual_review": "Pending: verify factual claims and page support against expected_answer.",
+      "expected_answer": null,
+      "retrieved_pages": [
+        [
+          "paper34",
+          1
+        ],
+        [
+          "paper34",
+          2
+        ],
+        [
+          "paper4",
+          2
+        ],
+        [
+          "paper4",
+          11
+        ],
+        [
+          "paper4",
+          10
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 10.53
+    },
+    {
+      "id": "diversity-3",
+      "category": "synthesis",
+      "question": "Compare the applications of NLP to clinical case report summarization, biomedical relation extraction, and clinical diagnostic coding.",
+      "gold_pages": [
+        [
+          "paper2",
+          1
+        ],
+        [
+          "paper3",
+          1
+        ],
+        [
+          "paper4",
+          1
+        ]
+      ],
+      "kind": "content",
+      "answer": "NLP applications are being used to automate clinical data processing, including clinical case report summarization, biomedical relation extraction, and clinical diagnostic coding. [S1][S2]\n\nLarge language models (LLMs) and generative AI are being utilized to reduce healthcare workload and assist professionals in tasks like patient diagnosis support and converting text into structured representations. [S1][S2]\n\nDomain-specific pretraining of language models, such as BioBERT, ClinicalBERT, and SciBERT, has improved performance on biomedical and clinical NLP tasks by providing a stronger starting point for downstream applications. [S3][S4]",
+      "supported": true,
+      "sources": [
+        {
+          "chunk_id": "5a181deefcc6cb7c54e78b51c1c622684131a3c5ed3533efd3578696a3e3edea",
+          "start_char": 0,
+          "document_id": "paper2",
+          "url": "https://clef-staging.pages.dev/paper2.pdf",
+          "end_char": 1117,
+          "title": "Overview of MultiClinSum-2 at CLEF 2026: Data, Evaluation, and Results for Multilingual Clinical Case Report Summarization Across 15 Languages",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "page": 1,
+          "proceedings_pages": "20-64",
+          "filename": "paper2.pdf",
+          "id": "5a181deefcc6cb7c54e78b51c1c622684131a3c5ed3533efd3578696a3e3edea",
+          "text": "Overview of MultiClinSum-2 at CLEF 2026: Data, Evaluation, and Results for Multilingual Clinical Case Report Summarization Across 15 Languages Miguel Rodríguez-Ortega1,*, Eduard Rodríguez-López 1, Salvador Lima-López 1, Audrey Mash1 and Martin Krallinger 1 1Barcelona Supercomputing Center, Plaça Eusebi Güell, 1-3, 08034 Barcelona, Spain Abstract Rapid digitalization of healthcare systems has led to an unprecedented accumulation of clinical documentation across diverse sources, including clinical case reports, discharge summaries, laboratory results, and diagnostic documents, generating large volumes of both structured and unstructured data that present significant challenges for efficient processing. Among these, clinical case reports are of particular interest, as they document individual patient histories in rich detail, describing patient demographics, symptoms, clinical findings, procedures, and follow-up information. Despite their clinical value, the dense and lengthy nature of these documents makes efficient information extraction and interpretation a demanding task for healthcare professionals",
+          "source_id": "S1",
+          "rank": 1
+        },
+        {
+          "title": "Overview of MultiClinSum-2 at CLEF 2026: Data, Evaluation, and Results for Multilingual Clinical Case Report Summarization Across 15 Languages",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "start_char": 0,
+          "url": "https://clef-staging.pages.dev/paper2.pdf",
+          "end_char": 1310,
+          "chunk_id": "692a4371812b1a41ba33cd5589173eea4ee4d3d2239ca19a92a3dcdf13474f47",
+          "document_id": "paper2",
+          "filename": "paper2.pdf",
+          "page": 2,
+          "proceedings_pages": "20-64",
+          "id": "692a4371812b1a41ba33cd5589173eea4ee4d3d2239ca19a92a3dcdf13474f47",
+          "text": "In recent years, applications based on large language models (LLMs), generative artificial intelligence (GenAI), and natural language processing (NLP) have emerged as powerful tools for automating clinical data processing. These systems are capable of understanding clinical terminology, vocabulary, and domain-specific semantics, while producing coherent and contextually relevant outputs. As a result, they can considerably reduce healthcare workload and assist professionals in daily tasks such as patient diagnosis support, clinical decision-making, and the conversion of free text into structured representations through the extraction of relevant medical concepts (e.g., diseases, symptoms, findings). Among these NLP-based applications, text summarization has gained particular relevance, driven by the growing volume of clinical information accumulating in EHRs [3, 4]. Clinical text summarization can be described as the process of collecting and synthesizing patient information [5], while preserving key clinical elements such as patient demographics, clinical findings, outcomes, and procedures. Automated LLM-based tools have been shown to outperform clinical professionals in this task, with automatically generated summaries reported to be more accurate and effective than human-written ones [6]",
+          "source_id": "S2",
+          "rank": 2
+        },
+        {
+          "page": 3,
+          "chunk_id": "8140db002e6a2613cb3ec6e9dfd68e4ac41415394ef55f2bfc18867393c97344",
+          "end_char": 4579,
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "proceedings_pages": "180-193",
+          "start_char": 3226,
+          "title": "UMUTeam at BioASQ 2026: Evaluating Medical-Domain Continual Pretraining for Spanish Clinical Case Report Summarization",
+          "document_id": "paper10",
+          "url": "https://clef-staging.pages.dev/paper10.pdf",
+          "filename": "paper10.pdf",
+          "id": "8140db002e6a2613cb3ec6e9dfd68e4ac41415394ef55f2bfc18867393c97344",
+          "text": ". Subsequent work showed that encoder-decoder Transformer models can generate hospital course summaries of promising quality, although factuality and clinical reliability remain important limitations [19]. Overall, these studies suggest that clinical summarization depends not only on the chosen model, but also on how the clinical text is preprocessed and presented to the model. At the same time, the specificity of biomedical and clinical language motivated the adaptation of pre-trained language models to the medical domain. In the encoder-based setting, BioBERT [ 20] demonstrated that further pretraining BERT on biomedical corpora improves performance on biomedical NLP tasks, while ClinicalBERT [21] showed the benefits of pretraining contextual representations on clinical notes. SciBERT [22] extended this idea to scientific text more broadly, showing that in-domain pretraining can improve performance across scientific NLP tasks. Although these models were not primarily designed for summarization, they helped consolidate the idea that domain-specific pretraining can provide a stronger starting point for downstream biomedical and clinical NLP. The emergence of LLMs has further changed clinical summarization, since these models combine strong generation capabilities, broad linguistic coverage and the ability to follow natural-language",
+          "source_id": "S3",
+          "rank": 3
+        },
+        {
+          "start_char": 1190,
+          "page": 1,
+          "end_char": 2505,
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "document_id": "paper38",
+          "url": "https://clef-staging.pages.dev/paper38.pdf",
+          "proceedings_pages": "594-603",
+          "title": "NLP4Health at MultiClinSum-2 2026: Multilingual Clinical Case Report Summarization with Qwen Prompting and QLoRA",
+          "filename": "paper38.pdf",
+          "chunk_id": "6dcf49979a6faa04a8b5de717755bbd78a9bc55f02d1488def7f6b6a060d5cd5",
+          "id": "6dcf49979a6faa04a8b5de717755bbd78a9bc55f02d1488def7f6b6a060d5cd5",
+          "text": ". These results indicate that, for long multilingual clinical case reports under limited computational resources, carefully designed prompting, deterministic decoding, and strict output validation can provide a reliable alternative to lightweight adaptation, especially when clinical completeness and factual preservation are important. Keywords Multilingual clinical summarization, clinical case report summarization, large language models, parameterefficient fine-tuning, QLoRA, BioASQ, CLEF, MultiClinSum-2 1. Introduction Clinical case reports are important sources of medical knowledge because they describe patient history, clinical presentation, diagnostic findings, treatment decisions, complications, and outcomes in narrative form. They are especially useful for rare diseases, unusual symptoms, unexpected complications, and treatment observations. However, such reports are often too long, dense, and difficult to read quickly. Automatic summarization can support faster access to central clinical information, but thetaskischallengingbecauseausefulclinicalsummarymustbeconcisewithoutlosingessentialfacts or introducing unsupported medical claims. The difficulty increases in multilingual settings. Medical terminology, abbreviations, sentence structure, and reporting conventions vary between languages",
+          "source_id": "S4",
+          "rank": 4
+        }
+      ],
+      "chat_model": "gemma3:4b",
+      "chat_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+      "retrieved_sources": [
+        {
+          "chunk_id": "5a181deefcc6cb7c54e78b51c1c622684131a3c5ed3533efd3578696a3e3edea",
+          "start_char": 0,
+          "document_id": "paper2",
+          "url": "https://clef-staging.pages.dev/paper2.pdf",
+          "end_char": 1117,
+          "title": "Overview of MultiClinSum-2 at CLEF 2026: Data, Evaluation, and Results for Multilingual Clinical Case Report Summarization Across 15 Languages",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "page": 1,
+          "proceedings_pages": "20-64",
+          "filename": "paper2.pdf",
+          "id": "5a181deefcc6cb7c54e78b51c1c622684131a3c5ed3533efd3578696a3e3edea",
+          "text": "Overview of MultiClinSum-2 at CLEF 2026: Data, Evaluation, and Results for Multilingual Clinical Case Report Summarization Across 15 Languages Miguel Rodríguez-Ortega1,*, Eduard Rodríguez-López 1, Salvador Lima-López 1, Audrey Mash1 and Martin Krallinger 1 1Barcelona Supercomputing Center, Plaça Eusebi Güell, 1-3, 08034 Barcelona, Spain Abstract Rapid digitalization of healthcare systems has led to an unprecedented accumulation of clinical documentation across diverse sources, including clinical case reports, discharge summaries, laboratory results, and diagnostic documents, generating large volumes of both structured and unstructured data that present significant challenges for efficient processing. Among these, clinical case reports are of particular interest, as they document individual patient histories in rich detail, describing patient demographics, symptoms, clinical findings, procedures, and follow-up information. Despite their clinical value, the dense and lengthy nature of these documents makes efficient information extraction and interpretation a demanding task for healthcare professionals",
+          "source_id": "S1",
+          "rank": 1
+        },
+        {
+          "title": "Overview of MultiClinSum-2 at CLEF 2026: Data, Evaluation, and Results for Multilingual Clinical Case Report Summarization Across 15 Languages",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "start_char": 0,
+          "url": "https://clef-staging.pages.dev/paper2.pdf",
+          "end_char": 1310,
+          "chunk_id": "692a4371812b1a41ba33cd5589173eea4ee4d3d2239ca19a92a3dcdf13474f47",
+          "document_id": "paper2",
+          "filename": "paper2.pdf",
+          "page": 2,
+          "proceedings_pages": "20-64",
+          "id": "692a4371812b1a41ba33cd5589173eea4ee4d3d2239ca19a92a3dcdf13474f47",
+          "text": "In recent years, applications based on large language models (LLMs), generative artificial intelligence (GenAI), and natural language processing (NLP) have emerged as powerful tools for automating clinical data processing. These systems are capable of understanding clinical terminology, vocabulary, and domain-specific semantics, while producing coherent and contextually relevant outputs. As a result, they can considerably reduce healthcare workload and assist professionals in daily tasks such as patient diagnosis support, clinical decision-making, and the conversion of free text into structured representations through the extraction of relevant medical concepts (e.g., diseases, symptoms, findings). Among these NLP-based applications, text summarization has gained particular relevance, driven by the growing volume of clinical information accumulating in EHRs [3, 4]. Clinical text summarization can be described as the process of collecting and synthesizing patient information [5], while preserving key clinical elements such as patient demographics, clinical findings, outcomes, and procedures. Automated LLM-based tools have been shown to outperform clinical professionals in this task, with automatically generated summaries reported to be more accurate and effective than human-written ones [6]",
+          "source_id": "S2",
+          "rank": 2
+        },
+        {
+          "page": 3,
+          "chunk_id": "8140db002e6a2613cb3ec6e9dfd68e4ac41415394ef55f2bfc18867393c97344",
+          "end_char": 4579,
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "proceedings_pages": "180-193",
+          "start_char": 3226,
+          "title": "UMUTeam at BioASQ 2026: Evaluating Medical-Domain Continual Pretraining for Spanish Clinical Case Report Summarization",
+          "document_id": "paper10",
+          "url": "https://clef-staging.pages.dev/paper10.pdf",
+          "filename": "paper10.pdf",
+          "id": "8140db002e6a2613cb3ec6e9dfd68e4ac41415394ef55f2bfc18867393c97344",
+          "text": ". Subsequent work showed that encoder-decoder Transformer models can generate hospital course summaries of promising quality, although factuality and clinical reliability remain important limitations [19]. Overall, these studies suggest that clinical summarization depends not only on the chosen model, but also on how the clinical text is preprocessed and presented to the model. At the same time, the specificity of biomedical and clinical language motivated the adaptation of pre-trained language models to the medical domain. In the encoder-based setting, BioBERT [ 20] demonstrated that further pretraining BERT on biomedical corpora improves performance on biomedical NLP tasks, while ClinicalBERT [21] showed the benefits of pretraining contextual representations on clinical notes. SciBERT [22] extended this idea to scientific text more broadly, showing that in-domain pretraining can improve performance across scientific NLP tasks. Although these models were not primarily designed for summarization, they helped consolidate the idea that domain-specific pretraining can provide a stronger starting point for downstream biomedical and clinical NLP. The emergence of LLMs has further changed clinical summarization, since these models combine strong generation capabilities, broad linguistic coverage and the ability to follow natural-language",
+          "source_id": "S3",
+          "rank": 3
+        },
+        {
+          "start_char": 1190,
+          "page": 1,
+          "end_char": 2505,
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "document_id": "paper38",
+          "url": "https://clef-staging.pages.dev/paper38.pdf",
+          "proceedings_pages": "594-603",
+          "title": "NLP4Health at MultiClinSum-2 2026: Multilingual Clinical Case Report Summarization with Qwen Prompting and QLoRA",
+          "filename": "paper38.pdf",
+          "chunk_id": "6dcf49979a6faa04a8b5de717755bbd78a9bc55f02d1488def7f6b6a060d5cd5",
+          "id": "6dcf49979a6faa04a8b5de717755bbd78a9bc55f02d1488def7f6b6a060d5cd5",
+          "text": ". These results indicate that, for long multilingual clinical case reports under limited computational resources, carefully designed prompting, deterministic decoding, and strict output validation can provide a reliable alternative to lightweight adaptation, especially when clinical completeness and factual preservation are important. Keywords Multilingual clinical summarization, clinical case report summarization, large language models, parameterefficient fine-tuning, QLoRA, BioASQ, CLEF, MultiClinSum-2 1. Introduction Clinical case reports are important sources of medical knowledge because they describe patient history, clinical presentation, diagnostic findings, treatment decisions, complications, and outcomes in narrative form. They are especially useful for rare diseases, unusual symptoms, unexpected complications, and treatment observations. However, such reports are often too long, dense, and difficult to read quickly. Automatic summarization can support faster access to central clinical information, but thetaskischallengingbecauseausefulclinicalsummarymustbeconcisewithoutlosingessentialfacts or introducing unsupported medical claims. The difficulty increases in multilingual settings. Medical terminology, abbreviations, sentence structure, and reporting conventions vary between languages",
+          "source_id": "S4",
+          "rank": 4
+        },
+        {
+          "proceedings_pages": "180-193",
+          "filename": "paper10.pdf",
+          "title": "UMUTeam at BioASQ 2026: Evaluating Medical-Domain Continual Pretraining for Spanish Clinical Case Report Summarization",
+          "page": 4,
+          "chunk_id": "554b00cacaf4523d321f673ded45dd30bf7a2ecebe56df9d69c042ce2844a00b",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "end_char": 1290,
+          "url": "https://clef-staging.pages.dev/paper10.pdf",
+          "document_id": "paper10",
+          "start_char": 0,
+          "id": "554b00cacaf4523d321f673ded45dd30bf7a2ecebe56df9d69c042ce2844a00b",
+          "text": "instructions. Adapted LLMs have been evaluated in tasks such as radiology report, patient question, progress note and clinical dialogue summarization. Previous work showed that adapted LLMs can outperform medical experts on several clinical summarization tasks [7]. However, fluent summaries are not necessarily clinically reliable, as they may omit relevant information, introduce unsupported statements or fail to preserve clinically important details [3, 23]. The growth of LLM-based clinical summarization has also been accompanied by the development of more standardized benchmarks. Clinical dialogue summarization, for instance, has received increasing attention through ACI-Bench [ 24], which focuses on automatic visit note generation from clinical conversations, and the MEDIQA-Chat shared task [25], which addressed the generation of structured clinical notes from doctor-patient conversations. Although these benchmarks differ from clinical case report summarization, they share the same goal of compressing complex clinical information into faithful, useful and well-structured summaries, while also showing the importance of shared tasks and standardized evaluation settings. A related development is the use of instruction tuning to adapt LLMs to biomedical and clinical tasks",
+          "source_id": "S5",
+          "rank": 5
+        },
+        {
+          "filename": "paper32.pdf",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "document_id": "paper32",
+          "chunk_id": "f4a5ed5e00b0c6c882d7f93866125c16f65e4c81b1ce3ba0eae54adad1b74df8",
+          "start_char": 0,
+          "proceedings_pages": "514-529",
+          "url": "https://clef-staging.pages.dev/paper32.pdf",
+          "title": "InfoLab-FEUP at MultiClinSum-2: Agentic Multilingual Clinical Case Summarization with Biomedical Concept Enrichment",
+          "page": 6,
+          "end_char": 1396,
+          "id": "f4a5ed5e00b0c6c882d7f93866125c16f65e4c81b1ce3ba0eae54adad1b74df8",
+          "text": "4.2. Keyword Extraction A specific part of the experimentation focused on evaluating whether domain-specific keyword extraction could improve the summarization pipeline. The goal was not only to identify relevant medical terms from each case report, but also to determine whether these terms could provide useful contextual support during summary generation. For this purpose, we compared three keyword extraction approaches: spaCy [18], ClinicalBERT [19], and QuickUMLS [6]. These methods were selected to represent different levels of linguistic and domain-specific grounding. SpaCy was included as a lightweight general-purpose baseline, relying on linguistic processing and named entity recognition to identify relevant terms with low computational cost. ClinicalBERT was tested as a neural domain-adapted alternative, motivated by previous BioASQ work showing that fine-tuned BERT-based biomedical models can achieve strong performance in biomedical named entity recognition tasks. In particular, Pamio and Di Nunzio [20] compared CRF and BERT-based approaches for biomedical NER and relation extraction, reporting that fine-tuned BERT models outperformed their CRF baselines for the NER subtask, with biosyn-sapbert-bc2gn obtaining the best submitted NER performance in their system. Such a finding suggested that specialized models could be useful for identifying clinically relevant terms",
+          "source_id": "S6",
+          "rank": 6
+        }
+      ],
+      "manual_review": "Pending: verify factual claims and page support against expected_answer.",
+      "expected_answer": null,
+      "retrieved_pages": [
+        [
+          "paper2",
+          1
+        ],
+        [
+          "paper2",
+          2
+        ],
+        [
+          "paper10",
+          3
+        ],
+        [
+          "paper38",
+          1
+        ],
+        [
+          "paper10",
+          4
+        ],
+        [
+          "paper32",
+          6
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "hit": 1.0,
+          "reciprocal_rank": 1.0,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 1.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 0.3333333333333333,
+          "hit": 1.0,
+          "reciprocal_rank": 1.0,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.46927872602275644
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 0.3333333333333333,
+          "hit": 1.0,
+          "reciprocal_rank": 1.0,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.46927872602275644
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 9.549
+    },
+    {
+      "id": "control-1",
+      "category": "paper",
+      "question": "How does Synergy14 differ from conventional biomedical question answering?",
+      "gold_pages": [
+        [
+          "paper1",
+          1
+        ]
+      ],
+      "kind": "content",
+      "answer": "Synergy14 differs from task 14b by focusing on QA about developing biomedical topics where answers may be uncertain. [S1][S2]\n\nThe Synergy14 task was designed to encourage collaboration between biomedical experts and automated question-answering systems. [S2][S3]",
+      "supported": true,
+      "sources": [
+        {
+          "document_id": "paper1",
+          "page": 1,
+          "chunk_id": "5b9a2f963ac046bc4cb2c59104ffe59fa63cc1a851b4f9e7966799d17d9ad7a2",
+          "url": "https://clef-staging.pages.dev/paper1.pdf",
+          "proceedings_pages": "1-19",
+          "start_char": 0,
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "end_char": 1397,
+          "filename": "paper1.pdf",
+          "title": "Overview of BioASQ Tasks 14b and Synergy14 in CLEF2026",
+          "id": "5b9a2f963ac046bc4cb2c59104ffe59fa63cc1a851b4f9e7966799d17d9ad7a2",
+          "text": "Overview of BioASQ Tasks 14b and Synergy14 in CLEF2026 Anastasios Nentidis1, Georgios Katsimpras 1, Anastasia Krithara 1 and Georgios Paliouras 1 1NCSR Demokritos, Athens, Greece Abstract This paper provides an overview of the Question Answering (QA) tasks in the fourteenth edition of the BioASQ challenge (BioASQ 14), on large-scale biomedical semantic indexing and QA, which is organised as part of the Conference and Labs of the Evaluation Forum (CLEF) 2026. Over more than a decade, BioASQ has acted as a central venue for advancing the state-of-the-art in semantic indexing, information extraction, information retrieval, and QA in biomedicine. This year, 48 teams participated in the biomedical QA tasks 14b, and Synergy14, developing more than 150 systems. In particular, 45 of them took part in task 14b, on biomedical semantic QA, and 7 on task Synergy14, on QA about developing biomedical topics where the questions may still miss a definite answer. The strong performance reached by several of the participating systems in the QA tasks of BioASQ 14 confirms the steady progress of state-of-the-art methods in the field, consistent with earlier editions of the tasks. Keywords Biomedical knowledge, Semantic Indexing, Question Answering 1. Introduction This paper gives an overview of the fourteenth BioASQ challenge (2026), with a particular focus on the shared tasks 14b and Synergy14",
+          "source_id": "S1",
+          "rank": 1
+        },
+        {
+          "proceedings_pages": "1-19",
+          "title": "Overview of BioASQ Tasks 14b and Synergy14 in CLEF2026",
+          "chunk_id": "91f4e59d037748a0482e19101c130c70d49cd4f2470020bc8c5936364b383bc2",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "page": 2,
+          "filename": "paper1.pdf",
+          "end_char": 4009,
+          "url": "https://clef-staging.pages.dev/paper1.pdf",
+          "document_id": "paper1",
+          "start_char": 3194,
+          "id": "91f4e59d037748a0482e19101c130c70d49cd4f2470020bc8c5936364b383bc2",
+          "text": ". In Phase A, the participants had to locate and submit relevant elements from designated resources, namely PubMed/MEDLINE articles and snippets extracted from those articles. The same questions were considered in phase A+, where the participating systems had to returnexact answers, i.e. entity names or short phrases, andideal answers, i.e. natural language summaries of the requested information. Finally, in phase B, manually selected relevant articles and snippets for these questions were also made available, and the participating systems were again asked to provideexact answersandideal answers. 2.2. Synergy14 Task First introduced in the ninth BioASQ edition [15], the Synergy task was designed to encourage collaboration between biomedical experts working on COVID-19 and the automated question-answering",
+          "source_id": "S2",
+          "rank": 2
+        },
+        {
+          "proceedings_pages": "1-19",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "chunk_id": "5a8d35540565a81f163ecaf0c101771430aa655fa70b27bc4758d7beec614de6",
+          "page": 7,
+          "url": "https://clef-staging.pages.dev/paper1.pdf",
+          "start_char": 2395,
+          "document_id": "paper1",
+          "end_char": 3551,
+          "title": "Overview of BioASQ Tasks 14b and Synergy14 in CLEF2026",
+          "filename": "paper1.pdf",
+          "id": "5a8d35540565a81f163ecaf0c101771430aa655fa70b27bc4758d7beec614de6",
+          "text": ". This latter approach featured a supervisor that dynamically decomposed questions and dispatched specialized sub-agents equipped with domain-specific information and internal reasoning loops to generate answers. The DMIS systems from Korea University employed a question-type-specific LLM framework, incorporating Chain-of-Thought, in-context learning, and a multi-agent architecture (extraction, generation, verification, and aggregation). The CSA-IISR systems from ChingShin High School/Academy utilized a feedback-driven automated prompt optimization architecture across multiple LLMs. 3.2. Synergy14 Task In the fourteenth edition of BioASQ, seven teams took part in the Synergy task (Synergy14). These teams submitted 79 runs from 18 distinct systems. Four of these teams also participated in task 14b, while the remaining three focused exclusively on task Synergy14. An overview of the systems and approaches used by the Synergy14 teams for which system information was available is given in Table 4. Table 4 Systems and their approaches for task Synergy. Systems for which no description was available at the time of writing are omitted. System Ref",
+          "source_id": "S3",
+          "rank": 3
+        }
+      ],
+      "chat_model": "gemma3:4b",
+      "chat_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+      "retrieved_sources": [
+        {
+          "document_id": "paper1",
+          "page": 1,
+          "chunk_id": "5b9a2f963ac046bc4cb2c59104ffe59fa63cc1a851b4f9e7966799d17d9ad7a2",
+          "url": "https://clef-staging.pages.dev/paper1.pdf",
+          "proceedings_pages": "1-19",
+          "start_char": 0,
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "end_char": 1397,
+          "filename": "paper1.pdf",
+          "title": "Overview of BioASQ Tasks 14b and Synergy14 in CLEF2026",
+          "id": "5b9a2f963ac046bc4cb2c59104ffe59fa63cc1a851b4f9e7966799d17d9ad7a2",
+          "text": "Overview of BioASQ Tasks 14b and Synergy14 in CLEF2026 Anastasios Nentidis1, Georgios Katsimpras 1, Anastasia Krithara 1 and Georgios Paliouras 1 1NCSR Demokritos, Athens, Greece Abstract This paper provides an overview of the Question Answering (QA) tasks in the fourteenth edition of the BioASQ challenge (BioASQ 14), on large-scale biomedical semantic indexing and QA, which is organised as part of the Conference and Labs of the Evaluation Forum (CLEF) 2026. Over more than a decade, BioASQ has acted as a central venue for advancing the state-of-the-art in semantic indexing, information extraction, information retrieval, and QA in biomedicine. This year, 48 teams participated in the biomedical QA tasks 14b, and Synergy14, developing more than 150 systems. In particular, 45 of them took part in task 14b, on biomedical semantic QA, and 7 on task Synergy14, on QA about developing biomedical topics where the questions may still miss a definite answer. The strong performance reached by several of the participating systems in the QA tasks of BioASQ 14 confirms the steady progress of state-of-the-art methods in the field, consistent with earlier editions of the tasks. Keywords Biomedical knowledge, Semantic Indexing, Question Answering 1. Introduction This paper gives an overview of the fourteenth BioASQ challenge (2026), with a particular focus on the shared tasks 14b and Synergy14",
+          "source_id": "S1",
+          "rank": 1
+        },
+        {
+          "proceedings_pages": "1-19",
+          "title": "Overview of BioASQ Tasks 14b and Synergy14 in CLEF2026",
+          "chunk_id": "91f4e59d037748a0482e19101c130c70d49cd4f2470020bc8c5936364b383bc2",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "page": 2,
+          "filename": "paper1.pdf",
+          "end_char": 4009,
+          "url": "https://clef-staging.pages.dev/paper1.pdf",
+          "document_id": "paper1",
+          "start_char": 3194,
+          "id": "91f4e59d037748a0482e19101c130c70d49cd4f2470020bc8c5936364b383bc2",
+          "text": ". In Phase A, the participants had to locate and submit relevant elements from designated resources, namely PubMed/MEDLINE articles and snippets extracted from those articles. The same questions were considered in phase A+, where the participating systems had to returnexact answers, i.e. entity names or short phrases, andideal answers, i.e. natural language summaries of the requested information. Finally, in phase B, manually selected relevant articles and snippets for these questions were also made available, and the participating systems were again asked to provideexact answersandideal answers. 2.2. Synergy14 Task First introduced in the ninth BioASQ edition [15], the Synergy task was designed to encourage collaboration between biomedical experts working on COVID-19 and the automated question-answering",
+          "source_id": "S2",
+          "rank": 2
+        },
+        {
+          "proceedings_pages": "1-19",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "chunk_id": "5a8d35540565a81f163ecaf0c101771430aa655fa70b27bc4758d7beec614de6",
+          "page": 7,
+          "url": "https://clef-staging.pages.dev/paper1.pdf",
+          "start_char": 2395,
+          "document_id": "paper1",
+          "end_char": 3551,
+          "title": "Overview of BioASQ Tasks 14b and Synergy14 in CLEF2026",
+          "filename": "paper1.pdf",
+          "id": "5a8d35540565a81f163ecaf0c101771430aa655fa70b27bc4758d7beec614de6",
+          "text": ". This latter approach featured a supervisor that dynamically decomposed questions and dispatched specialized sub-agents equipped with domain-specific information and internal reasoning loops to generate answers. The DMIS systems from Korea University employed a question-type-specific LLM framework, incorporating Chain-of-Thought, in-context learning, and a multi-agent architecture (extraction, generation, verification, and aggregation). The CSA-IISR systems from ChingShin High School/Academy utilized a feedback-driven automated prompt optimization architecture across multiple LLMs. 3.2. Synergy14 Task In the fourteenth edition of BioASQ, seven teams took part in the Synergy task (Synergy14). These teams submitted 79 runs from 18 distinct systems. Four of these teams also participated in task 14b, while the remaining three focused exclusively on task Synergy14. An overview of the systems and approaches used by the Synergy14 teams for which system information was available is given in Table 4. Table 4 Systems and their approaches for task Synergy. Systems for which no description was available at the time of writing are omitted. System Ref",
+          "source_id": "S3",
+          "rank": 3
+        },
+        {
+          "title": "Overview of BioASQ Tasks 14b and Synergy14 in CLEF2026",
+          "proceedings_pages": "1-19",
+          "chunk_id": "39ed9ca8100830e6a94d680e4becd0b9c7590b737aa9cc28c7a55eda22ccff68",
+          "start_char": 0,
+          "document_id": "paper1",
+          "filename": "paper1.pdf",
+          "page": 3,
+          "url": "https://clef-staging.pages.dev/paper1.pdf",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "end_char": 1200,
+          "id": "39ed9ca8100830e6a94d680e4becd0b9c7590b737aa9cc28c7a55eda22ccff68",
+          "text": "systems participating in BioASQ. Its central goal is to establish a synergy in which experts evaluate the systems’ responses and this feedback is then used to refine the systems responses in an iterative fashion [16]. The task remained focused on COVID-19 in the tenth BioASQ edition [17], and from the following editions onward it was broadened to cover more developing biomedical topics [18, 19, 20]. As depicted in Figure 1, the competing systems first provide their responses to open questions on emerging topics. These responses, together with relevant documents and snippets, are then assessed by the experts. The experts subsequently return feedback to the systems and address any new or pending questions. Figure 1:The iterative dialogue between the experts and the systems in the BioASQ Synergy task on question answering for open developing topics. As in previous years, this edition of the Synergy task (Synergy14) was organised into four rounds, one every two weeks, and addressed emerging biomedical topics, drawing on relevant documents from the current PubMed version [14, 21, 13]. As in earlier versions, the questions were open-ended and their answers could be more volatile [22, 23]",
+          "source_id": "S4",
+          "rank": 4
+        },
+        {
+          "filename": "paper1.pdf",
+          "page": 13,
+          "title": "Overview of BioASQ Tasks 14b and Synergy14 in CLEF2026",
+          "url": "https://clef-staging.pages.dev/paper1.pdf",
+          "proceedings_pages": "1-19",
+          "document_id": "paper1",
+          "end_char": 2690,
+          "start_char": 2244,
+          "chunk_id": "1c7738ad4e0f3efd8235c91594bee86422c2d5b1a3249dfd8261416db3956dac",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "id": "1c7738ad4e0f3efd8235c91594bee86422c2d5b1a3249dfd8261416db3956dac",
+          "text": ". In total, after the four rounds of Synergy14, enough relevant material was identified to answer 61 of the 63 new questions (about 97%), along with three additional questions carried over from the previous version of the task. In addition, for 48 questions (about 73%), the systems provided at least oneideal answerthat was considered of ground-truth quality by the respective expert. 6https://participants-area.bioasq.org/results/synergy_v2026/",
+          "source_id": "S5",
+          "rank": 5
+        },
+        {
+          "chunk_id": "194a8a767b6e68d66f1fe947e7e4527c29ec2afe7f7500099e860e768c5c0bb4",
+          "end_char": 1905,
+          "page": 1,
+          "url": "https://clef-staging.pages.dev/paper1.pdf",
+          "title": "Overview of BioASQ Tasks 14b and Synergy14 in CLEF2026",
+          "filename": "paper1.pdf",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "start_char": 1177,
+          "proceedings_pages": "1-19",
+          "document_id": "paper1",
+          "id": "194a8a767b6e68d66f1fe947e7e4527c29ec2afe7f7500099e860e768c5c0bb4",
+          "text": ". Keywords Biomedical knowledge, Semantic Indexing, Question Answering 1. Introduction This paper gives an overview of the fourteenth BioASQ challenge (2026), with a particular focus on the shared tasks 14b and Synergy14. We outline the datasets that were used to train and evaluate the participating systems. Tasks 14b and Synergy14, which ran from March to May and from January to March 2026, respectively, are detailed in Section 2. Section 3 offers a short summary of the participation in these two tasks. A more detailed analysis of the approaches adopted by the participating systems will appear in the proceedings of the fourteenth BioASQ workshop [1]. The paper closes with a brief discussion of our main observations. 2",
+          "source_id": "S6",
+          "rank": 6
+        }
+      ],
+      "manual_review": "Pending: verify factual claims and page support against expected_answer.",
+      "expected_answer": null,
+      "retrieved_pages": [
+        [
+          "paper1",
+          1
+        ],
+        [
+          "paper1",
+          2
+        ],
+        [
+          "paper1",
+          7
+        ],
+        [
+          "paper1",
+          3
+        ],
+        [
+          "paper1",
+          13
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 1.0,
+          "average_precision": 1.0,
+          "ndcg": 1.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 1.0,
+          "average_precision": 1.0,
+          "ndcg": 1.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 1.0,
+          "average_precision": 1.0,
+          "ndcg": 1.0
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 9.245
+    },
+    {
+      "id": "control-2",
+      "category": "paper",
+      "question": "How many languages does MultiClinSum-2 cover, and what does it summarize?",
+      "gold_pages": [
+        [
+          "paper2",
+          1
+        ]
+      ],
+      "kind": "content",
+      "answer": "MultiClinSum-2 covers 15 languages: English, Spanish, French, Portuguese, Italian, Russian, Catalan, Norwegian, Danish, Romanian, German, Greek, Dutch, Czech, and Swedish. [S2]\n\nMultiClinSum-2 summarizes clinical case reports. [S1][S2]\n\nThe datasets for MultiClinSum-2 contain around 26,000 full-text clinical case reports paired with reference summaries. [S2]",
+      "supported": true,
+      "sources": [
+        {
+          "title": "Overview of MultiClinSum-2 at CLEF 2026: Data, Evaluation, and Results for Multilingual Clinical Case Report Summarization Across 15 Languages",
+          "end_char": 1117,
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "filename": "paper2.pdf",
+          "url": "https://clef-staging.pages.dev/paper2.pdf",
+          "chunk_id": "5a181deefcc6cb7c54e78b51c1c622684131a3c5ed3533efd3578696a3e3edea",
+          "document_id": "paper2",
+          "start_char": 0,
+          "proceedings_pages": "20-64",
+          "page": 1,
+          "id": "5a181deefcc6cb7c54e78b51c1c622684131a3c5ed3533efd3578696a3e3edea",
+          "text": "Overview of MultiClinSum-2 at CLEF 2026: Data, Evaluation, and Results for Multilingual Clinical Case Report Summarization Across 15 Languages Miguel Rodríguez-Ortega1,*, Eduard Rodríguez-López 1, Salvador Lima-López 1, Audrey Mash1 and Martin Krallinger 1 1Barcelona Supercomputing Center, Plaça Eusebi Güell, 1-3, 08034 Barcelona, Spain Abstract Rapid digitalization of healthcare systems has led to an unprecedented accumulation of clinical documentation across diverse sources, including clinical case reports, discharge summaries, laboratory results, and diagnostic documents, generating large volumes of both structured and unstructured data that present significant challenges for efficient processing. Among these, clinical case reports are of particular interest, as they document individual patient histories in rich detail, describing patient demographics, symptoms, clinical findings, procedures, and follow-up information. Despite their clinical value, the dense and lengthy nature of these documents makes efficient information extraction and interpretation a demanding task for healthcare professionals",
+          "source_id": "S1",
+          "rank": 1
+        },
+        {
+          "end_char": 2500,
+          "page": 3,
+          "filename": "paper2.pdf",
+          "proceedings_pages": "20-64",
+          "chunk_id": "719b597a9b1ea1a6d2776b6be240e92c997b516422fae50332d3c48e643a0450",
+          "document_id": "paper2",
+          "start_char": 1195,
+          "url": "https://clef-staging.pages.dev/paper2.pdf",
+          "title": "Overview of MultiClinSum-2 at CLEF 2026: Data, Evaluation, and Results for Multilingual Clinical Case Report Summarization Across 15 Languages",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "id": "719b597a9b1ea1a6d2776b6be240e92c997b516422fae50332d3c48e643a0450",
+          "text": ". This additional evaluation framework assesses dimensions such as clinical coherence, hallucination, completeness, and preservation of key diagnostic and therapeutic information, going beyond surface-level string matching to capture the clinical fidelity of generated summaries. Task sub-tracks To promote the development of reliable clinical summarization models across diverse linguistic contexts, MultiClinSum-2 is organized into 15 independent language sub-tracks, one for each of the supported languages:MultiClinSum2-en(English),MultiClinSum2-es(Spanish),MultiClinSum2-fr(French), MultiClinSum2-pt(Portuguese),MultiClinSum2-it(Italian),MultiClinSum2-ru(Russian),MultiClinSum2ca(Catalan),MultiClinSum2-nb(Norwegian),MultiClinSum2-da(Danish),MultiClinSum2-ro(Romanian), MultiClinSum2-de(German),MultiClinSum2-el(Greek),MultiClinSum2-nl(Dutch),MultiClinSum2-cs (Czech), andMultiClinSum2-sv(Swedish). Each sub-track focused on the automatic summarization of clinical case reports in the given language and is evaluated independently, allowing for a precise assessment of system performance within each linguistic context. The task adopted a flexible participation mode, allowing teams to choose how many sub-tracks they want to participate in, with no requirement to submit results for all 15 languages",
+          "source_id": "S2",
+          "rank": 2
+        }
+      ],
+      "chat_model": "gemma3:4b",
+      "chat_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+      "retrieved_sources": [
+        {
+          "title": "Overview of MultiClinSum-2 at CLEF 2026: Data, Evaluation, and Results for Multilingual Clinical Case Report Summarization Across 15 Languages",
+          "end_char": 1117,
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "filename": "paper2.pdf",
+          "url": "https://clef-staging.pages.dev/paper2.pdf",
+          "chunk_id": "5a181deefcc6cb7c54e78b51c1c622684131a3c5ed3533efd3578696a3e3edea",
+          "document_id": "paper2",
+          "start_char": 0,
+          "proceedings_pages": "20-64",
+          "page": 1,
+          "id": "5a181deefcc6cb7c54e78b51c1c622684131a3c5ed3533efd3578696a3e3edea",
+          "text": "Overview of MultiClinSum-2 at CLEF 2026: Data, Evaluation, and Results for Multilingual Clinical Case Report Summarization Across 15 Languages Miguel Rodríguez-Ortega1,*, Eduard Rodríguez-López 1, Salvador Lima-López 1, Audrey Mash1 and Martin Krallinger 1 1Barcelona Supercomputing Center, Plaça Eusebi Güell, 1-3, 08034 Barcelona, Spain Abstract Rapid digitalization of healthcare systems has led to an unprecedented accumulation of clinical documentation across diverse sources, including clinical case reports, discharge summaries, laboratory results, and diagnostic documents, generating large volumes of both structured and unstructured data that present significant challenges for efficient processing. Among these, clinical case reports are of particular interest, as they document individual patient histories in rich detail, describing patient demographics, symptoms, clinical findings, procedures, and follow-up information. Despite their clinical value, the dense and lengthy nature of these documents makes efficient information extraction and interpretation a demanding task for healthcare professionals",
+          "source_id": "S1",
+          "rank": 1
+        },
+        {
+          "end_char": 2500,
+          "page": 3,
+          "filename": "paper2.pdf",
+          "proceedings_pages": "20-64",
+          "chunk_id": "719b597a9b1ea1a6d2776b6be240e92c997b516422fae50332d3c48e643a0450",
+          "document_id": "paper2",
+          "start_char": 1195,
+          "url": "https://clef-staging.pages.dev/paper2.pdf",
+          "title": "Overview of MultiClinSum-2 at CLEF 2026: Data, Evaluation, and Results for Multilingual Clinical Case Report Summarization Across 15 Languages",
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "id": "719b597a9b1ea1a6d2776b6be240e92c997b516422fae50332d3c48e643a0450",
+          "text": ". This additional evaluation framework assesses dimensions such as clinical coherence, hallucination, completeness, and preservation of key diagnostic and therapeutic information, going beyond surface-level string matching to capture the clinical fidelity of generated summaries. Task sub-tracks To promote the development of reliable clinical summarization models across diverse linguistic contexts, MultiClinSum-2 is organized into 15 independent language sub-tracks, one for each of the supported languages:MultiClinSum2-en(English),MultiClinSum2-es(Spanish),MultiClinSum2-fr(French), MultiClinSum2-pt(Portuguese),MultiClinSum2-it(Italian),MultiClinSum2-ru(Russian),MultiClinSum2ca(Catalan),MultiClinSum2-nb(Norwegian),MultiClinSum2-da(Danish),MultiClinSum2-ro(Romanian), MultiClinSum2-de(German),MultiClinSum2-el(Greek),MultiClinSum2-nl(Dutch),MultiClinSum2-cs (Czech), andMultiClinSum2-sv(Swedish). Each sub-track focused on the automatic summarization of clinical case reports in the given language and is evaluated independently, allowing for a precise assessment of system performance within each linguistic context. The task adopted a flexible participation mode, allowing teams to choose how many sub-tracks they want to participate in, with no requirement to submit results for all 15 languages",
+          "source_id": "S2",
+          "rank": 2
+        },
+        {
+          "chunk_id": "9cfd24ae9aec1b821c316cc357b0ea4c68a933e82b99b538b489c2a9cda2efe0",
+          "proceedings_pages": "20-64",
+          "page": 5,
+          "start_char": 1117,
+          "document_id": "paper2",
+          "end_char": 2397,
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "url": "https://clef-staging.pages.dev/paper2.pdf",
+          "filename": "paper2.pdf",
+          "title": "Overview of MultiClinSum-2 at CLEF 2026: Data, Evaluation, and Results for Multilingual Clinical Case Report Summarization Across 15 Languages",
+          "id": "9cfd24ae9aec1b821c316cc357b0ea4c68a933e82b99b538b489c2a9cda2efe0",
+          "text": ". Table 1 Descriptive statistics per language of MultiClinsum-2 dataset. Mean Word Count Mean Sentence Count Language Nr. Pairs Full Case Summary Full Case Summary Comp. Ratio Catalan (ca) 27.699 604.80 118.56 27.49 5.590.23±0.13 Czech (cs) 27.488 469.89 86.37 30.78 5.730.21±0.13 Danish (da) 27.652 485.14 93.76 28.75 5.700.22±0.17 German (de) 27.424 510.20 96.89 30.47 5.820.22±0.17 Greek (el) 26.749 547.05 100.84 29.53 5.620.22±0.22 English (en) 27.943 528.72 98.75 28.41 5.590.22±0.13 Spanish (es) 27.743 591.95 116.16 27.57 5.590.23±0.13 French (fr) 27.455 615.43 119.87 27.69 5.580.23±0.14 Italian (it) 27.553 572.88 113.19 27.46 5.580.23±0.13 Norwegian (nb) 27.609 485.48 95.27 28.28 5.650.23±0.61 Dutch (nl) 27.587 511.66 100.19 27.11 5.580.23±0.13 Portuguese (pt) 27.593 551.87 108.86 27.22 5.580.23±0.13 Romanian (ro) 27.579 551.83 110.71 26.94 5.580.23±0.14 Russian (ru) 27.086 481.95 88.55 29.66 5.580.21±0.16 Swedish (sv) 27.594 459.82 88.72 27.53 5.590.22±0.13 Figure 2:Word count distribution per language for full clinical cases (left) and their corresponding reference summaries (right). The red line indicates the median value. French shows the highest median word count across both full cases and summaries, while Czech and Swedish tend to indicate the lowest.",
+          "source_id": "S3",
+          "rank": 3
+        },
+        {
+          "url": "https://clef-staging.pages.dev/paper151.pdf",
+          "start_char": 0,
+          "track": "eRisk: Early Risk Prediction on the Internet",
+          "proceedings_pages": "2036-2050",
+          "chunk_id": "612c4493a0ba7ae39c149c6415c6c87409c0dbda143a5736fa0c215eaf0134a0",
+          "document_id": "paper151",
+          "filename": "paper151.pdf",
+          "end_char": 728,
+          "page": 11,
+          "title": "upb-uottawa at eRisk@CLEF 2026: Detecting Depression Through LLM Persona Conversations",
+          "id": "612c4493a0ba7ae39c149c6415c6c87409c0dbda143a5736fa0c215eaf0134a0",
+          "text": "Module-based Question Bank— Modules M0–M5 M0 — BaselineTwo-week reference window 1.To ground us, what does a typical good week look like for you, when things are going well? 2. Now thinking strictly about the past two weeks, what has felt most different from that usual version of you? 3. If you had to summarize the last two weeks in three words, what would they be, and why those words? M1 — Mood & AffectSadness, Loss of Pleasure, Crying, Irritability, Loss of Interest 1.Across most days recently, what has your emotional tone been like from morning to evening? 2.What moments, if any, still feel genuinely enjoyable or absorbing, even briefly? 3.When something good happens, how much does it register for you emotionally? 4",
+          "source_id": "S4",
+          "rank": 4
+        },
+        {
+          "url": "https://clef-staging.pages.dev/paper2.pdf",
+          "start_char": 0,
+          "end_char": 1195,
+          "track": "BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering",
+          "page": 3,
+          "chunk_id": "73d0c6da60e45701ffc1e775cf1840d075029ef37316f3bb3d192996e08c25b1",
+          "title": "Overview of MultiClinSum-2 at CLEF 2026: Data, Evaluation, and Results for Multilingual Clinical Case Report Summarization Across 15 Languages",
+          "document_id": "paper2",
+          "proceedings_pages": "20-64",
+          "filename": "paper2.pdf",
+          "id": "73d0c6da60e45701ffc1e775cf1840d075029ef37316f3bb3d192996e08c25b1",
+          "text": "Building on the first edition, MultiClinSum [14], MultiClinSum-2 substantially expands the language coverage to 15 languages: English, Spanish, French, Portuguese, Italian, Russian, Catalan, Norwegian, Danish, Romanian, German, Greek, Dutch, Czech, and Swedish. This expansion reflects the need to develop and evaluate summarization approaches that are robust across diverse linguistic contexts, including both high-resource and lower-resource languages in the biomedical domain. Participants were provided with two dataset splits, a train set to develop their systems containing around 26,000 full-text clinical case reports paired with reference summaries, and a test set of 1,000 full-cases to evaluate their systems by generating summaries from them. The evaluation framework presents another notable novelty for this second edition. The framework combines two complementary assessment strategies. Alongside established automatic metrics also implemented in the first edition (ROUGE-based for lexical overlap and BERTScore for semantic similarity), MultiClinSum-2 introduces a novel LLM-as-judge system, specifically designed to evaluate information retention and loss in generated summaries",
+          "source_id": "S5",
+          "rank": 5
+        },
+        {
+          "url": "https://clef-staging.pages.dev/paper151.pdf",
+          "document_id": "paper151",
+          "proceedings_pages": "2036-2050",
+          "page": 13,
+          "end_char": 1318,
+          "filename": "paper151.pdf",
+          "track": "eRisk: Early Risk Prediction on the Internet",
+          "chunk_id": "c6e83ef47d9adc35ffd69c072b94424f36dc1483279db51697c9c0c17ed4d185",
+          "title": "upb-uottawa at eRisk@CLEF 2026: Detecting Depression Through LLM Persona Conversations",
+          "start_char": 0,
+          "id": "c6e83ef47d9adc35ffd69c072b94424f36dc1483279db51697c9c0c17ed4d185",
+          "text": "Flat Sequential Question List— 28 questions covering all 21 BDI-II symptom dimensions 1. Thank you for coming in today. What changes in your life or routine recently made you feel it was time to talk to someone? 2. Thinking specifically about the past two weeks, in what ways have you felt unlike your usual self emotionally or mentally? 3.Of everything you have been facing recently, what feels most difficult to get through in an ordinary day? 4. Across most days in the last two weeks, which best describes your emotional tone: sadness, irritability, or feeling emotionally flat? Which tends to be strongest? 5. Looking back over the past 14 days, on how many days did you feel low, discouraged, or emotionally weighed down for much of the day? 6. On those harder days, does that feeling lift on its own after a while, or does it remain present until something changes in your routine? 7. What activities usually bring you enjoyment or a sense of reward, and how has your experience of them changed recently? 8. When you do those activities now, do you still feel pleasure in the moment, and afterward do you feel any lift in mood, or does it remain emotionally flat? 9. How has your energy and motivation been when starting everyday tasks like getting ready, replying to messages, or beginning responsibilities? 10",
+          "source_id": "S6",
+          "rank": 6
+        }
+      ],
+      "manual_review": "Pending: verify factual claims and page support against expected_answer.",
+      "expected_answer": null,
+      "retrieved_pages": [
+        [
+          "paper2",
+          1
+        ],
+        [
+          "paper2",
+          3
+        ],
+        [
+          "paper2",
+          5
+        ],
+        [
+          "paper151",
+          11
+        ],
+        [
+          "paper151",
+          13
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 1.0,
+          "average_precision": 1.0,
+          "ndcg": 1.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 1.0,
+          "average_precision": 1.0,
+          "ndcg": 1.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 1.0,
+          "average_precision": 1.0,
+          "ndcg": 1.0
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 10.199
+    }
+  ],
+  "summary": {
+    "cases_run": 5,
+    "errors": 0,
+    "retrieval_passed": 2,
+    "retrieval_eligible": 5,
+    "retrieval_checked": 5,
+    "retrieval_metrics": {
+      "1": {
+        "precision": 0.8,
+        "recall": 0.5666666666666667,
+        "hit_rate": 0.8,
+        "mrr": 0.8,
+        "map": 0.5666666666666667,
+        "ndcg": 0.8
+      },
+      "3": {
+        "precision": 0.26666666666666666,
+        "recall": 0.5666666666666667,
+        "hit_rate": 0.8,
+        "mrr": 0.8,
+        "map": 0.5666666666666667,
+        "ndcg": 0.616485183757643
+      },
+      "6": {
+        "precision": 0.13333333333333333,
+        "recall": 0.5666666666666667,
+        "hit_rate": 0.8,
+        "mrr": 0.8,
+        "map": 0.5666666666666667,
+        "ndcg": 0.616485183757643
+      }
+    },
+    "catalog_passed": 0,
+    "abstention_passed": 0,
+    "answerable_questions_supported": 5,
+    "manual_claim_review": "Required; automatic checks do not establish factual correctness.",
+    "retrieval_unscored": 0
+  }
+}

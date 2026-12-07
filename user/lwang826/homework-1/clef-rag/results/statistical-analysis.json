@@ -1,0 +1,184 @@
+{
+  "custom": {
+    "Paper Recall@6": {
+      "baseline": 0.7666666666666666,
+      "diversified": 0.8666666666666668,
+      "difference": 0.1,
+      "ci95": [
+        0.0,
+        0.3
+      ]
+    },
+    "Paper Precision@6": {
+      "baseline": 0.65,
+      "diversified": 0.45,
+      "difference": -0.2,
+      "ci95": [
+        -0.4666666666666667,
+        0.0
+      ]
+    },
+    "Page Recall@3": {
+      "baseline": 0.5666666666666667,
+      "diversified": 0.5666666666666667,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "Page Recall@6": {
+      "baseline": 0.5666666666666667,
+      "diversified": 0.7666666666666666,
+      "difference": 0.2,
+      "ci95": [
+        0.0,
+        0.4
+      ]
+    },
+    "MAP@6": {
+      "baseline": 0.5666666666666667,
+      "diversified": 0.6366666666666667,
+      "difference": 0.06999999999999999,
+      "ci95": [
+        0.0,
+        0.16999999999999998
+      ]
+    },
+    "nDCG@6": {
+      "baseline": 0.616485183757643,
+      "diversified": 0.7167383508260203,
+      "difference": 0.10025316706837743,
+      "ci95": [
+        0.0,
+        0.20588041609741384
+      ]
+    },
+    "Distinct papers": {
+      "baseline": 2.2,
+      "diversified": 3.2,
+      "difference": 1.0,
+      "ci95": [
+        0.2,
+        1.8
+      ]
+    }
+  },
+  "expanded": {
+    "Paper Recall@6": {
+      "baseline": 0.8916666666666666,
+      "diversified": 0.9666666666666666,
+      "difference": 0.075,
+      "ci95": [
+        0.0,
+        0.15
+      ]
+    },
+    "Paper Precision@6": {
+      "baseline": 0.9166666666666666,
+      "diversified": 0.7041666666666666,
+      "difference": -0.2125,
+      "ci95": [
+        -0.30416666666666664,
+        -0.12500000000000003
+      ]
+    },
+    "Page Recall@3": {
+      "baseline": 0.4916666666666667,
+      "diversified": 0.5666666666666667,
+      "difference": 0.075,
+      "ci95": [
+        0.0,
+        0.15
+      ]
+    },
+    "Page Recall@6": {
+      "baseline": 0.6749999999999999,
+      "diversified": 0.6749999999999999,
+      "difference": 0.0,
+      "ci95": [
+        -0.1,
+        0.1
+      ]
+    },
+    "MAP@6": {
+      "baseline": 0.5475,
+      "diversified": 0.5750000000000001,
+      "difference": 0.02749999999999999,
+      "ci95": [
+        -0.01583333333333333,
+        0.07499999999999998
+      ]
+    },
+    "nDCG@6": {
+      "baseline": 0.6334956284272808,
+      "diversified": 0.6452289305315567,
+      "difference": 0.011733302104276089,
+      "ci95": [
+        -0.0373056662921121,
+        0.061156958679331394
+      ]
+    },
+    "Distinct papers": {
+      "baseline": 1.9,
+      "diversified": 2.85,
+      "difference": 0.95,
+      "ci95": [
+        0.55,
+        1.35
+      ]
+    }
+  },
+  "supplementary_analysis": {
+    "gold_paper_counts": {
+      "2": 11,
+      "1": 5,
+      "3": 4
+    },
+    "baseline": {
+      "observed_precision": 0.9166666666666666,
+      "mean_precision_ceiling": 0.9333333333333332,
+      "mean_normalized_precision": 0.9833333333333332,
+      "ratio_of_means": 0.9821428571428572
+    },
+    "diversified": {
+      "observed_precision": 0.7041666666666666,
+      "mean_precision_ceiling": 0.7208333333333333,
+      "mean_normalized_precision": 0.9833333333333332,
+      "ratio_of_means": 0.9768786127167629
+    },
+    "sign_tests": {
+      "Paper Recall@6": {
+        "improved": 3,
+        "worsened": 0,
+        "tied": 17,
+        "p_value": 0.25
+      },
+      "Page Recall@3": {
+        "improved": 3,
+        "worsened": 0,
+        "tied": 17,
+        "p_value": 0.25
+      },
+      "Page Recall@6": {
+        "improved": 2,
+        "worsened": 2,
+        "tied": 16,
+        "p_value": 1.0
+      }
+    },
+    "recall_headroom": {
+      "baseline_recall": 0.8916666666666666,
+      "available_headroom": 0.10833333333333339,
+      "observed_gain": 0.07499999999999996,
+      "fraction_recovered": 0.6923076923076915
+    },
+    "generation_sign_test": {
+      "improved": 0,
+      "worsened": 2,
+      "tied": 18,
+      "p_value": 0.5
+    },
+    "random_error_placement_probability": 0.19298245614035087
+  }
+}

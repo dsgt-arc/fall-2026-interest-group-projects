@@ -1,0 +1,181 @@
+[
+  {
+    "id": "expanded-01",
+    "category": "synthesis",
+    "question": "Compare how SynapFlow and Wang's multistage biomedical retrieval system process candidates after hybrid retrieval.",
+    "gold_sources": [
+      {"paper": "paper18", "pages": [3]},
+      {"paper": "paper49", "pages": [2]}
+    ]
+  },
+  {
+    "id": "expanded-02",
+    "category": "synthesis",
+    "question": "Compare how iterative keyword refinement and MeSH-based knowledge expansion address the limitations of biomedical keyword retrieval.",
+    "gold_sources": [
+      {"paper": "paper7", "pages": [1]},
+      {"paper": "paper44", "pages": [1]}
+    ]
+  },
+  {
+    "id": "expanded-03",
+    "category": "synthesis",
+    "question": "Compare the roles of LLM agents in the biomedical question-answering systems developed by Leekha et al. and the BIT.UA team.",
+    "gold_sources": [
+      {"paper": "paper24", "pages": [1]},
+      {"paper": "paper37", "pages": [1]}
+    ]
+  },
+  {
+    "id": "expanded-04",
+    "category": "paper",
+    "question": "What fusion strategy is applied after cross-encoder reranking in Wang's BioASQ Task 14b system?",
+    "gold_sources": [
+      {"paper": "paper49", "pages": [2]}
+    ]
+  },
+  {
+    "id": "expanded-05",
+    "category": "synthesis",
+    "question": "Compare how LSI_UNED and HSE NLP address the imbalance between positive and negative examples in nested biomedical relation extraction.",
+    "gold_sources": [
+      {"paper": "paper35", "pages": [1]},
+      {"paper": "paper46", "pages": [1]}
+    ]
+  },
+  {
+    "id": "expanded-06",
+    "category": "synthesis",
+    "question": "Compare the roles of transfer learning and domain-specific pretraining in the ELiRF-UPV and LSI_UNED relation extraction systems.",
+    "gold_sources": [
+      {"paper": "paper27", "pages": [1]},
+      {"paper": "paper35", "pages": [1]}
+    ]
+  },
+  {
+    "id": "expanded-07",
+    "category": "synthesis",
+    "question": "What methodological approaches were investigated by ELiRF-UPV, LSI_UNED, and HSE NLP to improve nested biomedical relation extraction?",
+    "gold_sources": [
+      {"paper": "paper27", "pages": [1]},
+      {"paper": "paper35", "pages": [1]},
+      {"paper": "paper46", "pages": [1]}
+    ]
+  },
+  {
+    "id": "expanded-08",
+    "category": "paper",
+    "question": "What three constraints does LSI_UNED use to reduce the candidate space for biomedical relation extraction?",
+    "gold_sources": [
+      {"paper": "paper35", "pages": [1]}
+    ]
+  },
+  {
+    "id": "expanded-09",
+    "category": "synthesis",
+    "question": "Compare the approaches used by InfoLab-FEUP and ixa-sum to improve multilingual clinical summarization.",
+    "gold_sources": [
+      {"paper": "paper32", "pages": [1]},
+      {"paper": "paper47", "pages": [1]}
+    ]
+  },
+  {
+    "id": "expanded-10",
+    "category": "paper",
+    "question": "How do conventional similarity metrics and LLM-based evaluation differ in their assessment of models in the ixa-sum study?",
+    "gold_sources": [
+      {"paper": "paper47", "pages": [1]}
+    ]
+  },
+  {
+    "id": "expanded-11",
+    "category": "synthesis",
+    "question": "Compare the model adaptation strategies used by UMUTeam and RaRaMi for Spanish and Romanian clinical summarization.",
+    "gold_sources": [
+      {"paper": "paper10", "pages": [1]},
+      {"paper": "paper28", "pages": [1]}
+    ]
+  },
+  {
+    "id": "expanded-12",
+    "category": "synthesis",
+    "question": "What limitations of conventional similarity metrics are revealed by the clinical summarization studies using mT5-small, RaRaMi, and ixa-sum?",
+    "gold_sources": [
+      {"paper": "paper20", "pages": [1]},
+      {"paper": "paper28", "pages": [1]},
+      {"paper": "paper47", "pages": [1]}
+    ]
+  },
+  {
+    "id": "expanded-13",
+    "category": "synthesis",
+    "question": "Compare the document-level classification approach of Baymax with the entity-level coding approach of LSI_UNED for Greek clinical records.",
+    "gold_sources": [
+      {"paper": "paper12", "pages": [1]},
+      {"paper": "paper34", "pages": [1]}
+    ]
+  },
+  {
+    "id": "expanded-14",
+    "category": "synthesis",
+    "question": "Compare how Baymax and Greek-ClinLinker incorporate structured biomedical terminology into their models.",
+    "gold_sources": [
+      {"paper": "paper12", "pages": [1]},
+      {"paper": "paper16", "pages": [1]}
+    ]
+  },
+  {
+    "id": "expanded-15",
+    "category": "synthesis",
+    "question": "What machine learning strategies have been investigated by Baymax, LSI_UNED, and the multi-component ensemble system for Greek ICD-10 clinical coding?",
+    "gold_sources": [
+      {"paper": "paper12", "pages": [1]},
+      {"paper": "paper34", "pages": [1]},
+      {"paper": "paper43", "pages": [1]}
+    ]
+  },
+  {
+    "id": "expanded-16",
+    "category": "paper",
+    "question": "Which six components are combined in the multi-component ensemble system for Greek cardiology ICD-10 classification?",
+    "gold_sources": [
+      {"paper": "paper43", "pages": [1]}
+    ]
+  },
+  {
+    "id": "expanded-17",
+    "category": "synthesis",
+    "question": "Compare how GetGut and NightSun address training data quality and model performance in gut-brain information extraction.",
+    "gold_sources": [
+      {"paper": "paper17", "pages": [1]},
+      {"paper": "paper25", "pages": [1]}
+    ]
+  },
+  {
+    "id": "expanded-18",
+    "category": "synthesis",
+    "question": "Compare the entity-linking strategies employed by NightSun and GutHub in the GutBrainIE challenge.",
+    "gold_sources": [
+      {"paper": "paper25", "pages": [1]},
+      {"paper": "paper39", "pages": [1]}
+    ]
+  },
+  {
+    "id": "expanded-19",
+    "category": "synthesis",
+    "question": "What strategies do GetGut, NightSun, and GutHub use to address challenges in biomedical relation extraction?",
+    "gold_sources": [
+      {"paper": "paper17", "pages": [1]},
+      {"paper": "paper25", "pages": [1]},
+      {"paper": "paper39", "pages": [1]}
+    ]
+  },
+  {
+    "id": "expanded-20",
+    "category": "paper",
+    "question": "Which data augmentation strategies were investigated for fine-tuning NuNER Zero in the GutBrainIE challenge, and which performed best?",
+    "gold_sources": [
+      {"paper": "paper26", "pages": [1]}
+    ]
+  }
+]
