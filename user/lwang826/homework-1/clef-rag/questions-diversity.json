@@ -1,0 +1,46 @@
+[
+  {
+    "id": "diversity-1",
+    "category": "synthesis",
+    "question": "How do lean local RAG systems and MedCascade differ in their biomedical information retrieval strategies?",
+    "gold_sources": [
+      {"paper": "paper6", "pages": [1]},
+      {"paper": "paper8", "pages": [1]}
+    ]
+  },
+  {
+    "id": "diversity-2",
+    "category": "synthesis",
+    "question": "Compare biomedical relation extraction and automated clinical diagnostic coding in terms of tasks and supported languages.",
+    "gold_sources": [
+      {"paper": "paper3", "pages": [1]},
+      {"paper": "paper4", "pages": [1]}
+    ]
+  },
+  {
+    "id": "diversity-3",
+    "category": "synthesis",
+    "question": "Compare the applications of NLP to clinical case report summarization, biomedical relation extraction, and clinical diagnostic coding.",
+    "gold_sources": [
+      {"paper": "paper2", "pages": [1]},
+      {"paper": "paper3", "pages": [1]},
+      {"paper": "paper4", "pages": [1]}
+    ]
+  },
+  {
+    "id": "control-1",
+    "category": "paper",
+    "question": "How does Synergy14 differ from conventional biomedical question answering?",
+    "gold_sources": [
+      {"paper": "paper1", "pages": [1]}
+    ]
+  },
+  {
+    "id": "control-2",
+    "category": "paper",
+    "question": "How many languages does MultiClinSum-2 cover, and what does it summarize?",
+    "gold_sources": [
+      {"paper": "paper2", "pages": [1]}
+    ]
+  }
+]
