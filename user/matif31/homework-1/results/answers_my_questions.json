@@ -1,0 +1,645 @@
+{
+  "judge_model": "gemma3:12b",
+  "judge_digest": "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3",
+  "runs": {
+    "baseline": {
+      "index_dir": "homework_1/clef-rag/index/baseline",
+      "results": [
+        {
+          "id": "mine-01",
+          "question": "In the ImageCLEF CT slice generation privacy subtask, how many exact duplicate slices were removed from the 10,000 provided lung CT slices, and how was the remaining data split?",
+          "expected_answer": "69 exact binary duplicates were removed, leaving 9,931 unique slices, split 80/20 into 7,945 training and 1,986 holdout images.",
+          "verdict": "error",
+          "error": "The question refers to an unknown track. Use clef-rag stats to list tracks.",
+          "score": 0.0,
+          "seconds": 1.3
+        },
+        {
+          "id": "mine-02",
+          "question": "Why did the DS@GT ARC team add a field-of-view (FOV) mask when evaluating generated CT slices?",
+          "expected_answer": "Earlier versions of their RAM encoder rejected 100% of generated samples as off-manifold; they suspected oversensitivity and that the informative content lies in a circular FOV, so they masked outside-FOV pixels (near-zero in at least 90% of real slices).",
+          "answer": "The DS@GT ARC team added a field-of-view (FOV) mask to generated CT slices to resolve an issue where the encoder rejected all generated samples as off-manifold. [S3]\n\nThe FOV mask was derived from real slices and marks a pixel as outside-FOV if it is near-zero in 90% of real slices. [S2][S3]\n\nGenerated slices contained a noise floor standard deviation approximately twenty times that of real slices, which made real and generated samples trivially separable. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper284",
+              3
+            ],
+            [
+              "paper284",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the reason for the FOV mask (encoder rejecting samples) and the criteria for defining the mask (pixels near-zero in 90% of real slices). It also mentions the noise floor difference, which provides additional context.",
+          "score": 1.0,
+          "seconds": 22.99
+        },
+        {
+          "id": "mine-03",
+          "question": "How many runs and teams took part in the 2026 LongEval scientific retrieval task, and how many of those teams also submitted a notebook paper?",
+          "expected_answer": "20 runs from eight teams; five of the eight teams submitted a notebook paper (compared to two in 2025).",
+          "answer": "Counting methods or results across the corpus requires a full-corpus classification pass. I can find cited examples, but cannot provide an exhaustive count from passage search.",
+          "supported": null,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 0.0
+        },
+        {
+          "id": "mine-04",
+          "question": "Which retrieval paradigm and which software library were most common among LongEval 2026 runs according to the collected ir_metadata?",
+          "expected_answer": "All 20 runs used lexical retrieval (only 3 used deep/dense neural models); python-terrier was the most popular library, used by 8 teams.",
+          "answer": "I couldn't verify an answer against the retrieved passages. Try a narrower question.",
+          "supported": false,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 25.88
+        },
+        {
+          "id": "mine-05",
+          "question": "Why did the JOKER pun translation task stop relying on BLEU and BERTScore for English-to-French wordplay translation, and what evaluation did it use instead?",
+          "expected_answer": "BLEU and BERTScore are not aligned with human evaluation, so the task used pun-location-based evaluation: it identifies words or phrases with multiple meanings (pun locations) in the reference translations.",
+          "answer": "The JOKER task stopped relying on BLEU and BERTScore because reference-based metrics are poorly suited to pun translation and the 2026 test set carried no French references, preventing participant computation. [S2]\n\nThe task instead used an official location-based metric that evaluates whether the pun-bearing word of the source is realised as an ambiguous word at an annotated position in the translation. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper312",
+              5
+            ]
+          ],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the reason for abandoning BLEU and BERTScore (poor alignment with human evaluation and lack of French references) and accurately describes the location-based evaluation method.",
+          "score": 1.0,
+          "seconds": 19.04
+        },
+        {
+          "id": "mine-06",
+          "question": "How did a BirdCLEF+ 2026 participant make the PerchV2 model fit within the 90-minute CPU inference limit?",
+          "expected_answer": "They converted PerchV2 to TFLite FP16 (about 25 MB) with SELECT_TF_OPS and ran it with the XNNPACK delegate on 4 threads, about 0.16 s per 5-second segment, so all 7,200 segments took about 19 minutes.",
+          "answer": "The team used a frozen Perch v2 bioacoustic foundation model as a feature extractor. [S1]\n\nTo meet the 90-minute CPU inference limit, they converted Perch v2 to a TFLite FP16 format and used ONNX Runtime on CPU. [S2][S3]\n\nThey achieved a roughly 4× speedup for feature extraction by replacing the native TensorFlow version of Perch V2 with the ONNX version. [S4]",
+          "supported": true,
+          "cited": [
+            [
+              "paper359",
+              1
+            ],
+            [
+              "paper359",
+              13
+            ],
+            [
+              "paper321",
+              3
+            ],
+            [
+              "paper334",
+              9
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "partial",
+          "judge_reason": "The system answer correctly identifies the conversion to TFLite FP16 as a key step, and mentions using ONNX Runtime on CPU, but misses the crucial detail about the XNNPACK delegate and the specific inference time (19 minutes).",
+          "score": 0.5,
+          "seconds": 24.46
+        },
+        {
+          "id": "mine-07",
+          "question": "In QuantumCLEF 2026, why did a team decompose instance selection into small cluster-local QUBO problems instead of one global QUBO on the quantum annealer?",
+          "expected_answer": "Minor embedding on the annealer limits problem size: fully connected problems with roughly n >= 150 logical variables failed to embed, so decomposition into small QUBOs (about 20 variables for QA) was a hardware necessity.",
+          "answer": "Team Entropy of Void decomposed the instance selection problem into cluster-local QUBOs instead of a global QUBO to fit current QPU topology. [S2]\n\nThis decomposition was a hardware necessity due to limitations in the number of couplers required for a fully connected graph. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper439",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the hardware limitation (coupler count) as the reason for decomposition, aligning with the reference's explanation about embedding limits and the need for smaller QUBOs.",
+          "score": 1.0,
+          "seconds": 18.45
+        },
+        {
+          "id": "mine-08",
+          "question": "What is NumCoT in the CheckThat! numerical claim verification work, and does it use an LLM to generate its reasoning?",
+          "expected_answer": "NumCoT is a deterministic input transformation, not a generated rationale: it extracts numbers from the claim and justification with regular expressions and appends explicit comparisons for up to five number pairs.",
+          "answer": "NumCoT extracts numerical expressions from the claim and candidate justification and inserts explicit compatible pair comparisons into the verifier input. [S1]\n\nNumCoT does not use an LLM to generate its reasoning; it is a lightweight method that appends deterministically extracted numerical comparisons to the input. [S1][S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper92",
+              1
+            ],
+            [
+              "paper92",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes NumCoT as extracting numbers and appending comparisons, and correctly states it doesn't use an LLM. It's a good paraphrase of the reference.",
+          "score": 1.0,
+          "seconds": 20.5
+        },
+        {
+          "id": "mine-09",
+          "question": "In an eRisk 2026 multi-agent depression screening system, how was a single Llama-3-8B model made to play the patient, doctor and analyst roles on one 12 GB GPU?",
+          "expected_answer": "All three agents share one Meta-Llama-3-8B-Instruct base model on an RTX 3060; a LoRA adapter is switched on for the patient and disabled for the doctor and analyst turns.",
+          "verdict": "error",
+          "error": "The answer hit its output limit. Try a narrower question.",
+          "score": 0.0,
+          "seconds": 9.81
+        },
+        {
+          "id": "mine-10",
+          "question": "In HIPE person-place relation extraction, how much of the teacher's performance did distilling a Gemma 4 26B teacher into a Gemma 4 E2B student recover?",
+          "expected_answer": "About 88% of the teacher's performance.",
+          "answer": "Knowledge distillation from a 26B teacher to a 2.3B student recovers approximately 88% of teacher performance. [S6]",
+          "supported": true,
+          "cited": [
+            [
+              "paper213",
+              10
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly states the key fact about the performance recovery percentage (88%) and mentions the model sizes, aligning with the reference answer.",
+          "score": 1.0,
+          "seconds": 15.62
+        },
+        {
+          "id": "mine-11",
+          "question": "In TalentCLEF 2026 Task B, how does the evaluation distinguish core skills from contextual skills?",
+          "expected_answer": "Core and contextual skills carry different graded relevance levels; systems show the skill-type classification by ranking the higher-graded (core) skills above contextual ones.",
+          "answer": "In TalentCLEF 2026 Task B, core skills are required to perform the occupation in essentially every realistic instance of it, independent of employer or work context, while contextual skills are required only in a clearly identifiable variant of the occupation. [S4]\n\nThe evaluation distinguishes core and contextual skills by assigning different grades: core skills carry grade 2 and contextual skills grade 1. [S3][S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper475",
+              3
+            ],
+            [
+              "paper475",
+              3
+            ],
+            [
+              "paper475",
+              7
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the distinction between core and contextual skills based on their necessity across different contexts and provides the grading system used for evaluation, which aligns with the reference answer's explanation of graded relevance and ranking.",
+          "score": 1.0,
+          "seconds": 24.04
+        },
+        {
+          "id": "mine-12",
+          "question": "What does the resembles_fallacy field mean for non-fallacious entries in the Touché fallacy detection data?",
+          "expected_answer": "For non-fallacious entries it names the fallacy type the argument could plausibly be confused with (a similar reasoning pattern that does not commit the fallacy); for fallacious entries it equals fallacy_type.",
+          "answer": "For non-fallacious entries, the resembles_fallacy field identifies the fallacy type the reasoning could plausibly be confused with. [S2][S3][S6]",
+          "supported": true,
+          "cited": [
+            [
+              "paper507",
+              4
+            ],
+            [
+              "paper493",
+              3
+            ],
+            [
+              "paper503",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the meaning of the resembles_fallacy field for non-fallacious entries, aligning with the reference answer.",
+          "score": 1.0,
+          "seconds": 19.26
+        },
+        {
+          "id": "mine-13",
+          "question": "What physiological sensor data does EXIST 2026 provide for memes, and how many features does each signal have per subject?",
+          "expected_answer": "Eye tracking (24 features per subject), heart rate (4 features per subject) and EEG (80 features per subject).",
+          "answer": "EXIST 2026 provides eye-tracking (ET), heart rate (HR), and electroencephalography (EEG) data. [S1][S2][S4][S6]\n\nEye-tracking data has 24 features per subject, heart rate data has 4 features per subject, and EEG data has 80 features per subject. [S2][S4][S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper156",
+              1
+            ],
+            [
+              "paper156",
+              3
+            ],
+            [
+              "paper155",
+              3
+            ],
+            [
+              "paper163",
+              6
+            ],
+            [
+              "paper152",
+              8
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately lists the physiological sensors and the number of features for each, matching the reference answer.",
+          "score": 1.0,
+          "seconds": 25.25
+        },
+        {
+          "id": "mine-14",
+          "question": "How did a PAN 2026 AI-generated text detector use the genre of a text, given that the test set has no genre field?",
+          "expected_answer": "It prepends a genre prefix ('Essay text:', 'News text:', 'Fiction text:') before tokenization, and falls back to a plain 'Text:' prefix when the genre is missing, as in the test set.",
+          "verdict": "error",
+          "error": "The answer hit its output limit. Try a narrower question.",
+          "score": 0.0,
+          "seconds": 9.36
+        }
+      ],
+      "summary": {
+        "questions": 14,
+        "answer_score": 0.6071428571428571,
+        "correct": 8,
+        "partial": 1,
+        "incorrect": 0,
+        "abstained": 2,
+        "error": 3,
+        "cited_gold_paper": 0.5714285714285714,
+        "cited_gold_page": 0.42857142857142855,
+        "median_seconds": 19.15
+      }
+    },
+    "improved": {
+      "index_dir": "homework_1/clef-rag/index/full",
+      "results": [
+        {
+          "id": "mine-01",
+          "question": "In the ImageCLEF CT slice generation privacy subtask, how many exact duplicate slices were removed from the 10,000 provided lung CT slices, and how was the remaining data split?",
+          "expected_answer": "69 exact binary duplicates were removed, leaving 9,931 unique slices, split 80/20 into 7,945 training and 1,986 holdout images.",
+          "verdict": "error",
+          "error": "The question refers to an unknown track. Use clef-rag stats to list tracks.",
+          "score": 0.0,
+          "seconds": 1.59
+        },
+        {
+          "id": "mine-02",
+          "question": "Why did the DS@GT ARC team add a field-of-view (FOV) mask when evaluating generated CT slices?",
+          "expected_answer": "Earlier versions of their RAM encoder rejected 100% of generated samples as off-manifold; they suspected oversensitivity and that the informative content lies in a circular FOV, so they masked outside-FOV pixels (near-zero in at least 90% of real slices).",
+          "answer": "The DS@GT ARC team used a consensus field-of-view (FOV) mask derived from real slices, where a pixel is marked as outside-FOV if it is near-zero in at least 90% of real slices. [S2]\n\nThe team theorized that each axial slice contained a circular Field of View (FOV) that contained the bulk of the information. [S4]",
+          "supported": true,
+          "cited": [
+            [
+              "paper284",
+              3
+            ],
+            [
+              "paper284",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the FOV masking approach and the team's reasoning behind it, although it doesn't mention the initial rejection of samples due to the RAM encoder.",
+          "score": 1.0,
+          "seconds": 29.39
+        },
+        {
+          "id": "mine-03",
+          "question": "How many runs and teams took part in the 2026 LongEval scientific retrieval task, and how many of those teams also submitted a notebook paper?",
+          "expected_answer": "20 runs from eight teams; five of the eight teams submitted a notebook paper (compared to two in 2025).",
+          "answer": "Counting methods or results across the corpus requires a full-corpus classification pass. I can find cited examples, but cannot provide an exhaustive count from passage search.",
+          "supported": null,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 0.0
+        },
+        {
+          "id": "mine-04",
+          "question": "Which retrieval paradigm and which software library were most common among LongEval 2026 runs according to the collected ir_metadata?",
+          "expected_answer": "All 20 runs used lexical retrieval (only 3 used deep/dense neural models); python-terrier was the most popular library, used by 8 teams.",
+          "answer": "The most common retrieval paradigm was lexical ranking, used by all 20 runs. [S3]\n\nThe most frequently used software library was python-terrier, used by 8 teams. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper374",
+              4
+            ],
+            [
+              "paper374",
+              4
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the most common retrieval paradigm (lexical ranking) and the most popular software library (python-terrier) and the number of teams using them, aligning with the reference answer.",
+          "score": 1.0,
+          "seconds": 20.75
+        },
+        {
+          "id": "mine-05",
+          "question": "Why did the JOKER pun translation task stop relying on BLEU and BERTScore for English-to-French wordplay translation, and what evaluation did it use instead?",
+          "expected_answer": "BLEU and BERTScore are not aligned with human evaluation, so the task used pun-location-based evaluation: it identifies words or phrases with multiple meanings (pun locations) in the reference translations.",
+          "answer": "BLEU and BERTScore were found to be poorly suited for pun translation because they reward literal overlap and semantic similarity, respectively, without preserving wordplay. [S2]\n\nThe JOKER task 2 used a location-based metric, which evaluates whether the pun-bearing word of the source is realised as an ambiguous word at an annotated position in the translation. [S2]\n\nThe location-based metric was adopted as the single evaluation criterion because the 2026 test set carried no French references, and because the metric was redefined between the 2025 and 2026 editions. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper312",
+              5
+            ]
+          ],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately explains why BLEU and BERTScore were abandoned (poorly suited for pun translation) and describes the location-based metric used instead, including the reason for its adoption (lack of French references and redefinition). It covers all key facts from the reference.",
+          "score": 1.0,
+          "seconds": 20.44
+        },
+        {
+          "id": "mine-06",
+          "question": "How did a BirdCLEF+ 2026 participant make the PerchV2 model fit within the 90-minute CPU inference limit?",
+          "expected_answer": "They converted PerchV2 to TFLite FP16 (about 25 MB) with SELECT_TF_OPS and ran it with the XNNPACK delegate on 4 threads, about 0.16 s per 5-second segment, so all 7,200 segments took about 19 minutes.",
+          "answer": "One participant used ONNX Runtime on CPU with four intra-op threads to execute learned components, which helped meet the 90-minute CPU inference limit. [S2]\n\nAnother participant converted PerchV2 to TFLite FP16 format and used the XNNPACK delegate to achieve approximately 0.16 s per 5-second segment, enabling processing within the time limit. [S3]\n\nOne participant replaced the native TensorFlow version of Perch V2 with an ONNX version, which achieved a roughly 4× speedup for feature extraction. [S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper359",
+              13
+            ],
+            [
+              "paper321",
+              3
+            ],
+            [
+              "paper334",
+              9
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the TFLite FP16 conversion and XNNPACK delegate usage, which are key details from the reference answer. It also mentions ONNX Runtime, which is a valid optimization technique, although not explicitly stated in the reference. The system answer provides more details about different approaches, which is acceptable.",
+          "score": 1.0,
+          "seconds": 22.23
+        },
+        {
+          "id": "mine-07",
+          "question": "In QuantumCLEF 2026, why did a team decompose instance selection into small cluster-local QUBO problems instead of one global QUBO on the quantum annealer?",
+          "expected_answer": "Minor embedding on the annealer limits problem size: fully connected problems with roughly n >= 150 logical variables failed to embed, so decomposition into small QUBOs (about 20 variables for QA) was a hardware necessity.",
+          "answer": "Team Entropy of Void decomposed the instance selection problem into smaller cluster-specific sub-problems to accommodate limitations of current quantum processing unit (QPU) topologies. [S2]\n\nTeam R2AI used a two-stage optimization strategy, initially applying Simulated Annealing (SA) to a global QUBO and then using Hybrid Quantum Annealing (Hybrid QA) as a local refinement on smaller subproblems. [S6]\n\nTask 2 decomposed the global instance-selection problem into cluster-local QUBOs with an average of 20 variables for Quantum Annealing (QA) or 100 for Simulated Annealing (SA) each, making every subproblem trivially embeddable. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper436",
+              13
+            ],
+            [
+              "paper439",
+              3
+            ],
+            [
+              "paper441",
+              4
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the hardware limitation (embedding problem) and the decomposition into smaller QUBOs to address it, aligning with the reference answer's explanation.",
+          "score": 1.0,
+          "seconds": 23.34
+        },
+        {
+          "id": "mine-08",
+          "question": "What is NumCoT in the CheckThat! numerical claim verification work, and does it use an LLM to generate its reasoning?",
+          "expected_answer": "NumCoT is a deterministic input transformation, not a generated rationale: it extracts numbers from the claim and justification with regular expressions and appends explicit comparisons for up to five number pairs.",
+          "answer": "NumCoT extracts numerical expressions from the claim and candidate justification and inserts explicit compatible pair comparisons into the verifier input. [S1]\n\nThe system does not use an LLM to generate its reasoning; instead, NumCoT appends deterministically extracted numerical comparisons to the input. [S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper92",
+              1
+            ],
+            [
+              "paper92",
+              2
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes NumCoT's function (extracting numbers and adding comparisons) and correctly states that it doesn't use an LLM for reasoning, aligning with the reference answer.",
+          "score": 1.0,
+          "seconds": 19.44
+        },
+        {
+          "id": "mine-09",
+          "question": "In an eRisk 2026 multi-agent depression screening system, how was a single Llama-3-8B model made to play the patient, doctor and analyst roles on one 12 GB GPU?",
+          "expected_answer": "All three agents share one Meta-Llama-3-8B-Instruct base model on an RTX 3060; a LoRA adapter is switched on for the patient and disabled for the doctor and analyst turns.",
+          "answer": "In Run 1, all three agents (Doctor, Analyst, and Patient) ran locally on the same Meta-Llama-3-8B-Instruct model. [S1][S3]\n\nRole specialization was handled through LoRA adapter switching rather than separate model instances. [S1][S3]\n\nThe system used an NVIDIA RTX 3060 GPU with 12 GB VRAM in float16 precision. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper117",
+              1
+            ],
+            [
+              "paper117",
+              4
+            ],
+            [
+              "paper117",
+              1
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the shared model, LoRA adaptation, and GPU used, aligning with the reference answer's key details.",
+          "score": 1.0,
+          "seconds": 23.52
+        },
+        {
+          "id": "mine-10",
+          "question": "In HIPE person-place relation extraction, how much of the teacher's performance did distilling a Gemma 4 26B teacher into a Gemma 4 E2B student recover?",
+          "expected_answer": "About 88% of the teacher's performance.",
+          "answer": "Distillation recovered approximately 88% of the teacher's performance. [S2][S4][S6]",
+          "supported": true,
+          "cited": [
+            [
+              "paper213",
+              8
+            ],
+            [
+              "paper213",
+              3
+            ],
+            [
+              "paper213",
+              10
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states the key fact about the performance recovery percentage.",
+          "score": 1.0,
+          "seconds": 18.08
+        },
+        {
+          "id": "mine-11",
+          "question": "In TalentCLEF 2026 Task B, how does the evaluation distinguish core skills from contextual skills?",
+          "expected_answer": "Core and contextual skills carry different graded relevance levels; systems show the skill-type classification by ranking the higher-graded (core) skills above contextual ones.",
+          "answer": "The evaluation distinguishes core skills from contextual skills by requiring skills to be core to the occupation in essentially every realistic instance, independent of employer or work context, while contextual skills are required only in a clearly identifiable variant of the occupation. [S5]\n\nCore skills carry a grade of 2 and contextual skills carry a grade of 1 in the graded regime, which rewards systems that rank core skills higher. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper475",
+              3
+            ],
+            [
+              "paper475",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the distinction between core and contextual skills based on graded relevance and ranking, aligning with the reference answer's explanation.",
+          "score": 1.0,
+          "seconds": 24.8
+        },
+        {
+          "id": "mine-12",
+          "question": "What does the resembles_fallacy field mean for non-fallacious entries in the Touché fallacy detection data?",
+          "expected_answer": "For non-fallacious entries it names the fallacy type the argument could plausibly be confused with (a similar reasoning pattern that does not commit the fallacy); for fallacious entries it equals fallacy_type.",
+          "answer": "For non-fallacious entries, the resembles_fallacy field identifies the fallacy type the reasoning could plausibly be confused with. [S2][S3][S5][S6]",
+          "supported": true,
+          "cited": [
+            [
+              "paper507",
+              4
+            ],
+            [
+              "paper501",
+              3
+            ],
+            [
+              "paper499",
+              3
+            ],
+            [
+              "paper503",
+              3
+            ]
+          ],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the meaning of the resembles_fallacy field for non-fallacious entries, aligning with the reference answer.",
+          "score": 1.0,
+          "seconds": 20.05
+        },
+        {
+          "id": "mine-13",
+          "question": "What physiological sensor data does EXIST 2026 provide for memes, and how many features does each signal have per subject?",
+          "expected_answer": "Eye tracking (24 features per subject), heart rate (4 features per subject) and EEG (80 features per subject).",
+          "answer": "EXIST 2026 provides eye-tracking (ET), electroencephalography (EEG), and heart rate (HR) data. [S1][S3][S5]\n\nEye-tracking data has 24 features per subject. [S2][S3]\n\nHeart rate data has 4 features per subject. [S2][S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper156",
+              1
+            ],
+            [
+              "paper156",
+              3
+            ],
+            [
+              "paper155",
+              3
+            ],
+            [
+              "paper152",
+              4
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the three physiological sensors (eye tracking, EEG, and heart rate) and the number of features for each, mirroring the reference answer.",
+          "score": 1.0,
+          "seconds": 27.25
+        },
+        {
+          "id": "mine-14",
+          "question": "How did a PAN 2026 AI-generated text detector use the genre of a text, given that the test set has no genre field?",
+          "expected_answer": "It prepends a genre prefix ('Essay text:', 'News text:', 'Fiction text:') before tokenization, and falls back to a plain 'Text:' prefix when the genre is missing, as in the test set.",
+          "answer": "Team LatentAuthors used a genre-aware conditioning strategy that prepends a short genre identifier (essays, news, or fiction) to each input sequence. [S1]\n\nThe system uses the prefixes “Essay text:” , “News text:” , and “Fiction text:” for essays, news, and fiction respectively, and “Text:” for unrecognized or missing genres. [S2]\n\nSince the test set omits the genre field, the default “Text:” prefix ensures the system can still process any such instance without modification. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper393",
+              1
+            ],
+            [
+              "paper393",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the method used by LatentAuthors, including the prefixes used and the fallback mechanism for missing genres, which aligns with the reference answer.",
+          "score": 1.0,
+          "seconds": 23.37
+        }
+      ],
+      "summary": {
+        "questions": 14,
+        "answer_score": 0.8571428571428571,
+        "correct": 12,
+        "partial": 0,
+        "incorrect": 0,
+        "abstained": 1,
+        "error": 1,
+        "cited_gold_paper": 0.7142857142857143,
+        "cited_gold_page": 0.6428571428571429,
+        "median_seconds": 21.490000000000002
+      }
+    }
+  }
+}

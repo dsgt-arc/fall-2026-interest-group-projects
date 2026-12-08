@@ -1,0 +1,36 @@
+{
+  "cases": 301,
+  "dev": 135,
+  "test": 166,
+  "tracks": 16,
+  "rejected": {
+    "leaks_title": 18,
+    "leaks_team": 1,
+    "no_prose_window": 7,
+    "self_reference": 10
+  },
+  "chat_model": "gemma3:12b",
+  "chat_digest": "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3",
+  "seed": 13,
+  "refilter_dropped": {
+    "hard-021": "vague",
+    "hard-022": "vague",
+    "hard-023": "vague",
+    "hard-045": "vague",
+    "hard-066": "vague",
+    "hard-067": "vague",
+    "hard-071": "vague",
+    "hard-082": "vague",
+    "hard-121": "vague",
+    "hard-141": "team",
+    "hard-174": "vague",
+    "hard-194": "vague",
+    "hard-200": "vague",
+    "hard-225": "team",
+    "hard-226": "vague",
+    "hard-281": "vague",
+    "hard-289": "vague",
+    "hard-293": "team",
+    "hard-312": "vague"
+  }
+}
