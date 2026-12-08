@@ -1,0 +1,10 @@
+[
+ {"name": "baseline"},
+ {"name": "intro-named-else-second", "intro": "second"},
+ {"name": "second+w0.3", "intro": "second", "dense_weight": 0.3, "sparse_weight": 0.7},
+ {"name": "second+w0.4", "intro": "second", "dense_weight": 0.4, "sparse_weight": 0.6},
+ {"name": "second+bm25tuned", "intro": "second", "bm25_k1": 1.2, "bm25_b": 0.9},
+ {"name": "second+dim256", "intro": "second", "dim": 256},
+ {"name": "none+w0.4", "intro": "none", "dense_weight": 0.4, "sparse_weight": 0.6},
+ {"name": "second+w0.4+bm25tuned", "intro": "second", "dense_weight": 0.4, "sparse_weight": 0.6, "bm25_k1": 1.2, "bm25_b": 0.9}
+]
