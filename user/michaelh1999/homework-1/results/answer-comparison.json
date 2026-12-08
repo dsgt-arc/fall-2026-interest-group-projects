@@ -1,0 +1,153 @@
+[
+  {
+    "id": "open-4",
+    "question": "Which local model served as the entailment judge for citation precision in the AKSH fact-checking article generation pipeline?",
+    "expected": "llama3.2:1b.",
+    "gold": [
+      {
+        "paper": "paper80",
+        "pages": [
+          3
+        ]
+      }
+    ],
+    "baseline": {
+      "answer": "The AKSH system utilized GPT-4o-mini accessed via the OpenRouter API as the entailment judge for citation precision. [S1]\n\nThe local model used for citation precision was llama3.2:1b. [S2]",
+      "cited": [
+        [
+          "paper80",
+          1
+        ],
+        [
+          "paper80",
+          11
+        ]
+      ],
+      "seconds": 53.0
+    },
+    "improved": {
+      "answer": "I couldn't verify an answer against the retrieved passages. Try a narrower question.",
+      "cited": [],
+      "seconds": 47.4
+    }
+  },
+  {
+    "id": "open-12",
+    "question": "How many initial days of training data were used only for technical indicator initialization in the sentiment-augmented reinforcement learning trading system?",
+    "expected": "The first 60 days.",
+    "gold": [
+      {
+        "paper": "paper205",
+        "pages": [
+          5
+        ]
+      }
+    ],
+    "baseline": {
+      "answer": "The sentiment-augmented reinforcement learning trading system used the first 60 days of the training data only for technical indicator initialization. [S3]\n\nThe augmented training set contained 990 users, consisting of 726 original users and 264 synthetic users generated from BDI-II symptom templates. [S1]\n\nThe system utilized 24 BDI-II templates, including 3 direct depression indicators and 21 indirect symptoms, for filtering Reddit posts. [S3]",
+      "cited": [
+        [
+          "paper114",
+          1
+        ],
+        [
+          "paper205",
+          5
+        ]
+      ],
+      "seconds": 47.4
+    },
+    "improved": {
+      "answer": "The first 60 days of the training data were used only for indicator initialization. [S1]\n\nThe initial 60 days of the training data were discarded after indicator initialization. [S1]",
+      "cited": [
+        [
+          "paper205",
+          5
+        ]
+      ],
+      "seconds": 42.4
+    }
+  },
+  {
+    "id": "open-22",
+    "question": "How many quadrat images are in the multi-label vegetation monitoring test set?",
+    "expected": "2,105 high-resolution quadrat images.",
+    "gold": [
+      {
+        "paper": "paper360",
+        "pages": [
+          3
+        ]
+      }
+    ],
+    "baseline": {
+      "answer": "The test set contains 2,105 high-resolution quadrat images. [S2]\n\nThe test set includes images ranging from 1500×1500 px to mostly 3000×3000 px. [S2]\n\nThe test set was obtained during vegetation monitoring of various floristic environments, mainly Pyrenean and Mediterranean flora. [S2]",
+      "cited": [
+        [
+          "paper360",
+          3
+        ]
+      ],
+      "seconds": 40.9
+    },
+    "improved": {
+      "answer": "The test set contains 2,105 quadrat images. [S1]\n\nThe test set contains images ranging from 1500×1500 px to mostly 3000×3000 px. [S1]\n\nThe test set includes 662 images with chroma subsampling 4:2:0 and 1,438 images with chroma subsampling 4:2:2. [S3]",
+      "cited": [
+        [
+          "paper360",
+          3
+        ],
+        [
+          "paper360",
+          3
+        ]
+      ],
+      "seconds": 46.0
+    }
+  },
+  {
+    "id": "open-26",
+    "question": "What learning rate and number of epochs were used to fine-tune DeBERTa-v3-small for PAN Voight-Kampff generative AI detection?",
+    "expected": "Two epochs at a learning rate of 2e-5.",
+    "gold": [
+      {
+        "paper": "paper420",
+        "pages": [
+          3
+        ]
+      }
+    ],
+    "baseline": {
+      "answer": "I don't have enough evidence in the available corpus to answer this question.",
+      "cited": [],
+      "seconds": 24.7
+    },
+    "improved": {
+      "answer": "I don't have enough evidence in the available corpus to answer this question.",
+      "cited": [],
+      "seconds": 22.3
+    }
+  },
+  {
+    "id": "open-30",
+    "question": "How many hard negative triplets were mined to fine-tune the bi-encoder for TalentCLEF job-skill matching?",
+    "expected": "312,400 (a 50,000 subsample was used for training).",
+    "gold": [
+      {
+        "paper": "paper488",
+        "pages": [
+          5
+        ]
+      }
+    ],
+    "baseline": {
+      "answer": "I don't have enough evidence in the available corpus to answer this question.",
+      "cited": [],
+      "seconds": 27.2
+    },
+    "improved": {
+      "error": "The answer hit its output limit. Try a narrower question.",
+      "seconds": 24.1
+    }
+  }
+]
