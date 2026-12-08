@@ -1,0 +1,6 @@
+What is the BioASQ track about?
+How do Phase A and Phase B differ in the BioASQ Task 14b challenge?
+How does CheckThat! evaluate automated fact-checking systems?
+What approaches are used in SimpleText to make scientific information more accessible?
+Why is temporal robustness important in the LongEval track?
+What methods are used to evaluate generated medical images in ImageCLEF?

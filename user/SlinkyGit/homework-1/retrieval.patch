@@ -1,0 +1,96 @@
+diff --git a/homework_1/clef-rag/src/clef_rag/retrieve.py b/homework_1/clef-rag/src/clef_rag/retrieve.py
+index 224656f..b935461 100644
+--- a/homework_1/clef-rag/src/clef_rag/retrieve.py
++++ b/homework_1/clef-rag/src/clef_rag/retrieve.py
+@@ -9,6 +9,9 @@ from langsmith import tracing_context
+ from clef_rag.catalog import list_documents
+ from clef_rag.config import RagError
+ 
++CANDIDATE_DEPTH = 20
++MAX_PASSAGES_PER_PAPER = 2
++
+ 
+ def lexical_tokens(text):
+     return re.findall(r"\w+", text.casefold())
+@@ -73,7 +76,12 @@ class Retriever:
+                 )
+                 for paper_id in paper_ids
+             ]
+-            ranked = [group[i] for i in range(20) for group in groups if len(group) > i]
++            ranked = [
++                group[i]
++                for i in range(CANDIDATE_DEPTH)
++                for group in groups
++                if len(group) > i
++            ]
+         else:
+             ranked = self._rank(question, store, chunks)
+         leading_ids = paper_ids or (
+@@ -90,14 +98,46 @@ class Retriever:
+                     )
+                 )
+         selected = []
++        paper_counts = {}
++        deferred = []
++
+         for document in introductions + ranked:
+             item = source_record(document)
+-            if not any(overlaps(item, previous) for previous in selected):
+-                item["source_id"] = f"S{len(selected) + 1}"
+-                item["rank"] = len(selected) + 1
+-                selected.append(item)
++            document_id = item["document_id"]
++
++            # Avoid overlapping or duplicate passages.
++            if any(overlaps(item, previous) for previous in selected):
++                continue
++
++            # Encourage diversity when specific papers are not requested.
++            if (
++                not paper_ids
++                and paper_counts.get(document_id, 0) >= MAX_PASSAGES_PER_PAPER
++            ):
++                deferred.append(item)
++                continue
++
++            item["source_id"] = f"S{len(selected) + 1}"
++            item["rank"] = len(selected) + 1
++            selected.append(item)
++
++            paper_counts[document_id] = paper_counts.get(document_id, 0) + 1
++
+             if len(selected) == top_k:
+                 break
++
++        # Relax the diversity constraint if too few passages were found.
++        for item in deferred:
++            if len(selected) >= top_k:
++                break
++
++            if any(overlaps(item, previous) for previous in selected):
++                continue
++
++            item["source_id"] = f"S{len(selected) + 1}"
++            item["rank"] = len(selected) + 1
++            selected.append(item)
++
+         return selected
+ 
+     def _rank(self, question, store, documents):
+@@ -106,12 +146,14 @@ class Retriever:
+         ids = sorted({d.metadata["document_id"] for d in documents})
+         semantic = store.as_retriever(
+             search_kwargs={
+-                "k": min(20, len(documents)),
++                "k": min(CANDIDATE_DEPTH, len(documents)),
+                 "filter": {"document_id": {"$in": ids}},
+             }
+         )
+         lexical = BM25Retriever.from_documents(
+-            documents, k=min(20, len(documents)), preprocess_func=lexical_tokens
++            documents,
++            k=min(CANDIDATE_DEPTH, len(documents)),
++            preprocess_func=lexical_tokens
+         )
+         ensemble = EnsembleRetriever(
+             retrievers=[semantic, lexical], weights=[0.5, 0.5], c=60, id_key="chunk_id"
