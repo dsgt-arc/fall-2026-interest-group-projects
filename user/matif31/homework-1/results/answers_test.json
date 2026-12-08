@@ -1,0 +1,3243 @@
+{
+  "judge_model": "gemma3:12b",
+  "judge_digest": "b92b218582c521ba287f38f1d6057dcd3c6cbff036f13cac97b5d861f5e58ec3",
+  "runs": {
+    "baseline": {
+      "index_dir": "homework_1/clef-rag/index/baseline",
+      "results": [
+        {
+          "id": "hard-001",
+          "question": "How does the approach to Relation Extraction (RE) in the BioASQ challenge differ from a combined NER and RE model?",
+          "expected_answer": "The RE task is decoupled from NER, enabling the model to focus on semantic dependencies for Mention-Level (M-RE) extraction, following a 'frustratingly easy' pipeline.",
+          "answer": "Subtask 6.2.1 (M-RE) asks participants to identify relations between specific entity mentions within a document, specifying the subject mention, relation predicate, and object mention. [S2]\n\nSubtask 6.2.2 (C-RE) abstracts relation extraction from surface mentions to linked biomedical concepts. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper29",
+              4
+            ]
+          ],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "partial",
+          "judge_reason": "The system answer describes the BioASQ RE task setup (M-RE and C-RE) but doesn't explicitly contrast it with a combined NER and RE model as the reference answer does. It explains *what* the task is, but not *how* it differs.",
+          "score": 0.5,
+          "seconds": 19.88
+        },
+        {
+          "id": "hard-002",
+          "question": "How does the evidence coverage metric treat source URLs listed in end-note citations, even if not used in the body of the output?",
+          "expected_answer": "A premise URL is considered covered if it appears in a citation, including those listed in end-notes, regardless of whether it's used in the body.",
+          "answer": "The evidence-coverage metric counts a premise URL as covered whenever it appears in a citation anywhere in the output. [S2]\n\nThis includes URLs listed in the end-note citations, even if they are not used in the body of the output. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper85",
+              7
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately reflects the reference answer's statement that URLs in citations, including end-note citations, are considered covered.",
+          "score": 1.0,
+          "seconds": 22.41
+        },
+        {
+          "id": "hard-003",
+          "question": "What dimensionality are the vectors produced by the BGE-M3 model used for passage embedding in the ELOQUENT task?",
+          "expected_answer": "The BGE-M3 model produces 1024-dimensional vectors for passage embedding within the ELOQUENT evaluation framework.",
+          "answer": "The BGE-M3 model produces vectors with a dimensionality of 1,024. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper108",
+              4
+            ]
+          ],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly states the dimensionality of the vectors produced by the BGE-M3 model, matching the reference answer.",
+          "score": 1.0,
+          "seconds": 19.8
+        },
+        {
+          "id": "hard-004",
+          "question": "How does Cross Attention Gated Fusion address the constraint that text and non-textual modalities do not interact when calculating gate values?",
+          "expected_answer": "It introduces bidirectional cross-attention between text and each non-textual modality before gating, enabling representations to incorporate cross-modal context.",
+          "answer": "Cross Attention Gated Fusion addresses the constraint by introducing bidirectional cross-attention between text and each non-textual modality before gating. [S3]\n\nThis allows representations to incorporate cross-modal context before the fusion decision is made. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper183",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the mechanism of Cross Attention Gated Fusion as presented in the reference answer.",
+          "score": 1.0,
+          "seconds": 22.09
+        },
+        {
+          "id": "hard-005",
+          "question": "How did FinNexus address the challenges lightweight LLMs faced when interpreting financial tables with formatting elements in the FinMMEval track?",
+          "expected_answer": "FinNexus removes non-essential table formatting and converts financial statements into simplified textual representations of labels and numerical values.",
+          "answer": "FinNexus addressed the challenge of lightweight LLMs struggling with financial tables by removing non-essential formatting and converting them into simplified textual representations. [S2]\n\nThis preprocessing reduced token consumption, with the system reducing approximately 3,000 tokens per query. [S2]\n\nTo mitigate issues with numerical calculations, FinNexus delegates numerical computation to executable Python code. [S6]",
+          "supported": true,
+          "cited": [
+            [
+              "paper204",
+              3
+            ],
+            [
+              "paper204",
+              5
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes FinNexus's approach of removing formatting and converting tables to text, which is the core of the reference answer. It also provides additional, correct details about token reduction and numerical computation.",
+          "score": 1.0,
+          "seconds": 46.77
+        },
+        {
+          "id": "hard-007",
+          "question": "How many healthy synthetic structural MRIs were used to train the NeuroFM model?",
+          "expected_answer": "Approximately 100 thousand healthy synthetic structural MRIs were used to train the NeuroFM model.",
+          "answer": "NeuroFM was trained on approximately 100 thousand healthy synthetic structural MRIs. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper298",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states the number of MRIs used to train the NeuroFM model, matching the key fact in the reference answer.",
+          "score": 1.0,
+          "seconds": 34.11
+        },
+        {
+          "id": "hard-008",
+          "question": "In the JOKER Humor Detection, Search, and Translation task, what French translation was provided for the FakémonProjectoad, and what was the reference translation?",
+          "expected_answer": "Crapojectile was provided as a translation for FakémonProjectoad, with Sarbatracane serving as the reference translation.",
+          "answer": "The FakémonProjectoad was translated as Crapojectile. [S5]\n\nAn alternative reference translation for FakémonProjectoad was Sarbatracane. [S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper304",
+              7
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies both the provided translation (Crapojectile) and the reference translation (Sarbatracane) for FakémonProjectoad, as stated in the reference answer.",
+          "score": 1.0,
+          "seconds": 32.76
+        },
+        {
+          "id": "hard-010",
+          "question": "How many concept summaries and rationales are included in the prompt for the cir-l2 submission?",
+          "expected_answer": "cir-l2 includes two concepts, along with their summaries and rationales, within the prompt given to the LLM.",
+          "answer": "Listed papers: 0\nDownloaded papers: 0\nIndexed papers: 0\nSupporting documents: 0 downloaded / 0 listed\n\nCatalog snapshot: /Users/mahrukhatif/fall-2026-interest-group-projects/homework_1/clef-rag/index/baseline/snapshots/20261208T033146992713Z-426780f126.html\nIndex built: 2026-12-08T03:48:13.407639+00:00",
+          "supported": null,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 2.55
+        },
+        {
+          "id": "hard-012",
+          "question": "How is the relevance score R(di) for each document calculated?",
+          "expected_answer": "It's computed as the sum of weighted cosine similarities between the document and query embeddings: ∑ wj·cos(di, qj).",
+          "answer": "BM25 determines relevance using scores computed from term frequency, inverse document frequency, and document length. [S2]\n\nThe relevance score R(di) for each document di is calculated using query embeddings qj and their relative weights wj. [S4]",
+          "supported": true,
+          "cited": [
+            [
+              "paper18",
+              6
+            ],
+            [
+              "paper443",
+              7
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "partial",
+          "judge_reason": "The system answer mentions query embeddings and weights, aligning with the reference's description of weighted cosine similarity, but introduces BM25 which is not mentioned in the reference.",
+          "score": 0.5,
+          "seconds": 42.69
+        },
+        {
+          "id": "hard-013",
+          "question": "In the SimpleText task, how were the reference labels for merge blocks modified compared to the original Cochrane-autodataset?",
+          "expected_answer": "The labeling scheme was changed to assign <Merge_B> to the first sentence and <Merge_I> to subsequent sentences within a merge block.",
+          "answer": "The original Cochrane-autodataset defines merge blocks using 'Merge' and 'None' labels, while ELiRF-UPV modified this to use '<Merge_B>' for the first sentence and '<Merge_I>' for subsequent sentences in a block. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper459",
+              2
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the modification to the merge block labels, mentioning both the original labels and the new labels used in ELiRF-UPV.",
+          "score": 1.0,
+          "seconds": 29.69
+        },
+        {
+          "id": "hard-015",
+          "question": "For Sub-Task 2, why was RoBERTa chosen over computationally expensive LLMs?",
+          "expected_answer": "RoBERTa was selected due to its strong performance with limited training examples (approximately 55 per class) and to conserve computational resources.",
+          "answer": "RoBERTa was chosen because its performance was particularly strong for certain classes in Sub-Task 2, eliminating the need to include computationally expensive LLMs. [S2]\n\nThe team limited the need for expensive LLM inference by using a confidence-adaptive two-tier cascade, where RoBERTa's predictions are issued directly when confidence exceeds a learned threshold. [S1]\n\nThe team abstained from fine-tuning an LLM on the task to save resources. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper503",
+              1
+            ],
+            [
+              "paper503",
+              8
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies that RoBERTa was chosen to avoid computationally expensive LLMs and mentions limited resources, aligning with the reference answer's key points. It provides additional details about confidence-adaptive cascades and abstaining from fine-tuning, which are compatible with the reference.",
+          "score": 1.0,
+          "seconds": 38.82
+        },
+        {
+          "id": "hard-016",
+          "question": "During the eRisk Early Risk Prediction task, at what round(s) does a sustained streak of high risk scores begin?",
+          "expected_answer": "A sustained streak forms between rounds 12 and 14, following an initial spike and drop at round 9.",
+          "answer": "I don't have enough evidence in the available corpus to answer this question.",
+          "supported": false,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 17.63
+        },
+        {
+          "id": "hard-017",
+          "question": "What inheritance pattern characterizes sporadic, non-syndromic Hirschsprung disease?",
+          "expected_answer": "Sporadic, non-syndromic Hirschsprung disease exhibits complex, non-Mendelian inheritance involving multiple loci in a multiplicative model.",
+          "answer": "The inheritance of sporadic, non-syndromic Hirschsprung disease is complex and involves multiple loci in a multiplicative model. [S4]",
+          "supported": true,
+          "cited": [
+            [
+              "paper19",
+              2
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the inheritance pattern as complex, involving multiple loci and a multiplicative model, which aligns with the reference answer.",
+          "score": 1.0,
+          "seconds": 27.02
+        },
+        {
+          "id": "hard-020",
+          "question": "How are the five momentum labels provided for the FinMMEval task mapped to a scalar value?",
+          "expected_answer": "Labels are mapped to scalar values ranging from +1.0 (strong bullish) to -1.0 (strong bearish), with intermediate values for bullish, neutral, and bearish.",
+          "answer": "The task-provided five-class momentum label is mapped to a scalar: {strong bullish:+1.0, bullish:+0.6, neutral:0.0, bearish:-0.6, strong bearish:-1.0}. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper195",
+              4
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the mapping of the momentum labels to scalar values, including the range and specific values for each label.",
+          "score": 1.0,
+          "seconds": 24.51
+        },
+        {
+          "id": "hard-025",
+          "question": "What design choice was made regarding the feedback interpolation parameter (fb_lambda) in RM3 to mitigate the risk of incorporating time-sensitive vocabulary in temporally shifting corpora?",
+          "expected_answer": "A conservative parameterisation was adopted, preserving a high weight on the original query, as supported by a grid search (Section 4.3).",
+          "answer": "A conservative RM3 parameterisation – preserving a high weight on the original query – was adopted to reduce the risk of incorporating time-sensitive or snapshot-specific vocabulary. [S2]\n\nRM3 uses a feedback interpolation parameter (fb_lambda) which balances original query terms against feedback terms. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper379",
+              2
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the conservative parameterization and its purpose, aligning with the reference answer's explanation.",
+          "score": 1.0,
+          "seconds": 28.55
+        },
+        {
+          "id": "hard-029",
+          "question": "What was the impact on recall when the retriever model size was increased from 4B to 8B within the TalentCLEF task?",
+          "expected_answer": "Scaling the retriever from 4B to 8B resulted in a marginal increase of only +0.6% recall.",
+          "answer": "Scaling the retriever from 4B to 8B added only +0.6% recall. [S2][S4]",
+          "supported": true,
+          "cited": [
+            [
+              "paper479",
+              8
+            ],
+            [
+              "paper479",
+              8
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states the key fact about the recall increase when scaling the retriever model size, mirroring the reference answer's information.",
+          "score": 1.0,
+          "seconds": 25.45
+        },
+        {
+          "id": "hard-031",
+          "question": "How did the supervised Random Forest fusion model estimate the relevance probability of query-document pairs during training?",
+          "expected_answer": "The fuser was trained on the training set to estimate relevance probability from sparse and dense scores and ranks of query-document candidate pairs.",
+          "answer": "The supervised Random Forest fusion model was trained on the training set to estimate the relevance probability of query-document candidate pairs from sparse and dense scores and ranks. [S2]\n\nAt inference time, candidate papers for a query were sorted by the predicted probability of relevance. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper69",
+              4
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the training process of the model, aligning with the reference answer's description of estimating relevance probability from scores and ranks during training. The inclusion of inference time details, while not explicitly in the reference, doesn't detract from the core correctness.",
+          "score": 1.0,
+          "seconds": 29.67
+        },
+        {
+          "id": "hard-033",
+          "question": "Within the EXIST task, what four feature types were combined to create the enriched textual representation used for downstream classification?",
+          "expected_answer": "The original tweet text, OCR_Text, Context_Description, and Analytical_Reasoning were concatenated and encoded by multilingual Transformer models.",
+          "answer": "The enriched textual representation used for downstream classification included the original tweet text, OCR_Text, Context_Description, and Analytical_Reasoning. [S4]",
+          "supported": true,
+          "cited": [
+            [
+              "paper182",
+              8
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies all four feature types mentioned in the reference answer.",
+          "score": 1.0,
+          "seconds": 22.87
+        },
+        {
+          "id": "hard-034",
+          "question": "Which two assets demonstrated performance benefiting from high-conviction, earnings-driven moves supported by aligned signals?",
+          "expected_answer": "MRNA (+40.76%) and GOOGL (+24.48%) benefited from high-conviction earnings-driven moves with concurring quantitative, news, and filings agents.",
+          "answer": "MRNA and GOOGL benefited from high-conviction, earnings-driven moves supported by aligned signals. [S2]\n\nThe system's architecture expected high-conviction earnings-driven moves where the quantitative, news, and filings agents concurred. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper197",
+              15
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies MRNA and GOOGL and mentions high-conviction, earnings-driven moves with aligned signals, which are the key facts from the reference answer. The additional detail about the system's architecture is not present in the reference and is therefore not necessary for a correct assessment.",
+          "score": 1.0,
+          "seconds": 29.99
+        },
+        {
+          "id": "hard-038",
+          "question": "What was the observed effect of direct same-family self-training on model families, and by how much did performance degrade?",
+          "expected_answer": "Direct same-family self-training was neutral or slightly harmful, causing degradations between 0.1% and 0.6% for three out of four model families.",
+          "answer": "Direct same-family self-training was neutral or slightly harmful for three out of four model families. [S3]\n\nThe performance degradation due to direct same-family self-training ranged between 0.1% and 0.6%. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper340",
+              19
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately conveys the key information about the effect of self-training and the performance degradation range, mirroring the reference answer.",
+          "score": 1.0,
+          "seconds": 29.46
+        },
+        {
+          "id": "hard-041",
+          "question": "What annDCG@10 value did the 10_SA_gplsi_QMGC005 submission achieve for the QuantumCLEF task with k=10?",
+          "expected_answer": "The 10_SA_gplsi_QMGC005 submission achieved an annDCG@10 of 0.5628 for k=10, slightly improving the baseline of 0.5509.",
+          "answer": "The 10_SA_gplsi_QMGC005 submission achieved an annDCG@10 value of 0.5628 for the QuantumCLEF task with k=10. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper438",
+              13
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly states the annDCG@10 value for the specified submission and task, matching the reference answer.",
+          "score": 1.0,
+          "seconds": 29.74
+        },
+        {
+          "id": "hard-044",
+          "question": "What metric was used to evaluate the trainable methods on the released test set, and how was it applied to the binary, type, and scheme heads?",
+          "expected_answer": "Macro-F1 was reported over the fixed official label inventory, with T1 scored on all instances, T2 on fallacious instances, and T3 on non-fallacious instances.",
+          "answer": "Trainable methods were scored using macro-F1. [S2]\n\nThe binary head (T1) was scored on all instances, the type head (T2) on the gold-fallacious subset, and the scheme head (T3) on the gold-non-fallacious subset. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper508",
+              4
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the metric (macro-F1) and how it was applied to each head (T1, T2, T3) aligning with the reference answer.",
+          "score": 1.0,
+          "seconds": 32.37
+        },
+        {
+          "id": "hard-047",
+          "question": "How many entries comprised the portfolio designed to address uncertainty in val→test transfer?",
+          "expected_answer": "A six-entry portfolio was used to cover cells where val→test transfer was uncertain, employing the cite-frame text× anchor-pick method.",
+          "answer": "Listed papers: 0\nDownloaded papers: 0\nIndexed papers: 0\nSupporting documents: 0 downloaded / 0 listed\n\nCatalog snapshot: /Users/mahrukhatif/fall-2026-interest-group-projects/homework_1/clef-rag/index/baseline/snapshots/20261208T033146992713Z-426780f126.html\nIndex built: 2026-12-08T03:48:13.407639+00:00",
+          "supported": null,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 2.08
+        },
+        {
+          "id": "hard-048",
+          "question": "How did the neutral and conflict conditions affect the performance of the strong models, and why does this contradict a hypothesized cause of degradation?",
+          "expected_answer": "Neutral conditions were more damaging than conflict conditions, which injects a country that typically clashes with the prompt, suggesting the degradation isn't due to country clashes.",
+          "answer": "For all three strong models, the neutral condition was more damaging than the conflict condition. [S2]\n\nThis contradicts the hypothesized cause of degradation, which would suggest conflict should score below neutral. [S2]\n\nThe neutral condition flattens answers toward generic content. [S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper105",
+              5
+            ],
+            [
+              "paper105",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states that neutral conditions were more damaging than conflict conditions and explains the contradiction with the hypothesized cause of degradation, also mentioning the flattening of answers toward generic content.",
+          "score": 1.0,
+          "seconds": 32.21
+        },
+        {
+          "id": "hard-050",
+          "question": "For the Calibrated Signals system in the FinMMEval track, what specific Claude model and deployment platform were utilized?",
+          "expected_answer": "Claude Sonnet 4 was used through AWS Bedrock, employing type-specific prompts for both easy and expert question families.",
+          "answer": "Calibrated Signals reports using Claude Sonnet 4 through AWS Bedrock. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper185",
+              5
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the Claude model (Sonnet 4) and deployment platform (AWS Bedrock) as stated in the reference answer.",
+          "score": 1.0,
+          "seconds": 20.76
+        },
+        {
+          "id": "hard-054",
+          "question": "Within the LifeCLEF relation extraction task, what types of entities are considered valid pairs for the 'Transmits' predicate?",
+          "expected_answer": "Disease, Pest, Dissemination_pathway, Vector, Plant are the entity types used as pairs for the 'Transmits' predicate.",
+          "answer": "The 'Transmits' predicate connects entities of compatible types. [S3]\n\nThe 'Transmits' predicate is one of seven binary relation types in the task. [S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper343",
+              5
+            ],
+            [
+              "paper357",
+              2
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": false,
+          "verdict": "partial",
+          "judge_reason": "The system answer describes the predicate in general terms but doesn't list the specific entity types that can be paired with the 'Transmits' predicate as defined in the reference answer.",
+          "score": 0.5,
+          "seconds": 31.01
+        },
+        {
+          "id": "hard-055",
+          "question": "In the LongEval-RAG setting, what is the size of the text windows used when scoring query-document pairs with the BGE reranker?",
+          "expected_answer": "Documents are split into 250-word windows with a 50-word overlap for scoring query-chunk pairs using the BGE reranker.",
+          "answer": "VerbaNexAI splits documents into 250-word windows with 50-word overlap. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper383",
+              2
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "partial",
+          "judge_reason": "The system answer correctly states the window size and overlap, but incorrectly attributes it to VerbaNexAI instead of the LongEval-RAG setting.",
+          "score": 0.5,
+          "seconds": 24.47
+        },
+        {
+          "id": "hard-056",
+          "question": "What principle, observed by Ramponi and Plank, was used to improve performance?",
+          "expected_answer": "Decomposition into shift-invariant subproblems, which outperformed direct domain adaptation, was instantiated in the safety classification system.",
+          "answer": "Ramponi and Plank observed that decomposition into shift-invariant subproblems can outperform direct domain adaptation. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper401",
+              2
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states the key principle observed by Ramponi and Plank and its benefit, as described in the reference answer.",
+          "score": 1.0,
+          "seconds": 26.26
+        },
+        {
+          "id": "hard-058",
+          "question": "What was the classification accuracy achieved for detailed detection and classification of overgeneration in the SimpleText task?",
+          "expected_answer": "Classification accuracy for detailed detection and classification of overgeneration exceeded 80%.",
+          "answer": "The overview of the CLEF 2026 SimpleText task observed a very high classification accuracy of over 80% for the detailed detection and classification of overgeneration. [S3]\n\nThe highest-accuracy multiclass system for Task 2.2 achieved 0.7878 accuracy and 0.7901 document-level F1. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper450",
+              21
+            ],
+            [
+              "paper445",
+              10
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "partial",
+          "judge_reason": "The system answer mentions an accuracy of over 80%, which aligns with the reference answer's key fact. However, it also includes additional details about a multiclass system and task specifics that weren't in the reference.",
+          "score": 0.5,
+          "seconds": 29.98
+        },
+        {
+          "id": "hard-061",
+          "question": "What combination of components facilitated accurate rankings and early, reliable alerts within the eRisk early detection setting?",
+          "expected_answer": "A symptom-guided screening stage, a leakage-free ensemble of MentalBERT models, and a full-history aggregation scheme produced the desired outcomes.",
+          "answer": "A combination of a symptom-guided screening stage, a leakage-free ensemble of MentalBERT models, and a full-history aggregation scheme produced accurate rankings and early, reliable alerts. [S2]\n\nRule-based systems and transformer models catch different people, providing broader coverage. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper121",
+              9
+            ],
+            [
+              "paper132",
+              8
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately restates the key components described in the reference answer.",
+          "score": 1.0,
+          "seconds": 45.73
+        },
+        {
+          "id": "hard-062",
+          "question": "For which BioASQ task and subtask was an annotated dataset and evaluation framework provided by the ELCardioCC task organizers?",
+          "expected_answer": "The ELCardioCC task organizers provided the dataset and framework for the BioASQ challenge on large-scale biomedical semantic indexing and question answering.",
+          "answer": "The ELCardioCC task was organized within the BioASQ challenge at CLEF 2026. [S1]\n\nThe ELCardioCC task organizers provided an annotated dataset and evaluation framework. [S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper4",
+              1
+            ],
+            [
+              "paper12",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "partial",
+          "judge_reason": "The system answer correctly identifies the ELCardioCC task organizers providing a dataset and framework, but it incorrectly states the year (2026) instead of the general BioASQ challenge.",
+          "score": 0.5,
+          "seconds": 26.91
+        },
+        {
+          "id": "hard-068",
+          "question": "What resolution, and associated configuration setting, yielded a performance score of 0.5214 in the ImageCLEF multimodal challenges?",
+          "expected_answer": "A resolution of 1024×1024, with PYTORCH_CUDA_ALLOC_CONF set to 'expandable_segments:False', achieved a performance score of 0.5214.",
+          "answer": "A resolution of 1024x1024 yielded a COMET score of 0.5214. [S2]\n\nThe configuration setting that enabled this score included disabling the expandable segments feature (PYTORCH_CUDA_ALLOC_CONF=\"expandable_segments:False\"). [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper271",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the resolution and the configuration setting (disabling expandable segments) that resulted in the score of 0.5214, although it refers to the score as a 'COMET score' instead of a performance score.",
+          "score": 1.0,
+          "seconds": 27.62
+        },
+        {
+          "id": "hard-069",
+          "question": "What was the difference in BT score between Kimi-CSF and its nearest competitor in French, according to the JOKER Humor Detection, Search, and Translation task?",
+          "expected_answer": "The BT gap ranged from 124 points in French (FR) to 227 in English (EN).",
+          "answer": "Kimi-CSF led by 124 BT points over Kimi-Plain in French. [S3]\n\nKimi-CSF achieved a BT score of 1105.9 in French. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper306",
+              10
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": false,
+          "verdict": "partial",
+          "judge_reason": "The system answer mentions a BT score difference of 124 points in French, which aligns with the reference answer's range (124-227). However, it incorrectly identifies the competitor as 'Kimi-Plain' instead of the nearest competitor.",
+          "score": 0.5,
+          "seconds": 29.34
+        },
+        {
+          "id": "hard-070",
+          "question": "How were the BAKS and BAUS scores combined in the LifeCLEF setting?",
+          "expected_answer": "The scores were combined using their geometric mean, reflecting a focus on retrieval, local verification, and novelty detection.",
+          "answer": "I don't have enough evidence in the available corpus to answer this question.",
+          "supported": false,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 8.9
+        },
+        {
+          "id": "hard-072",
+          "question": "What format is used for the Voight-Kampff Generative AI Detection dataset?",
+          "expected_answer": "The dataset is provided in newline-delimited JSON format, containing identifiers, text, source model, a label, and genre metadata.",
+          "answer": "The Voight-Kampff Generative AI Detection dataset is in newline-delimited JSON format. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper418",
+              4
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the format as newline-delimited JSON, which is a key fact from the reference answer.",
+          "score": 1.0,
+          "seconds": 21.43
+        },
+        {
+          "id": "hard-073",
+          "question": "How does the model penalize deviations from the target feature count *k* when enforcing the budget constraint?",
+          "expected_answer": "A squared penalty enforces the target feature count *k*; deviations increase the energy quadratically, making constraint violations energetically unfavorable.",
+          "answer": "A penalty term of the form 𝑃 (︃ 𝑛∑︁ 𝑖=1 𝑥𝑖−𝑘 )︃2 is added to the original function to enforce a constraint requiring exactly *k* variables to be selected. [S2]\n\nAny deviation from exactly *k* selected features increases the energy quadratically, making constraint violations energetically unfavorable. [S3]\n\nThe penalty strength *P* is incorporated via the size constraint established in Equation 1. [S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper440",
+              3
+            ],
+            [
+              "paper442",
+              4
+            ],
+            [
+              "paper440",
+              10
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the quadratic penalty and its effect on energetically unfavorable constraint violations, aligning with the reference answer.",
+          "score": 1.0,
+          "seconds": 33.13
+        },
+        {
+          "id": "hard-074",
+          "question": "Which two metrics were used to assess retrieval model performance?",
+          "expected_answer": "Normalised Discounted Cumulative Gain (NDCG) and Mean Average Precision (MAP) were the primary evaluation metrics used.",
+          "answer": "The task used Precision (document retrieval precision) as a metric. [S1]\n\nThe official evaluation also used Nugget Coverage to assess retrieval comprehensiveness. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper378",
+              1
+            ],
+            [
+              "paper378",
+              5
+            ]
+          ],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "incorrect",
+          "judge_reason": "The system answer mentions Precision and Nugget Coverage, which are not the same as NDCG and MAP. It misses the key facts of the reference answer.",
+          "score": 0.0,
+          "seconds": 22.69
+        },
+        {
+          "id": "hard-075",
+          "question": "How many official test instances were provided for each in-domain corpus in the shared-task release?",
+          "expected_answer": "Each corpus contributed 340 official test instances in the shared-task release.",
+          "answer": "Listed papers: 511\nDownloaded papers: 508\nIndexed papers: 508\nSupporting documents: 1 downloaded / 1 listed\n- BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering: 50 listed, 50 downloaded, 50 indexed\n- CheckThat!: Source Retrieval for Scientific Web Claims, Fact-Checking Numerical Claims, and Generating Full Fact-Checking Articles: 44 listed, 44 downloaded, 44 indexed\n- ELOQUENT: Evaluation of Generative Language Model Quality: 16 listed, 16 downloaded, 16 indexed\n- eRisk: Early Risk Prediction on the Internet: 41 listed, 41 downloaded, 41 indexed\n- EXIST: sEXism Identification in Social neTworks: 32 listed, 32 downloaded, 32 indexed\n- FinMMEval: Multilingual and Multimodal Evaluation of Financial AI Systems: 28 listed, 28 downloaded, 28 indexed\n- HIPE: Evaluating Accurate and Efficient Person–Place Relation Extraction from Multilingual Historical Texts: 17 listed, 17 downloaded, 17 indexed\n- ImageCLEF: Multimodal Challenges in Medicine, Science, Agritech, and Security: 73 listed, 72 downloaded, 72 indexed\n- JOKER: Humor Detection, Search, and Translation: 14 listed, 14 downloaded, 14 indexed\n- LifeCLEF: AI Challenges for Biodiversity Understanding and Ecosystem Management: 58 listed, 56 downloaded, 56 indexed\n- LongEval: Longitudinal Evaluation of IR Model Performance: 12 listed, 12 downloaded, 12 indexed\n- PAN: Digital Text Forensics and Stylometry: 50 listed, 50 downloaded, 50 indexed\n- QuantumCLEF: Quantum Computing, Information Retrieval and Recommender Systems: 8 listed, 8 downloaded, 8 indexed\n- SimpleText: Simplify Scientific Text (and Nothing More): 30 listed, 30 downloaded, 30 indexed\n- TalentCLEF: Skill and Job Title Intelligence for Human Capital Management: 18 listed, 18 downloaded, 18 indexed\n- Touché: Argumentation Systems: 20 listed, 20 downloaded, 20 indexed\n\nCatalog snapshot: /Users/mahrukhatif/fall-2026-interest-group-projects/homework_1/clef-rag/index/baseline/snapshots/20261208T033146992713Z-426780f126.html\nIndex built: 2026-12-08T03:48:13.407639+00:00",
+          "supported": null,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 1.97
+        },
+        {
+          "id": "hard-081",
+          "question": "For training and validation of the predictive machine-learning tool, what dataset was utilized?",
+          "expected_answer": "An independent S&P 500 dataset was used for training and validation of the predictive machine-learning tool.",
+          "answer": "The predictive machine-learning tool was trained and validated on an independent S&P 500 dataset. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper196",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states the dataset used for training and validation, matching the reference answer.",
+          "score": 1.0,
+          "seconds": 23.99
+        },
+        {
+          "id": "hard-083",
+          "question": "How did incorporating Concept Unique Identifiers (CUIs) as optional hints affect the Qwen2.5-VL-7B CUI variant's performance on the ImageCLEF multimodal task, specifically concerning BERT, ROUGE, and alignment scores?",
+          "expected_answer": "The CUI variant slightly reduced BERT, ROUGE, and alignment scores compared to the image-only baseline, demonstrating trade-offs with concept guidance.",
+          "answer": "The Qwen2.5-VL-7B CUI variant slightly reduced BERT, ROUGE, and alignment scores compared with the image-only baseline. [S2]\n\nCUIs were incorporated as optional hints rather than required words in the Qwen2.5-VL-7B CUI variant. [S1][S5]\n\nThe Qwen2.5-VL-7B CUI variant improved the overall score, similarity, MedCAT, and alignment compared to the Qwen2.5-VL-3B image-only baseline. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper251",
+              1
+            ],
+            [
+              "paper251",
+              11
+            ],
+            [
+              "paper251",
+              1
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "partial",
+          "judge_reason": "The system answer correctly states the reduction in BERT, ROUGE, and alignment scores, but also includes contradictory information about an overall score improvement. While it provides additional details about CUI incorporation, the conflicting information impacts the overall assessment.",
+          "score": 0.5,
+          "seconds": 33.28
+        },
+        {
+          "id": "hard-086",
+          "question": "What prompt was used to instruct GPT-5.5 to generate fake texts for the Brown corpus in this experiment?",
+          "expected_answer": "The prompt instructed GPT-5.5 to 'Write a 250-word continuation of the following text.'",
+          "answer": "To generate fake Brown corpus texts, GPT-5.5 was instructed with the prompt: \"Write a 250-word continuation of the following text. Use the same style, vocabulary, and punctuation.\" [S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper386",
+              4
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer includes the key fact from the reference answer (writing a 250-word continuation) and adds extra, correct details about style, vocabulary, and punctuation. This is a valid paraphrase.",
+          "score": 1.0,
+          "seconds": 25.02
+        },
+        {
+          "id": "hard-089",
+          "question": "How did the model differentiate between well-defined roles like 'Data Scientist' and broader roles like 'Nurse'?",
+          "expected_answer": "For well-defined roles, domain-specific skills were retrieved at high ranks, while for broader roles, core clinical skills were consistently ranked above soft skills.",
+          "answer": "The model demonstrated strong performance on well-defined roles such as Data Scientist and Software Engineer, correctly retrieving domain-specific skills at high ranks. [S2]\n\nFor broader roles such as Nurse, core clinical skills were consistently ranked above contextual soft skills. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper477",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately captures the key points of the reference answer, describing the model's behavior for both well-defined and broader roles.",
+          "score": 1.0,
+          "seconds": 27.43
+        },
+        {
+          "id": "hard-094",
+          "question": "What was the overall QWK score achieved by the best model when evaluated on the test set, relative to its development set QWK of 0.863?",
+          "expected_answer": "The best model's overall QWK dropped from 0.863 on the development set to 0.713 on the test set.",
+          "answer": "The best model achieved an overall QWK of 0.713 on the Additional test set. [S2]\n\nThe best model's development set QWK was 0.863, and its overall QWK dropped to 0.713. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper98",
+              23
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly states the QWK scores for both the development and test sets and accurately describes the drop in performance.",
+          "score": 1.0,
+          "seconds": 27.9
+        },
+        {
+          "id": "hard-096",
+          "question": "In Experiment 4 of the FinMMEval track, what four inference-time techniques were evaluated to improve output quality without model modification?",
+          "expected_answer": "Structured IR, Self-Refine, Judge Filtered, and Consistency Check were tested, each involving multiple steps and LLM-based scoring/filtering.",
+          "answer": "In Experiment 4, Structured IR, Self-Refine, LLM-as-Judge, and Consistency Check were evaluated. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper198",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "partial",
+          "judge_reason": "The system answer correctly identifies three of the four techniques (Structured IR, Self-Refine, and Consistency Check) and uses a slightly different name for the fourth ('LLM-as-Judge' instead of 'Judge Filtered'), but the core concept is the same.",
+          "score": 0.5,
+          "seconds": 22.76
+        },
+        {
+          "id": "hard-097",
+          "question": "How many trained annotators participated in the human annotation process for the HIPE competition?",
+          "expected_answer": "Eight trained annotators participated, with at least two native-language annotators per language, and disagreements were resolved through discussion.",
+          "verdict": "error",
+          "error": "The question refers to an unknown track. Use clef-rag stats to list tracks.",
+          "score": 0.0,
+          "seconds": 2.0
+        },
+        {
+          "id": "hard-103",
+          "question": "How is F1TW calculated, and what does its value signify in the context of the eRisk task?",
+          "expected_answer": "F1TW is the harmonic mean of precision and recall (F1), where *k* represents the number of conversational turns needed for a diagnosis; higher values indicate fewer interactions.",
+          "answer": "F1TW (F1-Score Turn Weighted) captures the balance between precision and recall in the identification of BDI-II symptoms while also accounting for conversational efficiency. [S2]\n\nF1TW penalizes solutions requiring a large number of conversational turns before producing a diagnosis. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper125",
+              8
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies that F1TW balances precision and recall and penalizes solutions requiring many turns, aligning with the reference's explanation of harmonic mean and fewer interactions.",
+          "score": 1.0,
+          "seconds": 24.24
+        },
+        {
+          "id": "hard-105",
+          "question": "What model(s) were utilized in the leaderboard submission and alternatives for the CheckThat! task?",
+          "expected_answer": "Qwen3 8B and Qwen3.5 9B models were used, with one submission utilizing Qwen3 8B and two alternatives using Qwen3.5 9B.",
+          "answer": "In Task 1, microsoft/harrieross-v1-27b retrieves candidate papers and Qwen3 rerankers reorder them. [S1]\n\nIn Task 2, Mistral-Small-3.1-24B- Base-2503 scores claim–verdict pairs. [S1]\n\nIn Task 3, Llama-3.2-1B prepares short citation sentences and selects usable evidence documents; Mistral-Small-4- 119B-2603-NVFP4 then writes the article body. [S1]",
+          "supported": true,
+          "cited": [
+            [
+              "paper70",
+              1
+            ]
+          ],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "incorrect",
+          "judge_reason": "The system answer describes models used in different tasks within the CheckThat! framework, but does not mention the specific models (Qwen3 8B and Qwen3.5 9B) used in the leaderboard submission and alternatives as stated in the reference answer.",
+          "score": 0.0,
+          "seconds": 33.86
+        },
+        {
+          "id": "hard-106",
+          "question": "How are strategies 2-4 structured in relation to the presence of translation and imperfection?",
+          "expected_answer": "Strategies 2–4 form a 2×2 factor based on whether they include translation and/or imperfection.",
+          "answer": "Strategies 2–4 form a 2×2 factor on (has_translation, has_imperfection). [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper102",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the 2x2 factor and the variables involved (translation and imperfection), aligning with the reference answer.",
+          "score": 1.0,
+          "seconds": 23.42
+        },
+        {
+          "id": "hard-107",
+          "question": "How did the Macro F1 metric's equal weighting of classes impact recall for the JUDGEMENTAL class in the EXIST 2026 sEXism Identification task?",
+          "expected_answer": "The Macro F1 weighting resulted in a recall decrease for JUDGEMENTAL (0.412 to 0.392) that exceeded the recall gain for DIRECT (0.878 to 0.885).",
+          "answer": "The Macro F1 metric's equal weighting of classes resulted in a net recall loss on the JUDGEMENTAL class. [S2]\n\nThe JUDGEMENTAL class is a minority class with 51 instances compared to 139 for the DIRECT class. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper173",
+              7
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "partial",
+          "judge_reason": "The system answer correctly identifies a recall loss for the JUDGEMENTAL class due to the Macro F1 metric, but it doesn't quantify the change or mention the contrasting gain for the DIRECT class as the reference answer does. The information about class sizes is relevant context but not a core fact.",
+          "score": 0.5,
+          "seconds": 26.35
+        },
+        {
+          "id": "hard-108",
+          "question": "What temperature and *topp* values were used when running the models?",
+          "expected_answer": "All models were run with a temperature of 𝑡 = 1 and *topp* = 1.",
+          "answer": "I don't have enough evidence in the available corpus to answer this question.",
+          "supported": false,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 12.62
+        },
+        {
+          "id": "hard-109",
+          "question": "What F1-score did the EfficientNet B1 model achieve in ImageCLEFmedical Caption 2026, and what was its secondary F1-score?",
+          "expected_answer": "The EfficientNet B1 model achieved an F1-score of 0.5648 and a secondary F1-score of 0.9336 in ImageCLEFmedical Caption 2026.",
+          "answer": "The EfficientNet B1 model achieved a Primary F1-score of 0.5648 in ImageCLEFmedical Caption 2026. [S2][S5]\n\nThe EfficientNet B1 model achieved a Secondary F1-score of 0.9336 in ImageCLEFmedical Caption 2026. [S2][S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper264",
+              7
+            ],
+            [
+              "paper264",
+              8
+            ]
+          ],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly states both F1-scores mentioned in the reference answer.",
+          "score": 1.0,
+          "seconds": 29.49
+        },
+        {
+          "id": "hard-110",
+          "question": "What two specific query types (identified by query ID and description) caused complete failure on the English training set?",
+          "expected_answer": "Queries a(qid 0) and acidic(qid 8) resulted in complete failure, due to stop-word ambiguity and morphological gaps in relevant jokes.",
+          "answer": "I don't have enough evidence in the available corpus to answer this question.",
+          "supported": false,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 13.04
+        },
+        {
+          "id": "hard-113",
+          "question": "How does employing an AND condition impact false positives and system robustness in multi-key watermarking schemes?",
+          "expected_answer": "An AND condition reduces false positives but introduces brittleness, as attacks can suppress either signal independently, creating a precision-robustness trade-off.",
+          "answer": "The AND condition in dual-key detection reduces the expected false positives from approximately 2 (single key) to approximately 0.1 (dual key). [S1][S2]\n\nEmploying an AND condition introduces a precision–robustness trade-off, as the attack can suppress either key’s Z-score below the threshold, even if the other key’s signal is strong. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper409",
+              1
+            ],
+            [
+              "paper409",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the reduction in false positives and the precision-robustness trade-off, aligning with the reference answer's key points.",
+          "score": 1.0,
+          "seconds": 29.09
+        },
+        {
+          "id": "hard-115",
+          "question": "In the TalentCLEF task, what types of technical terms were retained during text preprocessing to preserve job-related competency information?",
+          "expected_answer": "Programming languages, frameworks, and specialized technologies were preserved to retain semantic signals relevant to job competencies.",
+          "answer": "VerbaNexAI retained technical expressions frequently used in professional contexts, such as programming languages, frameworks, and specialized technologies. [S2]\n\nDuring Spanish translation, technical terms, frameworks (e.g., “.NET”, “Azure”, “Git”), and objective entities were preserved verbatim. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper483",
+              4
+            ],
+            [
+              "paper474",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies programming languages, frameworks, and specialized technologies as retained terms, aligning with the reference answer's description of preserving job-related competency information. The system answer provides more specific examples, which is acceptable.",
+          "score": 1.0,
+          "seconds": 22.26
+        },
+        {
+          "id": "hard-116",
+          "question": "What was the granularity-F1 score achieved on the official test set for the BIO tagging sub-task within the Touché Argumentation Systems shared task?",
+          "expected_answer": "The BIO tagging sub-task achieved a granularity-F1 score of 0.587 on the official test set, the lowest among submitted systems.",
+          "answer": "The granularity-F1 score achieved by The Overfitters on the official test set for the BIO tagging sub-task (ST2) was 0.587. [S1][S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper504",
+              1
+            ],
+            [
+              "paper504",
+              5
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly states the granularity-F1 score and the sub-task, although it mentions 'The Overfitters' which isn't in the reference. The key fact is present.",
+          "score": 1.0,
+          "seconds": 25.51
+        },
+        {
+          "id": "hard-118",
+          "question": "How will fact language and fact content be varied to isolate the contributions of code-switching avoidance and language frame consistency?",
+          "expected_answer": "Fact language will be varied independently of fact content, as detailed in Section 7.3, to assess these specific contributions.",
+          "answer": "SRH-ReliableAI plans to vary fact language independently of fact content to separate the contributions of code-switching avoidance and language-frame-consistency. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper107",
+              7
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately reflects the key point about varying fact language independently of fact content, although it includes an unnecessary detail about the project name and a section reference.",
+          "score": 1.0,
+          "seconds": 22.91
+        },
+        {
+          "id": "hard-119",
+          "question": "Within the EXIST task, what two variations of fusion models were explored to assess the impact of incorporating physiological signals?",
+          "expected_answer": "A non-gated model directly concatenating sensor vectors and a gated fusion model were investigated to evaluate physiological signal integration.",
+          "answer": "I couldn't verify an answer against the retrieved passages. Try a narrower question.",
+          "supported": false,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 26.52
+        },
+        {
+          "id": "hard-122",
+          "question": "In LongEval, what retrieval model served as the foundation for the RM3 reformulation process?",
+          "expected_answer": "BM25 was used as the base retrieval model, with documents from reciprocal rank fused LLM judgments moved to the top of the ranking.",
+          "answer": "I couldn't verify an answer against the retrieved passages. Try a narrower question.",
+          "supported": false,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 32.27
+        },
+        {
+          "id": "hard-123",
+          "question": "Following preprocessing and deduplication for the PAN Digital Text Forensics and Stylometry task, how many training examples remained?",
+          "expected_answer": "23,682 PAN training examples were retained after preprocessing and exact-text deduplication.",
+          "answer": "After preprocessing and exact-text deduplication, 23,682 PAN training examples were retained. [S3]\n\nThe official PAN 2026 validation split contained 3,589 examples after preprocessing. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper395",
+              2
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly states the number of training examples remaining after preprocessing and deduplication, which is the key fact from the reference answer. It also provides additional, correct information about the validation split.",
+          "score": 1.0,
+          "seconds": 24.29
+        },
+        {
+          "id": "hard-125",
+          "question": "By how much did finetuning the cross-encoder with criticality constraints improve MRR compared to the original bi-encoder on the TalentCLEF test set?",
+          "expected_answer": "Finetuning the cross-encoder with criticality constraints resulted in a +0.1027 MRR gain over the original bi-encoder.",
+          "answer": "Finetuning the cross-encoder with criticality constraints improved MRR by +0.1027 over the original bi-encoder. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper476",
+              5
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states the MRR improvement achieved by finetuning the cross-encoder with criticality constraints compared to the original bi-encoder, matching the reference answer.",
+          "score": 1.0,
+          "seconds": 26.8
+        },
+        {
+          "id": "hard-126",
+          "question": "For the AEC system within the Touché task, what type of rule proved more effective than rejection filters in addressing overprediction?",
+          "expected_answer": "A positive rule matching a surface convention in the gold labels was more effective than rejection filters for AEC.",
+          "answer": "For AEC, a positive rule matching an implicit surface convention proved more effective than rejection filters in addressing overprediction. [S3]\n\nAEC's dominant overprediction pattern reflected an implicit surface convention in the gold labels. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper498",
+              5
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the key fact that a positive rule matching a surface convention was more effective than rejection filters for AEC, although it adds the detail that the convention was implicit.",
+          "score": 1.0,
+          "seconds": 20.17
+        },
+        {
+          "id": "hard-127",
+          "question": "What specific evaluation metrics were employed by the eRisk 2026 organisers for assessing system performance?",
+          "expected_answer": "Dialogue Clinical Health Ranking (DCHR), Average Difference of Overall Depression Level (ADODL), Average Symptom Hit Rate (ASHR), LDCHR, and LASHR were used.",
+          "answer": "The eRisk 2026 organizers employed ranking metrics such as P@10 and NDCG to evaluate system performance based on user risk rankings. [S2]\n\nThe eRisk 2026 organizers assessed classification performance using Precision, Recall, and F1-score. [S3]\n\nThe eRisk 2026 organizers used metrics including Dialogue Clinical Health Ranking (DCHR), Average Difference of Overall Depression Level (ADODL), Average Symptom Hit Rate (ASHR), Longitudinal Dialogue Clinical Health Ranking (LDCHR), and Longitudinal Average Symptom Hit Rate (LASHR). [S4]",
+          "supported": true,
+          "cited": [
+            [
+              "paper111",
+              12
+            ],
+            [
+              "paper128",
+              4
+            ],
+            [
+              "paper115",
+              4
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer includes the key metrics listed in the reference answer (DCHR, ADODL, ASHR, LDCHR, LASHR) alongside some additional metrics (P@10, NDCG, Precision, Recall, F1-score).",
+          "score": 1.0,
+          "seconds": 29.4
+        },
+        {
+          "id": "hard-129",
+          "question": "What format should inline citations take?",
+          "expected_answer": "Inline citations should be formatted as (source: <url>), and only URLs from the provided valid sources list are permitted.",
+          "answer": "The DS@GT ARC team's pipeline places inline citations of the form (source: <filename>) at the end of sentences that draw on evidence. [S2]\n\nSourceMinds requires factual sentences to include inline citations in the form (source: URL). [S4]\n\nAKSH mandates that every factual sentence ends with (source: <url>), and multi-source citations use (source: <url1>; <url2>). [S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper90",
+              7
+            ],
+            [
+              "paper65",
+              5
+            ],
+            [
+              "paper80",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the (source: <url>) format for inline citations and mentions the use of multiple URLs, aligning with the reference answer's key points.",
+          "score": 1.0,
+          "seconds": 27.76
+        },
+        {
+          "id": "hard-130",
+          "question": "How did the method architecture perform when applied to both the rubric-based and simple rating tracks within the ELOQUENT evaluation?",
+          "expected_answer": "It demonstrated a unified approach capable of handling different scoring granularities without requiring task-specific engineering.",
+          "answer": "The WSE-Research system used track-conditional prompting, employing few-shot retrieval-augmented prompting for the rubric-based track and zero-shot prompting for the simple rating track. [S3]\n\nThe rubric-based track achieved a quadratic weighted kappa (QWK) of 0.65, while the simple rating track achieved a QWK of 0.46. [S1]",
+          "supported": true,
+          "cited": [
+            [
+              "paper103",
+              1
+            ],
+            [
+              "paper103",
+              4
+            ]
+          ],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "partial",
+          "judge_reason": "The system answer describes the specific prompting strategies and performance metrics (QWK scores) used for each track, while the reference answer focuses on the method's ability to handle different scoring granularities without task-specific engineering. The system answer provides details not present in the reference, but doesn't directly address the core concept of unified handling of scoring granularities.",
+          "score": 0.5,
+          "seconds": 30.04
+        },
+        {
+          "id": "hard-133",
+          "question": "What run ID was used for the ImageCLEF Task 1 official submission, E3 (Pixel-RF + AE-Ensemble), on the real_unknown test set?",
+          "expected_answer": "The run ID used for the official submission, E3 (Pixel-RF + AE-Ensemble), was 1170.",
+          "answer": "The run ID for the ImageCLEF Task 1 official submission, E3 (Pixel-RF + AE-Ensemble), on the real_unknown test set was 1170. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper288",
+              7
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the run ID as 1170, which is the key fact in the reference answer. The [S3] tag is irrelevant to the correctness of the answer.",
+          "score": 1.0,
+          "seconds": 22.88
+        },
+        {
+          "id": "hard-134",
+          "question": "Search, and Translation lab, what differentiates safe from unsafe training data reuse?",
+          "expected_answer": "Safe reuse relies on matching English names, while unsafe reuse is based solely on identifiers, potentially introducing incorrect translations.",
+          "answer": "DUTH at CLEF JOKER 2026 distinguishes between safe training reuse based on matching English names and unsafe reuse based only on identifiers. [S3]\n\nUnsafe training data reuse occurs when identifiers in the training set appear in the test set but not always with the same English expression. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper307",
+              14
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the difference between safe and unsafe training data reuse, highlighting the importance of matching English names for safe reuse and the potential for incorrect translations when relying solely on identifiers.",
+          "score": 1.0,
+          "seconds": 26.54
+        },
+        {
+          "id": "hard-137",
+          "question": "For the PAN Digital Text Forensics and Stylometry task, what type of model architecture was utilized as a classification backbone for comparing adjacent sentence pairs?",
+          "expected_answer": "An encoder model from the ModernBERT-family, exposed via the Hugging Face Transformers sequence-classification interface, served as the classification backbone.",
+          "answer": "Team ULILLE utilized Ettin cross-encoders as a classification backbone over adjacent sentence pairs. [S4]\n\nTeam StyleFusion utilized a DeBERTa-v3-large model as a transformer branch for sentence boundary classification. [S3][S6]",
+          "supported": true,
+          "cited": [
+            [
+              "paper435",
+              2
+            ],
+            [
+              "paper415",
+              4
+            ],
+            [
+              "paper435",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "partial",
+          "judge_reason": "The system answer mentions Ettin cross-encoders and DeBERTa-v3-large models, which are specific implementations, while the reference answer describes a more general 'encoder model from the ModernBERT-family'. While not identical, both fall under the broader category of transformer-based architectures used for classification.",
+          "score": 0.5,
+          "seconds": 26.32
+        },
+        {
+          "id": "hard-142",
+          "question": "What macro-averaged F1 scores were achieved on the blind test set for the English, Russian, and Bilingual subtasks of BioASQ?",
+          "expected_answer": "The scores were 0.4733 (English), 0.5057 (Russian), and 0.4527 (Bilingual) on the blind test set.",
+          "answer": "The HSE NLP Team achieved a macro F1 score of 0.4733 on the English subtask. [S1][S5]\n\nThe HSE NLP Team achieved a macro F1 score of 0.5057 on the Russian subtask. [S1][S5]\n\nThe HSE NLP Team achieved a macro F1 score of 0.4527 on the Bilingual subtask. [S1][S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper46",
+              1
+            ],
+            [
+              "paper46",
+              16
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly states the macro-averaged F1 scores for each subtask as presented in the reference answer.",
+          "score": 1.0,
+          "seconds": 30.35
+        },
+        {
+          "id": "hard-143",
+          "question": "How does the no-gold detector function during inference within the CheckThat! pipeline?",
+          "expected_answer": "It operates without ground-truth labels, trained to identify the absence of a gold label within the candidate verdict set.",
+          "answer": "During inference, the no-gold detector relies solely on statistical patterns learned during training to estimate whether the candidate set is likely to contain a correct verdict. [S3]\n\nIf the detector labels a candidate set as 'No', all candidate reasoning traces and verdicts are discarded, and the verifier predicts the final prediction directly. [S3]\n\nThe detector operates without access to the ground-truth label during inference. [S4][S6]",
+          "supported": true,
+          "cited": [
+            [
+              "paper87",
+              5
+            ],
+            [
+              "paper87",
+              3
+            ],
+            [
+              "paper87",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the no-gold detector's function, emphasizing its operation without ground-truth labels and its role in discarding candidate sets. It also correctly explains the consequence of a 'No' label.",
+          "score": 1.0,
+          "seconds": 27.6
+        },
+        {
+          "id": "hard-144",
+          "question": "What was the total number of training triplets generated for the ModernBERT-base configurations?",
+          "expected_answer": "A total of 78,667 training triplets were generated using the specified hyperparameters and training procedures.",
+          "answer": "Listed papers: 511\nDownloaded papers: 508\nIndexed papers: 508\nSupporting documents: 1 downloaded / 1 listed\n- BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering: 50 listed, 50 downloaded, 50 indexed\n- CheckThat!: Source Retrieval for Scientific Web Claims, Fact-Checking Numerical Claims, and Generating Full Fact-Checking Articles: 44 listed, 44 downloaded, 44 indexed\n- ELOQUENT: Evaluation of Generative Language Model Quality: 16 listed, 16 downloaded, 16 indexed\n- eRisk: Early Risk Prediction on the Internet: 41 listed, 41 downloaded, 41 indexed\n- EXIST: sEXism Identification in Social neTworks: 32 listed, 32 downloaded, 32 indexed\n- FinMMEval: Multilingual and Multimodal Evaluation of Financial AI Systems: 28 listed, 28 downloaded, 28 indexed\n- HIPE: Evaluating Accurate and Efficient Person–Place Relation Extraction from Multilingual Historical Texts: 17 listed, 17 downloaded, 17 indexed\n- ImageCLEF: Multimodal Challenges in Medicine, Science, Agritech, and Security: 73 listed, 72 downloaded, 72 indexed\n- JOKER: Humor Detection, Search, and Translation: 14 listed, 14 downloaded, 14 indexed\n- LifeCLEF: AI Challenges for Biodiversity Understanding and Ecosystem Management: 58 listed, 56 downloaded, 56 indexed\n- LongEval: Longitudinal Evaluation of IR Model Performance: 12 listed, 12 downloaded, 12 indexed\n- PAN: Digital Text Forensics and Stylometry: 50 listed, 50 downloaded, 50 indexed\n- QuantumCLEF: Quantum Computing, Information Retrieval and Recommender Systems: 8 listed, 8 downloaded, 8 indexed\n- SimpleText: Simplify Scientific Text (and Nothing More): 30 listed, 30 downloaded, 30 indexed\n- TalentCLEF: Skill and Job Title Intelligence for Human Capital Management: 18 listed, 18 downloaded, 18 indexed\n- Touché: Argumentation Systems: 20 listed, 20 downloaded, 20 indexed\n\nCatalog snapshot: /Users/mahrukhatif/fall-2026-interest-group-projects/homework_1/clef-rag/index/baseline/snapshots/20261208T033146992713Z-426780f126.html\nIndex built: 2026-12-08T03:48:13.407639+00:00",
+          "supported": null,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 2.39
+        },
+        {
+          "id": "hard-147",
+          "question": "What hardware was used for dense encoding within the JOKER Humor Detection, Search, and Translation task?",
+          "expected_answer": "Dense encoding utilized an NVIDIA A100 GPU (40 GB) within a Google Colab Pro environment.",
+          "answer": "The JOKER Humor Detection, Search, and Translation task used an NVIDIA RTX A6000 GPU for neural models. [S5]\n\nDense encoding was performed on an NVIDIA A100 GPU for the Cairo University submission. [S6]",
+          "supported": true,
+          "cited": [
+            [
+              "paper307",
+              12
+            ],
+            [
+              "paper308",
+              8
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the NVIDIA A100 GPU used for dense encoding, although it also mentions an RTX A6000 which is not the primary hardware. It also correctly associates the A100 with the Cairo University submission.",
+          "score": 1.0,
+          "seconds": 27.81
+        },
+        {
+          "id": "hard-148",
+          "question": "Within the LifeCLEF AI Challenges for Biodiversity Understanding and Ecosystem Management, what metric is used to evaluate the predicted identity partition of the test set?",
+          "expected_answer": "The Adjusted Rand Index (ARI), as defined in reference [17], is the official metric used to compare the predicted identity partition with the ground truth.",
+          "answer": "The official metric is the ARI [ 17] between the predicted identity partition and the hidden ground-truth identity partition. [S2]\n\nThe official metric is the Adjusted Rand Index (ARI). [S6]\n\nPerformance is measured using Adjusted Rand Index (ARI). [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper347",
+              3
+            ],
+            [
+              "paper361",
+              2
+            ],
+            [
+              "paper371",
+              1
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the Adjusted Rand Index (ARI) as the evaluation metric, aligning with the reference answer.",
+          "score": 1.0,
+          "seconds": 24.61
+        },
+        {
+          "id": "hard-149",
+          "question": "How does Corrective RAG (CRAG) address the issue of potentially untrustworthy retrieved contexts in RAG systems?",
+          "expected_answer": "CRAG introduces an active, intermediate evaluation layer that attempts to sanitize retrieved context before generation.",
+          "answer": "Corrective RAG (CRAG) attempts to sanitize the retrieved context before generation using an intermediate evaluation layer. [S2]\n\nCRAG filters chunks pre-generation and enforces entailment of generated claims to the cited material post-generation. [S1]",
+          "supported": true,
+          "cited": [
+            [
+              "paper381",
+              1
+            ],
+            [
+              "paper381",
+              2
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the core mechanism of CRAG - an intermediate evaluation layer for sanitizing retrieved context - and adds a relevant detail about filtering and entailment.",
+          "score": 1.0,
+          "seconds": 38.73
+        },
+        {
+          "id": "hard-150",
+          "question": "What percentage of texts in the PAN Digital Text Forensics and Stylometry task were captured without truncation when using a 1024-token transformer input limit?",
+          "expected_answer": "87.1% of texts were captured without truncation using a 1024-token transformer input limit.",
+          "answer": "A 1024-token transformer input limit captures 87.1% of texts without truncation. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper408",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states the key fact about the percentage of texts captured without truncation.",
+          "score": 1.0,
+          "seconds": 22.03
+        },
+        {
+          "id": "hard-151",
+          "question": "How does Strategy 2, used in Phase 2, incorporate examples to guide simplification?",
+          "expected_answer": "It includes two document-level input–output pairs from the Cochrane-auto 2025 corpus within the prompt as few-shot demonstrations.",
+          "answer": "Strategy 2 incorporates six input–output pairs covering diverse sentence types to provide the model with demonstrations of varied simplification operations. [S2]\n\nThese examples include qualitative conclusions, study descriptions, numerical results with statistical parameters, and research recommendations. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper454",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": false,
+          "verdict": "partial",
+          "judge_reason": "The system answer describes the examples in more detail than the reference, but the core idea of using input-output pairs as demonstrations is present. While the number of examples differs, the system's description is compatible with the reference.",
+          "score": 0.5,
+          "seconds": 24.19
+        },
+        {
+          "id": "hard-152",
+          "question": "What was the NDCG(graded) achieved by classum in the TalentCLEF task?",
+          "expected_answer": "classum achieved an NDCG(graded) of 0.8068, which was the highest overall performance in the TalentCLEF task.",
+          "answer": "classum achieved an NDCG(graded) of 0.8068 in the TalentCLEF task. [S2][S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper475",
+              12
+            ],
+            [
+              "paper475",
+              12
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly states the NDCG(graded) value and the task.",
+          "score": 1.0,
+          "seconds": 23.5
+        },
+        {
+          "id": "hard-154",
+          "question": "In the eRisk Early Risk Prediction task, what constitutes the primary unit of evidence stored within the user buffer?",
+          "expected_answer": "The target user’s writing is the main unit of evidence stored in the buffer, alongside contextual information from the same thread.",
+          "answer": "The primary unit of evidence stored within the user buffer is the target user's writing. [S2]\n\nThe buffer stores target-user writings with the highest screening scores. [S2][S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper131",
+              5
+            ],
+            [
+              "paper131",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the target user's writing as the primary unit of evidence, and also mentions the inclusion of writings with high screening scores, which is a compatible detail.",
+          "score": 1.0,
+          "seconds": 20.93
+        },
+        {
+          "id": "hard-159",
+          "question": "How were documents processed prior to retrieval within the FinMMEval track to maintain data integrity?",
+          "expected_answer": "Documents were parsed into retrieval units, avoiding splits of financial tables and multilingual news evidence to preserve numerical values and contextual descriptions.",
+          "answer": "The HU_LLM_Fin team used a custom \"Row-Aware Chunking\" algorithm to parse financial statements, injecting table headers and date contexts into 4-row chunks to preserve context. [S2]\n\nTextSentinels preserved the original ordering of documents and avoided splitting financial tables and multilingual news evidence during parsing to keep numerical values, row headers, and contextual descriptions within the same retrieval unit. [S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper187",
+              3
+            ],
+            [
+              "paper193",
+              5
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies that documents were parsed to avoid splitting financial tables and multilingual news evidence to preserve numerical values and contextual descriptions, aligning with the reference answer. It also adds details about the specific method (Row-Aware Chunking) and TextSentinels, which are compatible with the reference.",
+          "score": 1.0,
+          "seconds": 26.35
+        },
+        {
+          "id": "hard-160",
+          "question": "For the HIPE task, what two relation types are classified for each person-place entity pair?",
+          "expected_answer": "The system classifies pairs as having an 'at' relation (TRUE, PROBABLE, or FALSE) or an 'isAt' relation (TRUE or FALSE).",
+          "answer": "For the HIPE task, the two relation types classified for each person-place entity pair are 'at' and 'isAt'. [S1][S2][S3][S4][S5][S6]",
+          "supported": true,
+          "cited": [
+            [
+              "paper212",
+              1
+            ],
+            [
+              "paper212",
+              2
+            ],
+            [
+              "paper215",
+              1
+            ],
+            [
+              "paper219",
+              2
+            ],
+            [
+              "paper212",
+              3
+            ],
+            [
+              "paper222",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the two relation types ('at' and 'isAt') mentioned in the reference answer.",
+          "score": 1.0,
+          "seconds": 26.04
+        },
+        {
+          "id": "hard-161",
+          "question": "How could the zero-shot hybrid prompting strategy be improved to incorporate domain-specific context and mitigate visual noise?",
+          "expected_answer": "Replacing the static few-shot pool with a dynamic RAG framework indexing training questions in a semantic vector space is suggested.",
+          "answer": "The zero-shot hybrid prompting strategy could be improved by replacing the static prompt pool with a dynamic RAG framework to supply domain-specific context. [S2]\n\nAnother potential improvement involves using a multi-agent consensus approach, generating candidate answers in parallel across multiple languages and using a judge model to select the most translation-consistent response. [S2]\n\nParameter-efficient fine-tuning with LoRA, combined with visual attention masks that focus the encoder on text-heavy image regions, could also reduce the calibration burden. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper273",
+              8
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "partial",
+          "judge_reason": "The system answer correctly identifies the dynamic RAG framework suggestion from the reference answer, but also includes additional suggestions not present in the reference.",
+          "score": 0.5,
+          "seconds": 24.12
+        }
+      ],
+      "summary": {
+        "questions": 80,
+        "answer_score": 0.75,
+        "correct": 53,
+        "partial": 14,
+        "incorrect": 2,
+        "abstained": 10,
+        "error": 1,
+        "cited_gold_paper": 0.7875,
+        "cited_gold_page": 0.6875,
+        "median_seconds": 26.335
+      }
+    },
+    "improved": {
+      "index_dir": "homework_1/clef-rag/index/full",
+      "results": [
+        {
+          "id": "hard-001",
+          "question": "How does the approach to Relation Extraction (RE) in the BioASQ challenge differ from a combined NER and RE model?",
+          "expected_answer": "The RE task is decoupled from NER, enabling the model to focus on semantic dependencies for Mention-Level (M-RE) extraction, following a 'frustratingly easy' pipeline.",
+          "verdict": "error",
+          "error": "The answer hit its output limit. Try a narrower question.",
+          "score": 0.0,
+          "seconds": 10.84
+        },
+        {
+          "id": "hard-002",
+          "question": "How does the evidence coverage metric treat source URLs listed in end-note citations, even if not used in the body of the output?",
+          "expected_answer": "A premise URL is considered covered if it appears in a citation, including those listed in end-notes, regardless of whether it's used in the body.",
+          "answer": "Evidence coverage counts a premise URL as covered whenever it appears in a citation anywhere in the output. [S2]\n\nThe evidence-coverage metric includes URLs listed in end-note citations, even if not used in the body of the output. [S2]\n\nRemoving the end-note, which lists unused sources, causes evidence coverage to fall to about 0.50. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper85",
+              7
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately reflects the reference answer's statement that URLs in end-note citations are considered covered, and provides additional context about the impact of removing end-note citations on the evidence coverage metric.",
+          "score": 1.0,
+          "seconds": 23.28
+        },
+        {
+          "id": "hard-003",
+          "question": "What dimensionality are the vectors produced by the BGE-M3 model used for passage embedding in the ELOQUENT task?",
+          "expected_answer": "The BGE-M3 model produces 1024-dimensional vectors for passage embedding within the ELOQUENT evaluation framework.",
+          "answer": "The BGE-M3 model produces vectors with a dimensionality of 1024. [S3][S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper108",
+              4
+            ],
+            [
+              "paper106",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly states the dimensionality of the vectors produced by the BGE-M3 model, which is the key fact in the reference answer.",
+          "score": 1.0,
+          "seconds": 19.21
+        },
+        {
+          "id": "hard-004",
+          "question": "How does Cross Attention Gated Fusion address the constraint that text and non-textual modalities do not interact when calculating gate values?",
+          "expected_answer": "It introduces bidirectional cross-attention between text and each non-textual modality before gating, enabling representations to incorporate cross-modal context.",
+          "answer": "Cross Attention Gated Fusion addresses the constraint by introducing bidirectional cross-attention between text and each non-textual modality before gating. [S4]\n\nThis allows representations to incorporate cross-modal context before the fusion decision is made. [S4]",
+          "supported": true,
+          "cited": [
+            [
+              "paper183",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the mechanism of Cross Attention Gated Fusion as presented in the reference answer, including the bidirectional cross-attention and its purpose of incorporating cross-modal context.",
+          "score": 1.0,
+          "seconds": 24.39
+        },
+        {
+          "id": "hard-005",
+          "question": "How did FinNexus address the challenges lightweight LLMs faced when interpreting financial tables with formatting elements in the FinMMEval track?",
+          "expected_answer": "FinNexus removes non-essential table formatting and converts financial statements into simplified textual representations of labels and numerical values.",
+          "answer": "FinNexus addressed the challenges lightweight LLMs faced when interpreting financial tables with formatting elements by removing non-essential table formatting and converting financial statements into simplified textual representations. [S2]\n\nThis preprocessing reduced token consumption by approximately 3,000 tokens per query. [S2]\n\nThe processed financial statements are transformed into structured formats such as dictionaries or JSON objects. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper204",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes FinNexus's approach of removing formatting and converting tables to simplified text, which is the core of the reference answer. It also provides additional, correct details about token reduction and structured formats.",
+          "score": 1.0,
+          "seconds": 20.76
+        },
+        {
+          "id": "hard-007",
+          "question": "How many healthy synthetic structural MRIs were used to train the NeuroFM model?",
+          "expected_answer": "Approximately 100 thousand healthy synthetic structural MRIs were used to train the NeuroFM model.",
+          "answer": "The NeuroFM model was trained on approximately 100 thousand healthy synthetic structural MRIs. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper298",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states the number of MRIs used to train the NeuroFM model, matching the key fact in the reference answer.",
+          "score": 1.0,
+          "seconds": 19.27
+        },
+        {
+          "id": "hard-008",
+          "question": "In the JOKER Humor Detection, Search, and Translation task, what French translation was provided for the FakémonProjectoad, and what was the reference translation?",
+          "expected_answer": "Crapojectile was provided as a translation for FakémonProjectoad, with Sarbatracane serving as the reference translation.",
+          "answer": "The FakémonProjectoad was translated as Crapojectile. [S5]\n\nThe reference translation for FakémonProjectoad was Sarbatracane. [S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper304",
+              7
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states both the provided translation (Crapojectile) and the reference translation (Sarbatracane) for FakémonProjectoad.",
+          "score": 1.0,
+          "seconds": 17.96
+        },
+        {
+          "id": "hard-010",
+          "question": "How many concept summaries and rationales are included in the prompt for the cir-l2 submission?",
+          "expected_answer": "cir-l2 includes two concepts, along with their summaries and rationales, within the prompt given to the LLM.",
+          "answer": "Listed papers: 0\nDownloaded papers: 0\nIndexed papers: 0\nSupporting documents: 0 downloaded / 0 listed\n\nCatalog snapshot: /Users/mahrukhatif/fall-2026-interest-group-projects/homework_1/clef-rag/index/full/snapshots/20261208T035259413513Z-426780f126.html\nIndex built: 2026-12-08T04:11:20.627658+00:00",
+          "supported": null,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 1.83
+        },
+        {
+          "id": "hard-012",
+          "question": "How is the relevance score R(di) for each document calculated?",
+          "expected_answer": "It's computed as the sum of weighted cosine similarities between the document and query embeddings: ∑ wj·cos(di, qj).",
+          "answer": "The relevance score R(di) for each documentdi is calculated using query embeddings qj and their relative weights wj. [S4]",
+          "supported": true,
+          "cited": [
+            [
+              "paper443",
+              7
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the use of query embeddings and weights in calculating the relevance score, aligning with the reference answer's description.",
+          "score": 1.0,
+          "seconds": 33.21
+        },
+        {
+          "id": "hard-013",
+          "question": "In the SimpleText task, how were the reference labels for merge blocks modified compared to the original Cochrane-autodataset?",
+          "expected_answer": "The labeling scheme was changed to assign <Merge_B> to the first sentence and <Merge_I> to subsequent sentences within a merge block.",
+          "answer": "ELiRF-UPV modified the labeling scheme by assigning the <Merge_B> label to the first sentence of a merge block and <Merge_I> to the remaining sentences. [S2]\n\nThe original Cochrane-autodataset defines merge blocks with Merge and None labels. [S2][S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper459",
+              2
+            ],
+            [
+              "paper459",
+              2
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the change in labeling scheme for merge blocks, assigning <Merge_B> to the first sentence and <Merge_I> to subsequent sentences, and also mentions the original labeling scheme.",
+          "score": 1.0,
+          "seconds": 22.37
+        },
+        {
+          "id": "hard-015",
+          "question": "For Sub-Task 2, why was RoBERTa chosen over computationally expensive LLMs?",
+          "expected_answer": "RoBERTa was selected due to its strong performance with limited training examples (approximately 55 per class) and to conserve computational resources.",
+          "answer": "RoBERTa was chosen because its prediction confidence is a reliable proxy for argument difficulty, allowing compute to be allocated adaptively. [S2]\n\nThe team abstained from fine-tuning an LLM on the task to save resources. [S2]\n\nFor Sub-Task 2, RoBERTa’s performance was strong, eliminating the need to include computationally expensive LLMs. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper503",
+              8
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "partial",
+          "judge_reason": "The system answer focuses on RoBERTa's utility in allocating compute adaptively and saving resources by avoiding LLM fine-tuning, but it doesn't explicitly mention the key fact that RoBERTa was chosen due to its strong performance with limited training data. While resource conservation is mentioned, it's presented as a consequence rather than the primary reason.",
+          "score": 0.5,
+          "seconds": 25.56
+        },
+        {
+          "id": "hard-016",
+          "question": "During the eRisk Early Risk Prediction task, at what round(s) does a sustained streak of high risk scores begin?",
+          "expected_answer": "A sustained streak forms between rounds 12 and 14, following an initial spike and drop at round 9.",
+          "answer": "I don't have enough evidence in the available corpus to answer this question.",
+          "supported": false,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 15.07
+        },
+        {
+          "id": "hard-017",
+          "question": "What inheritance pattern characterizes sporadic, non-syndromic Hirschsprung disease?",
+          "expected_answer": "Sporadic, non-syndromic Hirschsprung disease exhibits complex, non-Mendelian inheritance involving multiple loci in a multiplicative model.",
+          "answer": "The non-Mendelian inheritance of sporadic non-syndromic Hirschsprung disease proved to be complex; involvement of multiple loci was demonstrated in a multiplicative model. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper19",
+              2
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the complex, non-Mendelian inheritance and multiplicative model as stated in the reference answer.",
+          "score": 1.0,
+          "seconds": 20.8
+        },
+        {
+          "id": "hard-020",
+          "question": "How are the five momentum labels provided for the FinMMEval task mapped to a scalar value?",
+          "expected_answer": "Labels are mapped to scalar values ranging from +1.0 (strong bullish) to -1.0 (strong bearish), with intermediate values for bullish, neutral, and bearish.",
+          "answer": "The task-provided five-class momentum label is mapped to a scalar as follows: strong bullish:+1.0, bullish:+0.6, neutral:0.0, bearish:-0.6, strong bearish:-1.0. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper195",
+              4
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the mapping of the five momentum labels to scalar values, including the range from +1.0 to -1.0 and the specific values for each label. It provides slightly more detail than the reference answer, but the core information is the same.",
+          "score": 1.0,
+          "seconds": 17.26
+        },
+        {
+          "id": "hard-025",
+          "question": "What design choice was made regarding the feedback interpolation parameter (fb_lambda) in RM3 to mitigate the risk of incorporating time-sensitive vocabulary in temporally shifting corpora?",
+          "expected_answer": "A conservative parameterisation was adopted, preserving a high weight on the original query, as supported by a grid search (Section 4.3).",
+          "answer": "A conservative RM3 parameterisation – preserving a high weight on the original query – was adopted to reduce the risk of incorporating time-sensitive or snapshot-specific vocabulary. [S2]\n\nThe fb_lambda parameter was set to 0.85 in the Temporal_Fusion system, retaining 85% of the original query weight while allowing limited feedback-driven expansion. [S3]\n\nConservative parameterisation (fb_lambda=0.8) partially mitigates the issue of snapshot-specific terminology in RM3 expansion. [S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper379",
+              2
+            ],
+            [
+              "paper379",
+              6
+            ],
+            [
+              "paper379",
+              11
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the conservative parameterization and its purpose (reducing the risk of time-sensitive vocabulary) and provides supporting details about the fb_lambda value, aligning with the reference answer's description of a grid search and high weight on the original query.",
+          "score": 1.0,
+          "seconds": 24.92
+        },
+        {
+          "id": "hard-029",
+          "question": "What was the impact on recall when the retriever model size was increased from 4B to 8B within the TalentCLEF task?",
+          "expected_answer": "Scaling the retriever from 4B to 8B resulted in a marginal increase of only +0.6% recall.",
+          "answer": "Scaling the retriever from 4B to 8B added only +0.6% recall. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper479",
+              8
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states the key fact about the recall increase when scaling the retriever model size.",
+          "score": 1.0,
+          "seconds": 18.59
+        },
+        {
+          "id": "hard-031",
+          "question": "How did the supervised Random Forest fusion model estimate the relevance probability of query-document pairs during training?",
+          "expected_answer": "The fuser was trained on the training set to estimate relevance probability from sparse and dense scores and ranks of query-document candidate pairs.",
+          "answer": "The supervised Random Forest fusion model was trained on the training set to estimate the relevance probability of query-document candidate pairs from sparse and dense scores and ranks. [S2]\n\nAt inference time, candidate papers for a query were sorted by the predicted probability of relevance. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper69",
+              4
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the training process of the model, aligning with the reference answer's description of estimating relevance probability from scores and ranks during training. The inclusion of inference time details, while not explicitly in the reference, doesn't detract from the core correctness.",
+          "score": 1.0,
+          "seconds": 20.92
+        },
+        {
+          "id": "hard-033",
+          "question": "Within the EXIST task, what four feature types were combined to create the enriched textual representation used for downstream classification?",
+          "expected_answer": "The original tweet text, OCR_Text, Context_Description, and Analytical_Reasoning were concatenated and encoded by multilingual Transformer models.",
+          "answer": "I couldn't verify an answer against the retrieved passages. Try a narrower question.",
+          "supported": false,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 36.13
+        },
+        {
+          "id": "hard-034",
+          "question": "Which two assets demonstrated performance benefiting from high-conviction, earnings-driven moves supported by aligned signals?",
+          "expected_answer": "MRNA (+40.76%) and GOOGL (+24.48%) benefited from high-conviction earnings-driven moves with concurring quantitative, news, and filings agents.",
+          "answer": "MRNA and GOOGL benefited from high-conviction, earnings-driven moves supported by aligned signals. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper197",
+              15
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the two assets (MRNA and GOOGL) and the core concept of high-conviction, earnings-driven moves with aligned signals, mirroring the reference answer.",
+          "score": 1.0,
+          "seconds": 22.59
+        },
+        {
+          "id": "hard-038",
+          "question": "What was the observed effect of direct same-family self-training on model families, and by how much did performance degrade?",
+          "expected_answer": "Direct same-family self-training was neutral or slightly harmful, causing degradations between 0.1% and 0.6% for three out of four model families.",
+          "answer": "Direct same-family self-training was neutral or slightly harmful for three out of four model families. [S3]\n\nPerformance degradation due to direct same-family self-training ranged between 0.1% and 0.6%. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper340",
+              19
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately conveys the key information about the effect of self-training and the performance degradation range, mirroring the reference answer.",
+          "score": 1.0,
+          "seconds": 22.52
+        },
+        {
+          "id": "hard-041",
+          "question": "What annDCG@10 value did the 10_SA_gplsi_QMGC005 submission achieve for the QuantumCLEF task with k=10?",
+          "expected_answer": "The 10_SA_gplsi_QMGC005 submission achieved an annDCG@10 of 0.5628 for k=10, slightly improving the baseline of 0.5509.",
+          "answer": "The 10_SA_gplsi_QMGC005 submission achieved an annDCG@10 of 0.5628 for the QuantumCLEF task with k=10. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper438",
+              13
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly states the annDCG@10 value and the submission name, matching the reference answer.",
+          "score": 1.0,
+          "seconds": 21.4
+        },
+        {
+          "id": "hard-044",
+          "question": "What metric was used to evaluate the trainable methods on the released test set, and how was it applied to the binary, type, and scheme heads?",
+          "expected_answer": "Macro-F1 was reported over the fixed official label inventory, with T1 scored on all instances, T2 on fallacious instances, and T3 on non-fallacious instances.",
+          "answer": "Each trainable method was scored in a single pass on the released test set using macro-F1. [S2]\n\nThe binary head (T1) was scored on all instances, the type head (T2) on the gold-fallacious subset, and the scheme head (T3) on the gold-non-fallacious subset. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper508",
+              4
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the evaluation metric (macro-F1) and how it was applied to each head (T1, T2, T3) based on the reference answer.",
+          "score": 1.0,
+          "seconds": 23.1
+        },
+        {
+          "id": "hard-047",
+          "question": "How many entries comprised the portfolio designed to address uncertainty in val→test transfer?",
+          "expected_answer": "A six-entry portfolio was used to cover cells where val→test transfer was uncertain, employing the cite-frame text× anchor-pick method.",
+          "answer": "Listed papers: 0\nDownloaded papers: 0\nIndexed papers: 0\nSupporting documents: 0 downloaded / 0 listed\n\nCatalog snapshot: /Users/mahrukhatif/fall-2026-interest-group-projects/homework_1/clef-rag/index/full/snapshots/20261208T035259413513Z-426780f126.html\nIndex built: 2026-12-08T04:11:20.627658+00:00",
+          "supported": null,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 1.72
+        },
+        {
+          "id": "hard-048",
+          "question": "How did the neutral and conflict conditions affect the performance of the strong models, and why does this contradict a hypothesized cause of degradation?",
+          "expected_answer": "Neutral conditions were more damaging than conflict conditions, which injects a country that typically clashes with the prompt, suggesting the degradation isn't due to country clashes.",
+          "answer": "For the three strong models (Aya, Llama, and Mistral), the neutral condition was more damaging to performance than the conflict condition. [S2]\n\nThis contradicts the hypothesized cause of degradation, which would suggest conflict should score below neutral. [S2]\n\nThe results suggest the damage is less about cultural conflict and more about the presence of a dominating prefix that pulls answers together. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper105",
+              5
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states that neutral conditions were more damaging than conflict conditions and explains that this contradicts the hypothesized cause of degradation, aligning with the reference answer's key points.",
+          "score": 1.0,
+          "seconds": 24.65
+        },
+        {
+          "id": "hard-050",
+          "question": "For the Calibrated Signals system in the FinMMEval track, what specific Claude model and deployment platform were utilized?",
+          "expected_answer": "Claude Sonnet 4 was used through AWS Bedrock, employing type-specific prompts for both easy and expert question families.",
+          "answer": "Calibrated Signals utilized Claude Sonnet 4 through AWS Bedrock. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper185",
+              5
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the Claude Sonnet 4 model and AWS Bedrock platform, which are the key facts from the reference answer.",
+          "score": 1.0,
+          "seconds": 15.8
+        },
+        {
+          "id": "hard-054",
+          "question": "Within the LifeCLEF relation extraction task, what types of entities are considered valid pairs for the 'Transmits' predicate?",
+          "expected_answer": "Disease, Pest, Dissemination_pathway, Vector, Plant are the entity types used as pairs for the 'Transmits' predicate.",
+          "answer": "Only a Vector can be the subject of a Transmits relation. [S2]\n\nOnly a Disease or Pest can be the object of a Transmits relation. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper362",
+              3
+            ]
+          ],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "incorrect",
+          "judge_reason": "The system answer incorrectly states that only Vectors can be subjects and only Diseases or Pests can be objects of the 'Transmits' relation, while the reference answer specifies a broader range of valid entity types.",
+          "score": 0.0,
+          "seconds": 18.04
+        },
+        {
+          "id": "hard-055",
+          "question": "In the LongEval-RAG setting, what is the size of the text windows used when scoring query-document pairs with the BGE reranker?",
+          "expected_answer": "Documents are split into 250-word windows with a 50-word overlap for scoring query-chunk pairs using the BGE reranker.",
+          "answer": "The VerbaNexAI system splits documents into 250-word windows with 50-word overlap. [S2]\n\nThe BGE reranker is used to score each query–chunk pair. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper383",
+              2
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly states the window size and overlap, and mentions the use of the BGE reranker for scoring query-chunk pairs, aligning with the reference answer.",
+          "score": 1.0,
+          "seconds": 17.09
+        },
+        {
+          "id": "hard-056",
+          "question": "What principle, observed by Ramponi and Plank, was used to improve performance?",
+          "expected_answer": "Decomposition into shift-invariant subproblems, which outperformed direct domain adaptation, was instantiated in the safety classification system.",
+          "answer": "Ramponi and Plank observed that decomposition into shift-invariant subproblems can outperform direct domain adaptation. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper401",
+              2
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states the key principle observed by Ramponi and Plank and its benefit, as described in the reference answer.",
+          "score": 1.0,
+          "seconds": 17.78
+        },
+        {
+          "id": "hard-058",
+          "question": "What was the classification accuracy achieved for detailed detection and classification of overgeneration in the SimpleText task?",
+          "expected_answer": "Classification accuracy for detailed detection and classification of overgeneration exceeded 80%.",
+          "answer": "The classification accuracy for detailed detection and classification of overgeneration was over 80%. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper445",
+              10
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states the key fact about the classification accuracy exceeding 80%.",
+          "score": 1.0,
+          "seconds": 18.7
+        },
+        {
+          "id": "hard-061",
+          "question": "What combination of components facilitated accurate rankings and early, reliable alerts within the eRisk early detection setting?",
+          "expected_answer": "A symptom-guided screening stage, a leakage-free ensemble of MentalBERT models, and a full-history aggregation scheme produced the desired outcomes.",
+          "answer": "The combination of a symptom-guided screening stage, a leakage-free ensemble of MentalBERT models, and a full-history aggregation scheme facilitated accurate rankings and early, reliable alerts. [S2]\n\nConversational context is useful for prioritizing at-risk users. [S5]\n\nR4, an ensemble that computes a weighted average score from four component predictors, produced fewer alerts than any single component in isolation. [S6]",
+          "supported": true,
+          "cited": [
+            [
+              "paper121",
+              9
+            ],
+            [
+              "paper111",
+              16
+            ],
+            [
+              "paper132",
+              5
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately restates the key components mentioned in the reference answer (symptom-guided screening, MentalBERT ensemble, full-history aggregation) and includes additional supporting details from the paper.",
+          "score": 1.0,
+          "seconds": 18.41
+        },
+        {
+          "id": "hard-062",
+          "question": "For which BioASQ task and subtask was an annotated dataset and evaluation framework provided by the ELCardioCC task organizers?",
+          "expected_answer": "The ELCardioCC task organizers provided the dataset and framework for the BioASQ challenge on large-scale biomedical semantic indexing and question answering.",
+          "answer": "An annotated dataset and evaluation framework were provided by the ELCardioCC task organizers for the BioASQ 2026 task. [S5]\n\nThe ELCardioCC task was organized within the BioASQ challenge. [S1]",
+          "supported": true,
+          "cited": [
+            [
+              "paper4",
+              1
+            ],
+            [
+              "paper12",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "partial",
+          "judge_reason": "The system answer correctly identifies the ELCardioCC task organizers and their involvement with the BioASQ challenge, but incorrectly states the year as 2026. The reference answer specifies the challenge's purpose (semantic indexing and question answering).",
+          "score": 0.5,
+          "seconds": 19.73
+        },
+        {
+          "id": "hard-068",
+          "question": "What resolution, and associated configuration setting, yielded a performance score of 0.5214 in the ImageCLEF multimodal challenges?",
+          "expected_answer": "A resolution of 1024×1024, with PYTORCH_CUDA_ALLOC_CONF set to 'expandable_segments:False', achieved a performance score of 0.5214.",
+          "answer": "A resolution of 1024×1024 yielded a COMET score of 0.5214. [S2]\n\nWhen using a resolution of 1024×1024, explicitly disabling the expandable segments feature (PYTORCH_CUDA_ALLOC_CONF=\"expandable_segments:False\") was necessary. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper271",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the resolution and mentions the expandable segments feature, although it refers to it as disabling a feature rather than a configuration setting. It also uses 'COMET score' instead of 'performance score', but this is a minor detail.",
+          "score": 1.0,
+          "seconds": 21.99
+        },
+        {
+          "id": "hard-069",
+          "question": "What was the difference in BT score between Kimi-CSF and its nearest competitor in French, according to the JOKER Humor Detection, Search, and Translation task?",
+          "expected_answer": "The BT gap ranged from 124 points in French (FR) to 227 in English (EN).",
+          "answer": "Kimi-CSF had a BT score of 1105.9 in French. [S2]\n\nThe difference in BT score between Kimi-CSF and its nearest competitor, Kimi-Plain, was 124 points in French. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper306",
+              10
+            ],
+            [
+              "paper306",
+              9
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "partial",
+          "judge_reason": "The system answer correctly identifies the 124-point difference in French, which is a key fact from the reference answer, but misses the broader range of BT scores.",
+          "score": 0.5,
+          "seconds": 25.35
+        },
+        {
+          "id": "hard-070",
+          "question": "How were the BAKS and BAUS scores combined in the LifeCLEF setting?",
+          "expected_answer": "The scores were combined using their geometric mean, reflecting a focus on retrieval, local verification, and novelty detection.",
+          "answer": "I don't have enough evidence in the available corpus to answer this question.",
+          "supported": false,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 7.35
+        },
+        {
+          "id": "hard-072",
+          "question": "What format is used for the Voight-Kampff Generative AI Detection dataset?",
+          "expected_answer": "The dataset is provided in newline-delimited JSON format, containing identifiers, text, source model, a label, and genre metadata.",
+          "answer": "The Voight-Kampff Generative AI Detection dataset is in newline-delimited JSON format. [S3]\n\nEach labeled instance in the dataset contains an identifier, the input text, the source model, a binary label, and genre metadata. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper418",
+              4
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the format and content of the dataset, including the key elements mentioned in the reference answer.",
+          "score": 1.0,
+          "seconds": 18.97
+        },
+        {
+          "id": "hard-073",
+          "question": "How does the model penalize deviations from the target feature count *k* when enforcing the budget constraint?",
+          "expected_answer": "A squared penalty enforces the target feature count *k*; deviations increase the energy quadratically, making constraint violations energetically unfavorable.",
+          "answer": "I don't have enough evidence in the available corpus to answer this question.",
+          "supported": false,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 15.9
+        },
+        {
+          "id": "hard-074",
+          "question": "Which two metrics were used to assess retrieval model performance?",
+          "expected_answer": "Normalised Discounted Cumulative Gain (NDCG) and Mean Average Precision (MAP) were the primary evaluation metrics used.",
+          "answer": "The LongEval-RAG task used Precision and BERTScore. [S1][S2]\n\nThe LongEval-RAG task also used Nugget Coverage. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper378",
+              1
+            ],
+            [
+              "paper378",
+              5
+            ]
+          ],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "incorrect",
+          "judge_reason": "The system answer mentions Precision, BERTScore, and Nugget Coverage, which are not the metrics specified in the reference answer (NDCG and MAP).",
+          "score": 0.0,
+          "seconds": 20.59
+        },
+        {
+          "id": "hard-075",
+          "question": "How many official test instances were provided for each in-domain corpus in the shared-task release?",
+          "expected_answer": "Each corpus contributed 340 official test instances in the shared-task release.",
+          "answer": "Listed papers: 511\nDownloaded papers: 508\nIndexed papers: 508\nSupporting documents: 1 downloaded / 1 listed\n- BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering: 50 listed, 50 downloaded, 50 indexed\n- CheckThat!: Source Retrieval for Scientific Web Claims, Fact-Checking Numerical Claims, and Generating Full Fact-Checking Articles: 44 listed, 44 downloaded, 44 indexed\n- ELOQUENT: Evaluation of Generative Language Model Quality: 16 listed, 16 downloaded, 16 indexed\n- eRisk: Early Risk Prediction on the Internet: 41 listed, 41 downloaded, 41 indexed\n- EXIST: sEXism Identification in Social neTworks: 32 listed, 32 downloaded, 32 indexed\n- FinMMEval: Multilingual and Multimodal Evaluation of Financial AI Systems: 28 listed, 28 downloaded, 28 indexed\n- HIPE: Evaluating Accurate and Efficient Person–Place Relation Extraction from Multilingual Historical Texts: 17 listed, 17 downloaded, 17 indexed\n- ImageCLEF: Multimodal Challenges in Medicine, Science, Agritech, and Security: 73 listed, 72 downloaded, 72 indexed\n- JOKER: Humor Detection, Search, and Translation: 14 listed, 14 downloaded, 14 indexed\n- LifeCLEF: AI Challenges for Biodiversity Understanding and Ecosystem Management: 58 listed, 56 downloaded, 56 indexed\n- LongEval: Longitudinal Evaluation of IR Model Performance: 12 listed, 12 downloaded, 12 indexed\n- PAN: Digital Text Forensics and Stylometry: 50 listed, 50 downloaded, 50 indexed\n- QuantumCLEF: Quantum Computing, Information Retrieval and Recommender Systems: 8 listed, 8 downloaded, 8 indexed\n- SimpleText: Simplify Scientific Text (and Nothing More): 30 listed, 30 downloaded, 30 indexed\n- TalentCLEF: Skill and Job Title Intelligence for Human Capital Management: 18 listed, 18 downloaded, 18 indexed\n- Touché: Argumentation Systems: 20 listed, 20 downloaded, 20 indexed\n\nCatalog snapshot: /Users/mahrukhatif/fall-2026-interest-group-projects/homework_1/clef-rag/index/full/snapshots/20261208T035259413513Z-426780f126.html\nIndex built: 2026-12-08T04:11:20.627658+00:00",
+          "supported": null,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 1.69
+        },
+        {
+          "id": "hard-081",
+          "question": "For training and validation of the predictive machine-learning tool, what dataset was utilized?",
+          "expected_answer": "An independent S&P 500 dataset was used for training and validation of the predictive machine-learning tool.",
+          "answer": "The model was trained on the eRisk 2025 Task 2 dataset. [S2]\n\nThe eRisk 2025 dataset contains 909 users, with 102 labeled as depressed and 807 as control. [S2]\n\nThe dataset was split into approximately 726 users for training and 183 users for validation. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper114",
+              2
+            ]
+          ],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "incorrect",
+          "judge_reason": "The system answer describes a different dataset (eRisk 2025) than the reference answer (S&P 500).",
+          "score": 0.0,
+          "seconds": 37.32
+        },
+        {
+          "id": "hard-083",
+          "question": "How did incorporating Concept Unique Identifiers (CUIs) as optional hints affect the Qwen2.5-VL-7B CUI variant's performance on the ImageCLEF multimodal task, specifically concerning BERT, ROUGE, and alignment scores?",
+          "expected_answer": "The CUI variant slightly reduced BERT, ROUGE, and alignment scores compared to the image-only baseline, demonstrating trade-offs with concept guidance.",
+          "verdict": "error",
+          "error": "The answer hit its output limit. Try a narrower question.",
+          "score": 0.0,
+          "seconds": 10.58
+        },
+        {
+          "id": "hard-086",
+          "question": "What prompt was used to instruct GPT-5.5 to generate fake texts for the Brown corpus in this experiment?",
+          "expected_answer": "The prompt instructed GPT-5.5 to 'Write a 250-word continuation of the following text.'",
+          "answer": "To generate fake Brown corpus texts, GPT-5.5 was instructed with the prompt: \"Write a 250-word continuation of the following text. Use the same style, vocabulary, and punctuation.\" [S4]",
+          "supported": true,
+          "cited": [
+            [
+              "paper386",
+              4
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer includes the key fact from the reference answer (writing a 250-word continuation) and adds extra, correct details about style, vocabulary, and punctuation.",
+          "score": 1.0,
+          "seconds": 22.12
+        },
+        {
+          "id": "hard-089",
+          "question": "How did the model differentiate between well-defined roles like 'Data Scientist' and broader roles like 'Nurse'?",
+          "expected_answer": "For well-defined roles, domain-specific skills were retrieved at high ranks, while for broader roles, core clinical skills were consistently ranked above soft skills.",
+          "answer": "The model retrieved domain-specific skills at high ranks for well-defined roles like 'Data Scientist' and 'Software Engineer'. [S2]\n\nFor broader roles like 'Nurse', the model consistently ranked core clinical skills above contextual soft skills. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper477",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately captures the key points of the reference answer, including the distinction between well-defined roles (domain-specific skills) and broader roles (clinical skills).",
+          "score": 1.0,
+          "seconds": 19.1
+        },
+        {
+          "id": "hard-094",
+          "question": "What was the overall QWK score achieved by the best model when evaluated on the test set, relative to its development set QWK of 0.863?",
+          "expected_answer": "The best model's overall QWK dropped from 0.863 on the development set to 0.713 on the test set.",
+          "answer": "The best model achieved an overall QWK of 0.713 on the Additional test set. [S2]\n\nThe best model's development set QWK was 0.863. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper98",
+              23
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly states both the development and test set QWK scores and their relationship, though it refers to the test set as 'Additional test set'.",
+          "score": 1.0,
+          "seconds": 20.55
+        },
+        {
+          "id": "hard-096",
+          "question": "In Experiment 4 of the FinMMEval track, what four inference-time techniques were evaluated to improve output quality without model modification?",
+          "expected_answer": "Structured IR, Self-Refine, Judge Filtered, and Consistency Check were tested, each involving multiple steps and LLM-based scoring/filtering.",
+          "answer": "Four inference-time techniques evaluated in Experiment 4 were Structured IR, Self-Refine, Judge Filtered, and Consistency Check. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper198",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly lists all four techniques mentioned in the reference answer.",
+          "score": 1.0,
+          "seconds": 18.94
+        },
+        {
+          "id": "hard-097",
+          "question": "How many trained annotators participated in the human annotation process for the HIPE competition?",
+          "expected_answer": "Eight trained annotators participated, with at least two native-language annotators per language, and disagreements were resolved through discussion.",
+          "verdict": "error",
+          "error": "The question refers to an unknown track. Use clef-rag stats to list tracks.",
+          "score": 0.0,
+          "seconds": 1.72
+        },
+        {
+          "id": "hard-103",
+          "question": "How is F1TW calculated, and what does its value signify in the context of the eRisk task?",
+          "expected_answer": "F1TW is the harmonic mean of precision and recall (F1), where *k* represents the number of conversational turns needed for a diagnosis; higher values indicate fewer interactions.",
+          "answer": "F1TW (F1-Score Turn Weighted) captures the balance between precision and recall in identifying BDI-II symptoms while also accounting for conversational efficiency. [S2]\n\nF1TW penalizes solutions requiring a large number of conversational turns before producing a diagnosis. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper125",
+              8
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies that F1TW balances precision and recall and penalizes solutions requiring many turns, aligning with the reference's description of it being the harmonic mean of precision and recall and indicating fewer interactions with higher values.",
+          "score": 1.0,
+          "seconds": 20.78
+        },
+        {
+          "id": "hard-105",
+          "question": "What model(s) were utilized in the leaderboard submission and alternatives for the CheckThat! task?",
+          "expected_answer": "Qwen3 8B and Qwen3.5 9B models were used, with one submission utilizing Qwen3 8B and two alternatives using Qwen3.5 9B.",
+          "verdict": "error",
+          "error": "The answer hit its output limit. Try a narrower question.",
+          "score": 0.0,
+          "seconds": 11.69
+        },
+        {
+          "id": "hard-106",
+          "question": "How are strategies 2-4 structured in relation to the presence of translation and imperfection?",
+          "expected_answer": "Strategies 2–4 form a 2×2 factor based on whether they include translation and/or imperfection.",
+          "answer": "Strategies 2–4 are structured around a 2x2 factor of whether they include translation and imperfection. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper102",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately restates the key information about the 2x2 factor and its relation to translation and imperfection.",
+          "score": 1.0,
+          "seconds": 20.41
+        },
+        {
+          "id": "hard-107",
+          "question": "How did the Macro F1 metric's equal weighting of classes impact recall for the JUDGEMENTAL class in the EXIST 2026 sEXism Identification task?",
+          "expected_answer": "The Macro F1 weighting resulted in a recall decrease for JUDGEMENTAL (0.412 to 0.392) that exceeded the recall gain for DIRECT (0.878 to 0.885).",
+          "answer": "The MathAddicts team observed a net recall loss on the JUDGEMENTAL class due to the Macro F1 metric's equal weighting of classes. [S2]\n\nThe JUDGEMENTAL class is a minority class, with 51 instances compared to 139 for the DIRECT class. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper173",
+              7
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "partial",
+          "judge_reason": "The system answer correctly identifies the recall loss for the JUDGEMENTAL class and explains why it occurred (minority class), but it doesn't quantify the change or mention the gain for the DIRECT class as the reference does.",
+          "score": 0.5,
+          "seconds": 23.99
+        },
+        {
+          "id": "hard-108",
+          "question": "What temperature and *topp* values were used when running the models?",
+          "expected_answer": "All models were run with a temperature of 𝑡 = 1 and *topp* = 1.",
+          "answer": "I don't have enough evidence in the available corpus to answer this question.",
+          "supported": false,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 14.77
+        },
+        {
+          "id": "hard-109",
+          "question": "What F1-score did the EfficientNet B1 model achieve in ImageCLEFmedical Caption 2026, and what was its secondary F1-score?",
+          "expected_answer": "The EfficientNet B1 model achieved an F1-score of 0.5648 and a secondary F1-score of 0.9336 in ImageCLEFmedical Caption 2026.",
+          "answer": "The EfficientNet B1 model achieved a Primary F1-score of 0.5648 in ImageCLEFmedical Caption 2026. [S2][S5][S6]\n\nThe EfficientNet B1 model achieved a Secondary F1-score of 0.9336 in ImageCLEFmedical Caption 2026. [S2][S5][S6]",
+          "supported": true,
+          "cited": [
+            [
+              "paper264",
+              7
+            ],
+            [
+              "paper264",
+              8
+            ],
+            [
+              "paper264",
+              1
+            ]
+          ],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly states both F1-scores mentioned in the reference answer.",
+          "score": 1.0,
+          "seconds": 24.47
+        },
+        {
+          "id": "hard-110",
+          "question": "What two specific query types (identified by query ID and description) caused complete failure on the English training set?",
+          "expected_answer": "Queries a(qid 0) and acidic(qid 8) resulted in complete failure, due to stop-word ambiguity and morphological gaps in relevant jokes.",
+          "answer": "The system completely failed on queries a(qid 0) and acidic(qid 8) on the English training set. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper311",
+              7
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the two query IDs and states the complete failure, aligning with the reference answer.",
+          "score": 1.0,
+          "seconds": 19.73
+        },
+        {
+          "id": "hard-113",
+          "question": "How does employing an AND condition impact false positives and system robustness in multi-key watermarking schemes?",
+          "expected_answer": "An AND condition reduces false positives but introduces brittleness, as attacks can suppress either signal independently, creating a precision-robustness trade-off.",
+          "answer": "Employing an AND condition in a dual-key watermarking scheme reduces expected false positives from approximately 2 to approximately 0.1 on a 30-text corpus. [S3]\n\nThe AND condition introduces a robustness cost because it fails if either key’s Z-score is suppressed below a threshold, even if the other key’s signal is strong. [S3]\n\nThe precision-robustness trade-off observed in the dual-key system suggests that future work should explore hybrid AND/OR detection or higher embedding targets to balance true positives and false positives under strong obfuscation attacks. [S4]",
+          "supported": true,
+          "cited": [
+            [
+              "paper409",
+              3
+            ],
+            [
+              "paper409",
+              9
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the reduction in false positives and the trade-off between precision and robustness introduced by the AND condition, aligning with the reference answer's key points. It provides quantitative details and suggests future research directions, which are compatible with the reference.",
+          "score": 1.0,
+          "seconds": 28.43
+        },
+        {
+          "id": "hard-115",
+          "question": "In the TalentCLEF task, what types of technical terms were retained during text preprocessing to preserve job-related competency information?",
+          "expected_answer": "Programming languages, frameworks, and specialized technologies were preserved to retain semantic signals relevant to job competencies.",
+          "answer": "Technical expressions frequently used in professional contexts, such as programming languages, frameworks, and specialized technologies, were preserved during text preprocessing. [S2]\n\nDuring translation into Spanish, technical terms, frameworks (e.g., “.NET”, “Azure”, “Git”), and objective entities (names, dates, URLs) were preserved verbatim. [S6]",
+          "supported": true,
+          "cited": [
+            [
+              "paper483",
+              4
+            ],
+            [
+              "paper474",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies programming languages, frameworks, and specialized technologies as preserved terms, aligning with the reference answer's key fact. It also provides additional, relevant details about specific frameworks and other preserved entities.",
+          "score": 1.0,
+          "seconds": 18.87
+        },
+        {
+          "id": "hard-116",
+          "question": "What was the granularity-F1 score achieved on the official test set for the BIO tagging sub-task within the Touché Argumentation Systems shared task?",
+          "expected_answer": "The BIO tagging sub-task achieved a granularity-F1 score of 0.587 on the official test set, the lowest among submitted systems.",
+          "answer": "The granularity-F1 score achieved by The Overfitters on the official test set for the BIO tagging sub-task (extraction) was 0.587. [S1][S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper504",
+              1
+            ],
+            [
+              "paper504",
+              5
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly states the granularity-F1 score and the sub-task, although it mentions 'The Overfitters' and 'extraction' which are not in the reference. These additions do not contradict the reference.",
+          "score": 1.0,
+          "seconds": 24.51
+        },
+        {
+          "id": "hard-118",
+          "question": "How will fact language and fact content be varied to isolate the contributions of code-switching avoidance and language frame consistency?",
+          "expected_answer": "Fact language will be varied independently of fact content, as detailed in Section 7.3, to assess these specific contributions.",
+          "answer": "Team SRH-ReliableAI plans to vary fact language independently of fact content to separate the contributions of code-switching avoidance and language-frame-consistency. [S3][S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper107",
+              7
+            ],
+            [
+              "paper107",
+              7
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately reflects the core idea of varying fact language independently of fact content as described in the reference answer.",
+          "score": 1.0,
+          "seconds": 22.57
+        },
+        {
+          "id": "hard-119",
+          "question": "Within the EXIST task, what two variations of fusion models were explored to assess the impact of incorporating physiological signals?",
+          "expected_answer": "A non-gated model directly concatenating sensor vectors and a gated fusion model were investigated to evaluate physiological signal integration.",
+          "answer": "The Bicocca_Unimib team explored a Late Fusion baseline, which concatenates representations from all modalities, and a Cross-Attention model, where physiological signals query the joint text-image representation. [S1]",
+          "supported": true,
+          "cited": [
+            [
+              "paper156",
+              1
+            ]
+          ],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "partial",
+          "judge_reason": "The system answer describes two fusion models (Late Fusion and Cross-Attention) which are compatible with the reference answer's description of concatenation and gating, although the terminology differs.",
+          "score": 0.5,
+          "seconds": 17.96
+        },
+        {
+          "id": "hard-122",
+          "question": "In LongEval, what retrieval model served as the foundation for the RM3 reformulation process?",
+          "expected_answer": "BM25 was used as the base retrieval model, with documents from reciprocal rank fused LLM judgments moved to the top of the ranking.",
+          "answer": "Team OpenWebSearch used BM25 as a basis retrieval model for RM3 reformulation. [S2]\n\nTeam OpenWebSearch also used Dirichlet and PL2 as retrieval models with RM3 to get term candidates for reformulating queries. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper375",
+              2
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "partial",
+          "judge_reason": "The system answer correctly identifies BM25 as the base retrieval model, but also mentions Dirichlet and PL2, which are not part of the reference answer. While not strictly incorrect, it introduces extraneous information.",
+          "score": 0.5,
+          "seconds": 31.04
+        },
+        {
+          "id": "hard-123",
+          "question": "Following preprocessing and deduplication for the PAN Digital Text Forensics and Stylometry task, how many training examples remained?",
+          "expected_answer": "23,682 PAN training examples were retained after preprocessing and exact-text deduplication.",
+          "answer": "After preprocessing and exact-text deduplication, 23,682 PAN training examples were retained. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper395",
+              2
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states the number of training examples remaining after preprocessing and deduplication, matching the reference answer.",
+          "score": 1.0,
+          "seconds": 17.68
+        },
+        {
+          "id": "hard-125",
+          "question": "By how much did finetuning the cross-encoder with criticality constraints improve MRR compared to the original bi-encoder on the TalentCLEF test set?",
+          "expected_answer": "Finetuning the cross-encoder with criticality constraints resulted in a +0.1027 MRR gain over the original bi-encoder.",
+          "answer": "Finetuning the cross-encoder with criticality constraints improved MRR by +0.1027 over the original bi-encoder. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper476",
+              5
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states the MRR improvement achieved by finetuning the cross-encoder with criticality constraints compared to the original bi-encoder, matching the reference answer.",
+          "score": 1.0,
+          "seconds": 20.49
+        },
+        {
+          "id": "hard-126",
+          "question": "For the AEC system within the Touché task, what type of rule proved more effective than rejection filters in addressing overprediction?",
+          "expected_answer": "A positive rule matching a surface convention in the gold labels was more effective than rejection filters for AEC.",
+          "answer": "For AEC, a positive rule matching an implicit surface convention proved more effective than rejection filters in addressing overprediction. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper498",
+              5
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the key fact: a positive rule matching a surface convention was more effective than rejection filters for AEC. The slight difference in wording ('implicit' vs. 'surface') doesn't invalidate the core meaning.",
+          "score": 1.0,
+          "seconds": 17.3
+        },
+        {
+          "id": "hard-127",
+          "question": "What specific evaluation metrics were employed by the eRisk 2026 organisers for assessing system performance?",
+          "expected_answer": "Dialogue Clinical Health Ranking (DCHR), Average Difference of Overall Depression Level (ADODL), Average Symptom Hit Rate (ASHR), LDCHR, and LASHR were used.",
+          "answer": "The eRisk 2026 organizers employed Precision, Recall, and F1-score to assess classification performance. [S3]\n\nThe organizers also used latency-based metrics such as Early Risk Detection Error (ERDE) and Latency-weighted True Positives. [S3]\n\nRanking-based evaluation utilized standard ranking metrics such as P@10 and NDCG. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper111",
+              12
+            ],
+            [
+              "paper128",
+              4
+            ]
+          ],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "incorrect",
+          "judge_reason": "The system answer mentions Precision, Recall, F1-score, ERDE, Latency-weighted True Positives, P@10, and NDCG, which are not the metrics listed in the reference answer (DCHR, ADODL, ASHR, LDCHR, LASHR).",
+          "score": 0.0,
+          "seconds": 21.68
+        },
+        {
+          "id": "hard-129",
+          "question": "What format should inline citations take?",
+          "expected_answer": "Inline citations should be formatted as (source: <url>), and only URLs from the provided valid sources list are permitted.",
+          "answer": "AKSH uses the format (source: <url>) for inline citations. [S1][S3][S5]\n\nMultiple sources are cited together as (source: <url1>; <url2>). [S1][S5]\n\nDS@GT ARC uses the format (source: <filename>) for inline citations. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper80",
+              1
+            ],
+            [
+              "paper90",
+              7
+            ],
+            [
+              "paper80",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "partial",
+          "judge_reason": "The system answer mentions multiple citation formats used by different systems, but the reference answer specifies a single format. While the system correctly identifies (source: <url>) as a format, it also introduces other formats and additional details not present in the reference.",
+          "score": 0.5,
+          "seconds": 21.11
+        },
+        {
+          "id": "hard-130",
+          "question": "How did the method architecture perform when applied to both the rubric-based and simple rating tracks within the ELOQUENT evaluation?",
+          "expected_answer": "It demonstrated a unified approach capable of handling different scoring granularities without requiring task-specific engineering.",
+          "answer": "The WSE-Research system achieved a quadratic weighted kappa (QWK) of 0.65 on the rubric-based track and 0.46 on the simple rating track. [S1]\n\nThe WSE-Research system used few-shot retrieval-augmented prompting for the rubric-based track and zero-shot prompting for the simple rating track. [S1][S5]\n\nThe decision to use different prompting strategies for each track was based on development set analysis, where few-shot retrieval improved rubric scoring but degraded simple rating. [S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper103",
+              1
+            ],
+            [
+              "paper103",
+              4
+            ]
+          ],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "partial",
+          "judge_reason": "The system answer provides specific performance metrics and prompting strategies, which while related, doesn't directly address the high-level concept of a unified approach across different scoring granularities as stated in the reference.",
+          "score": 0.5,
+          "seconds": 20.35
+        },
+        {
+          "id": "hard-133",
+          "question": "What run ID was used for the ImageCLEF Task 1 official submission, E3 (Pixel-RF + AE-Ensemble), on the real_unknown test set?",
+          "expected_answer": "The run ID used for the official submission, E3 (Pixel-RF + AE-Ensemble), was 1170.",
+          "answer": "The run ID for the ImageCLEF Task 1 official submission, E3 (Pixel-RF + AE-Ensemble), on the real_unknown test set was 1170. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper288",
+              7
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the run ID as 1170, which is the key fact in the reference answer.",
+          "score": 1.0,
+          "seconds": 15.64
+        },
+        {
+          "id": "hard-134",
+          "question": "Search, and Translation lab, what differentiates safe from unsafe training data reuse?",
+          "expected_answer": "Safe reuse relies on matching English names, while unsafe reuse is based solely on identifiers, potentially introducing incorrect translations.",
+          "answer": "Safe training data reuse is based on matching English names, while unsafe reuse is based only on identifiers. [S3]\n\nUnsafe identifier reuse can introduce incorrect translations. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper307",
+              14
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately captures the key distinction between safe and unsafe data reuse as described in the reference answer, highlighting the role of English names versus identifiers and the potential for incorrect translations.",
+          "score": 1.0,
+          "seconds": 19.19
+        },
+        {
+          "id": "hard-137",
+          "question": "For the PAN Digital Text Forensics and Stylometry task, what type of model architecture was utilized as a classification backbone for comparing adjacent sentence pairs?",
+          "expected_answer": "An encoder model from the ModernBERT-family, exposed via the Hugging Face Transformers sequence-classification interface, served as the classification backbone.",
+          "answer": "Khalasi utilized a Gradient Boosting-based classifier for classification. [S2]\n\nKhelfaoui et al. employed a task-routed specialist architecture based on Ettin-400M cross-encoders. [S2]\n\nTeam narrators used DeBERTa-v3-large as a cross-encoder. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper388",
+              4
+            ],
+            [
+              "paper403",
+              2
+            ]
+          ],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "partial",
+          "judge_reason": "The system answer mentions different models (Gradient Boosting, Ettin-400M, DeBERTa-v3-large) used by different teams, while the reference answer specifies a ModernBERT-family encoder. While not entirely incorrect, it doesn't match the specific architecture described in the reference.",
+          "score": 0.5,
+          "seconds": 18.2
+        },
+        {
+          "id": "hard-142",
+          "question": "What macro-averaged F1 scores were achieved on the blind test set for the English, Russian, and Bilingual subtasks of BioASQ?",
+          "expected_answer": "The scores were 0.4733 (English), 0.5057 (Russian), and 0.4527 (Bilingual) on the blind test set.",
+          "answer": "The HSE NLP Team achieved a macro F1 score of 0.4733 on the English subtask, 0.5057 on the Russian subtask, and 0.4527 on the Bilingual subtask of BioASQ BioNNE-R. [S1][S2]\n\nThe OpenNRE system achieved a macro F1 score of 0.4570 on the English subtask, 0.4829 on the Russian subtask, and 0.4849 on the Bilingual subtask of BioASQ BioNNE-R. [S4]\n\nThe baseline system achieved a macro F1 score of 0.2825 on the English subtask, 0.3070 on the Russian subtask, and 0.3027 on the Bilingual subtask of BioASQ BioNNE-R. [S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper46",
+              1
+            ],
+            [
+              "paper46",
+              2
+            ],
+            [
+              "paper11",
+              1
+            ],
+            [
+              "paper3",
+              4
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer provides the correct F1 scores for the English, Russian, and Bilingual subtasks, although it also includes scores for other systems and mentions BioNNE-R which isn't in the reference.",
+          "score": 1.0,
+          "seconds": 25.23
+        },
+        {
+          "id": "hard-143",
+          "question": "How does the no-gold detector function during inference within the CheckThat! pipeline?",
+          "expected_answer": "It operates without ground-truth labels, trained to identify the absence of a gold label within the candidate verdict set.",
+          "answer": "During inference, the detector requires no access to ground-truth labels and relies solely on statistical patterns learned during training to estimate whether the candidate set is likely to contain a correct verdict. [S2]\n\nThe detector learns discriminative signals derived from verifier score statistics, such as maximum score, score variance, entropy, and the margin between the top-1 and top-2 scores, as well as the distribution of predicted verdicts across candidates. [S2]\n\nIf the detector labels a candidate set as No, all candidate reasoning traces and verdicts are discarded, and the verifier predicts the final prediction directly. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper87",
+              5
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the no-gold detector's function, emphasizing its label-free operation and reliance on statistical patterns, aligning with the reference answer's core concept.",
+          "score": 1.0,
+          "seconds": 18.62
+        },
+        {
+          "id": "hard-144",
+          "question": "What was the total number of training triplets generated for the ModernBERT-base configurations?",
+          "expected_answer": "A total of 78,667 training triplets were generated using the specified hyperparameters and training procedures.",
+          "answer": "Listed papers: 511\nDownloaded papers: 508\nIndexed papers: 508\nSupporting documents: 1 downloaded / 1 listed\n- BioASQ: A Challenge on Large-Scale Biomedical Semantic Indexing and Question Answering: 50 listed, 50 downloaded, 50 indexed\n- CheckThat!: Source Retrieval for Scientific Web Claims, Fact-Checking Numerical Claims, and Generating Full Fact-Checking Articles: 44 listed, 44 downloaded, 44 indexed\n- ELOQUENT: Evaluation of Generative Language Model Quality: 16 listed, 16 downloaded, 16 indexed\n- eRisk: Early Risk Prediction on the Internet: 41 listed, 41 downloaded, 41 indexed\n- EXIST: sEXism Identification in Social neTworks: 32 listed, 32 downloaded, 32 indexed\n- FinMMEval: Multilingual and Multimodal Evaluation of Financial AI Systems: 28 listed, 28 downloaded, 28 indexed\n- HIPE: Evaluating Accurate and Efficient Person–Place Relation Extraction from Multilingual Historical Texts: 17 listed, 17 downloaded, 17 indexed\n- ImageCLEF: Multimodal Challenges in Medicine, Science, Agritech, and Security: 73 listed, 72 downloaded, 72 indexed\n- JOKER: Humor Detection, Search, and Translation: 14 listed, 14 downloaded, 14 indexed\n- LifeCLEF: AI Challenges for Biodiversity Understanding and Ecosystem Management: 58 listed, 56 downloaded, 56 indexed\n- LongEval: Longitudinal Evaluation of IR Model Performance: 12 listed, 12 downloaded, 12 indexed\n- PAN: Digital Text Forensics and Stylometry: 50 listed, 50 downloaded, 50 indexed\n- QuantumCLEF: Quantum Computing, Information Retrieval and Recommender Systems: 8 listed, 8 downloaded, 8 indexed\n- SimpleText: Simplify Scientific Text (and Nothing More): 30 listed, 30 downloaded, 30 indexed\n- TalentCLEF: Skill and Job Title Intelligence for Human Capital Management: 18 listed, 18 downloaded, 18 indexed\n- Touché: Argumentation Systems: 20 listed, 20 downloaded, 20 indexed\n\nCatalog snapshot: /Users/mahrukhatif/fall-2026-interest-group-projects/homework_1/clef-rag/index/full/snapshots/20261208T035259413513Z-426780f126.html\nIndex built: 2026-12-08T04:11:20.627658+00:00",
+          "supported": null,
+          "cited": [],
+          "cited_gold_paper": false,
+          "cited_gold_page": false,
+          "verdict": "abstained",
+          "judge_reason": "",
+          "score": 0.0,
+          "seconds": 1.41
+        },
+        {
+          "id": "hard-147",
+          "question": "What hardware was used for dense encoding within the JOKER Humor Detection, Search, and Translation task?",
+          "expected_answer": "Dense encoding utilized an NVIDIA A100 GPU (40 GB) within a Google Colab Pro environment.",
+          "answer": "The JOKER Humor Detection, Search, and Translation task used BAAI/bge-m3 for embedding. [S5]\n\nDense encoding was performed on an NVIDIA A100 GPU (40 GB) in a Google Colab Pro environment. [S6]",
+          "supported": true,
+          "cited": [
+            [
+              "paper314",
+              3
+            ],
+            [
+              "paper308",
+              8
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the NVIDIA A100 GPU (40 GB) and Google Colab Pro environment for dense encoding, even though it also mentions a different embedding model.",
+          "score": 1.0,
+          "seconds": 13.55
+        },
+        {
+          "id": "hard-148",
+          "question": "Within the LifeCLEF AI Challenges for Biodiversity Understanding and Ecosystem Management, what metric is used to evaluate the predicted identity partition of the test set?",
+          "expected_answer": "The Adjusted Rand Index (ARI), as defined in reference [17], is the official metric used to compare the predicted identity partition with the ground truth.",
+          "answer": "The official metric is the ARI [ 17] between the predicted identity partition and the hidden ground-truth identity partition. [S2]\n\nThe metric is computed against the hidden ground-truth partition. [S5]",
+          "supported": true,
+          "cited": [
+            [
+              "paper347",
+              3
+            ],
+            [
+              "paper332",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the Adjusted Rand Index (ARI) as the evaluation metric and references the same source as the reference answer.",
+          "score": 1.0,
+          "seconds": 14.95
+        },
+        {
+          "id": "hard-149",
+          "question": "How does Corrective RAG (CRAG) address the issue of potentially untrustworthy retrieved contexts in RAG systems?",
+          "expected_answer": "CRAG introduces an active, intermediate evaluation layer that attempts to sanitize retrieved context before generation.",
+          "answer": "Corrective RAG (CRAG) addresses the issue of potentially untrustworthy retrieved contexts by filtering chunks before generation based on an entailment threshold. [S3][S4]\n\nCRAG attempts to sanitize the retrieved context before generation by dropping chunks below an entailment threshold. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper381",
+              2
+            ],
+            [
+              "paper381",
+              7
+            ],
+            [
+              "paper381",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes CRAG's approach of filtering retrieved contexts based on an entailment threshold, which aligns with the reference's description of an intermediate evaluation layer for sanitization.",
+          "score": 1.0,
+          "seconds": 19.2
+        },
+        {
+          "id": "hard-150",
+          "question": "What percentage of texts in the PAN Digital Text Forensics and Stylometry task were captured without truncation when using a 1024-token transformer input limit?",
+          "expected_answer": "87.1% of texts were captured without truncation using a 1024-token transformer input limit.",
+          "answer": "A 1024-token transformer input limit captures 87.1% of texts without truncation. [S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper408",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states the key fact about the percentage of texts captured without truncation.",
+          "score": 1.0,
+          "seconds": 15.49
+        },
+        {
+          "id": "hard-151",
+          "question": "How does Strategy 2, used in Phase 2, incorporate examples to guide simplification?",
+          "expected_answer": "It includes two document-level input–output pairs from the Cochrane-auto 2025 corpus within the prompt as few-shot demonstrations.",
+          "answer": "Strategy 2 incorporates few-shot examples into the prompt by augmenting the user prompt with six input–output pairs. [S2]\n\nThese examples cover a diverse range of sentence types, including qualitative conclusions, study descriptions, numerical results with statistical parameters, and research recommendations. [S2]\n\nThe system prompt remains identical to Strategy 1, while the user prompt is augmented with these examples. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper454",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": false,
+          "verdict": "partial",
+          "judge_reason": "The system answer mentions six examples, while the reference answer states two. However, both describe the use of examples in the prompt, so the core concept is present.",
+          "score": 0.5,
+          "seconds": 26.81
+        },
+        {
+          "id": "hard-152",
+          "question": "What was the NDCG(graded) achieved by classum in the TalentCLEF task?",
+          "expected_answer": "classum achieved an NDCG(graded) of 0.8068, which was the highest overall performance in the TalentCLEF task.",
+          "answer": "Classum achieved an NDCG(graded) of 0.8068 in the TalentCLEF task. [S1][S2][S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper475",
+              1
+            ],
+            [
+              "paper475",
+              12
+            ],
+            [
+              "paper475",
+              12
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately states the NDCG(graded) achieved by classum and mentions the TalentCLEF task, aligning with the reference answer.",
+          "score": 1.0,
+          "seconds": 18.33
+        },
+        {
+          "id": "hard-154",
+          "question": "In the eRisk Early Risk Prediction task, what constitutes the primary unit of evidence stored within the user buffer?",
+          "expected_answer": "The target user’s writing is the main unit of evidence stored in the buffer, alongside contextual information from the same thread.",
+          "answer": "The primary unit of evidence stored within the user buffer is the target user's writing. [S2]\n\nThe buffer stores target-user writings with the highest screening scores. [S2][S3]",
+          "supported": true,
+          "cited": [
+            [
+              "paper131",
+              5
+            ],
+            [
+              "paper131",
+              6
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the target user's writing as the primary unit of evidence, and also mentions the inclusion of writings with high screening scores, which is a compatible detail.",
+          "score": 1.0,
+          "seconds": 18.03
+        },
+        {
+          "id": "hard-159",
+          "question": "How were documents processed prior to retrieval within the FinMMEval track to maintain data integrity?",
+          "expected_answer": "Documents were parsed into retrieval units, avoiding splits of financial tables and multilingual news evidence to preserve numerical values and contextual descriptions.",
+          "answer": "TextSentinels retained complete news evidence blocks within their original document chunks instead of filtering or rewriting them. [S2]\n\nTextSentinels parsed documents into contiguous retrieval units while preserving their original ordering, avoiding splitting financial tables and multilingual news evidence. [S5]\n\nDS@GT prioritized the architectural integrity of its textual citations by extracting complete, unedited source sentences. [S4]",
+          "supported": true,
+          "cited": [
+            [
+              "paper193",
+              4
+            ],
+            [
+              "paper204",
+              8
+            ],
+            [
+              "paper193",
+              5
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "correct",
+          "judge_reason": "The system answer accurately describes the preservation of financial tables and multilingual news evidence during document processing, which is a key fact from the reference answer. It also mentions preserving original ordering and complete sentences, which aligns with the goal of maintaining data integrity.",
+          "score": 1.0,
+          "seconds": 17.41
+        },
+        {
+          "id": "hard-160",
+          "question": "For the HIPE task, what two relation types are classified for each person-place entity pair?",
+          "expected_answer": "The system classifies pairs as having an 'at' relation (TRUE, PROBABLE, or FALSE) or an 'isAt' relation (TRUE or FALSE).",
+          "answer": "For the HIPE task, the two relation types classified for each person-place entity pair are 'at' and 'isAt'. [S1][S2][S3][S4][S5][S6]",
+          "supported": true,
+          "cited": [
+            [
+              "paper218",
+              1
+            ],
+            [
+              "paper218",
+              6
+            ],
+            [
+              "paper215",
+              1
+            ],
+            [
+              "paper212",
+              2
+            ],
+            [
+              "paper219",
+              2
+            ],
+            [
+              "paper212",
+              3
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": false,
+          "verdict": "correct",
+          "judge_reason": "The system answer correctly identifies the two relation types ('at' and 'isAt') mentioned in the reference answer.",
+          "score": 1.0,
+          "seconds": 18.92
+        },
+        {
+          "id": "hard-161",
+          "question": "How could the zero-shot hybrid prompting strategy be improved to incorporate domain-specific context and mitigate visual noise?",
+          "expected_answer": "Replacing the static few-shot pool with a dynamic RAG framework indexing training questions in a semantic vector space is suggested.",
+          "answer": "The zero-shot hybrid prompting strategy could be improved by replacing the static few-shot pool with a dynamic RAG framework to supply domain-specific context. [S2]\n\nAnother potential improvement involves using a multi-agent consensus approach, generating candidate answers in parallel across several visual bridge languages and using a judge model to pick the most translation-consistent response. [S2]\n\nParameter-efficient fine-tuning with LoRA, combined with visual attention masks that focus the encoder on text-heavy image regions, could also reduce the calibration burden currently carried by hand-tuned prompts. [S2]",
+          "supported": true,
+          "cited": [
+            [
+              "paper273",
+              8
+            ]
+          ],
+          "cited_gold_paper": true,
+          "cited_gold_page": true,
+          "verdict": "partial",
+          "judge_reason": "The system answer correctly identifies the dynamic RAG framework suggestion from the reference answer, but also includes additional suggestions not present in the reference.",
+          "score": 0.5,
+          "seconds": 19.76
+        }
+      ],
+      "summary": {
+        "questions": 80,
+        "answer_score": 0.71875,
+        "correct": 52,
+        "partial": 11,
+        "incorrect": 4,
+        "abstained": 9,
+        "error": 4,
+        "cited_gold_paper": 0.7375,
+        "cited_gold_page": 0.675,
+        "median_seconds": 19.205
+      }
+    }
+  }
+}

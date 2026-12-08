@@ -1,0 +1,8954 @@
+{
+  "run": "clean",
+  "index_dir": "homework_1/clef-rag/index/clean",
+  "manifest": {
+    "chunks": 20665,
+    "variant": {
+      "name": "clean",
+      "clean": true,
+      "no_refs": false,
+      "sections": false,
+      "chunk_bytes": 1400,
+      "overlap_bytes": 250
+    },
+    "chunk_bytes": 1400,
+    "overlap_bytes": 250,
+    "embedding_digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+    "created_at": "2026-12-08T03:52:01.375883+00:00"
+  },
+  "summary": {
+    "questions": 135,
+    "scored": 135,
+    "errors": 0,
+    "paper_hit@6": 0.8666666666666667,
+    "paper_mrr@6": 0.6114814814814815,
+    "mean_seconds": 1.900748148148148,
+    "precision@1": 0.0,
+    "recall@1": 0.0,
+    "hit@1": 0.0,
+    "reciprocal_rank@1": 0.0,
+    "ndcg@1": 0.0,
+    "precision@3": 0.2074074074074074,
+    "recall@3": 0.6222222222222222,
+    "hit@3": 0.6222222222222222,
+    "reciprocal_rank@3": 0.2814814814814815,
+    "ndcg@3": 0.36930211269842556,
+    "precision@6": 0.13209876543209875,
+    "recall@6": 0.7925925925925926,
+    "hit@6": 0.7925925925925926,
+    "reciprocal_rank@6": 0.3209876543209877,
+    "ndcg@6": 0.4399502855840777
+  },
+  "results": [
+    {
+      "id": "hard-006",
+      "split": "dev",
+      "question": "What maximum number of tokens were generated during the decoding process for both language models?",
+      "retrieved": [
+        [
+          "paper249",
+          1,
+          null
+        ],
+        [
+          "paper249",
+          5,
+          null
+        ],
+        [
+          "paper281",
+          7,
+          null
+        ],
+        [
+          "paper47",
+          6,
+          null
+        ],
+        [
+          "paper277",
+          5,
+          null
+        ],
+        [
+          "paper262",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 2.846
+    },
+    {
+      "id": "hard-009",
+      "split": "dev",
+      "question": "Which LifeCLEF metrics demonstrated a negative correlation with private performance by penalizing the splitting of true identities across predicted clusters?",
+      "retrieved": [
+        [
+          "paper372",
+          1,
+          null
+        ],
+        [
+          "paper372",
+          15,
+          null
+        ],
+        [
+          "paper372",
+          14,
+          null
+        ],
+        [
+          "paper372",
+          14,
+          null
+        ],
+        [
+          "paper366",
+          1,
+          null
+        ],
+        [
+          "paper347",
+          7,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.902
+    },
+    {
+      "id": "hard-011",
+      "split": "dev",
+      "question": "What ROC-AUC value did the Aug-RF model achieve when evaluated under unseen-prompt out-of-distribution conditions?",
+      "retrieved": [
+        [
+          "paper419",
+          1,
+          null
+        ],
+        [
+          "paper419",
+          10,
+          null
+        ],
+        [
+          "paper419",
+          9,
+          null
+        ],
+        [
+          "paper419",
+          8,
+          null
+        ],
+        [
+          "paper419",
+          7,
+          null
+        ],
+        [
+          "paper419",
+          7,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.969
+    },
+    {
+      "id": "hard-014",
+      "split": "dev",
+      "question": "What is the expected ordering of résumés within a system's ranking 𝜋𝑉 for a given vacancy 𝑉?",
+      "retrieved": [
+        [
+          "paper152",
+          1,
+          null
+        ],
+        [
+          "paper152",
+          10,
+          null
+        ],
+        [
+          "paper474",
+          3,
+          null
+        ],
+        [
+          "paper93",
+          13,
+          null
+        ],
+        [
+          "paper474",
+          3,
+          null
+        ],
+        [
+          "paper150",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.917
+    },
+    {
+      "id": "hard-018",
+      "split": "dev",
+      "question": "What retrieval paradigm is now standard for dense retrieval, and what role does a cross-encoder play within it?",
+      "retrieved": [
+        [
+          "paper54",
+          1,
+          null
+        ],
+        [
+          "paper54",
+          2,
+          null
+        ],
+        [
+          "paper394",
+          2,
+          null
+        ],
+        [
+          "paper6",
+          4,
+          null
+        ],
+        [
+          "paper59",
+          5,
+          null
+        ],
+        [
+          "paper58",
+          7,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 1.917
+    },
+    {
+      "id": "hard-019",
+      "split": "dev",
+      "question": "What is the median aspect ratio of the meme images analyzed in the EXIST task?",
+      "retrieved": [
+        [
+          "paper169",
+          1,
+          null
+        ],
+        [
+          "paper169",
+          5,
+          null
+        ],
+        [
+          "paper175",
+          5,
+          null
+        ],
+        [
+          "paper169",
+          5,
+          null
+        ],
+        [
+          "paper154",
+          3,
+          null
+        ],
+        [
+          "paper152",
+          16,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.876
+    },
+    {
+      "id": "hard-024",
+      "split": "dev",
+      "question": "How did cross-architecture label completion perform on the Kaggle dataset compared to the baseline?",
+      "retrieved": [
+        [
+          "paper299",
+          1,
+          null
+        ],
+        [
+          "paper299",
+          17,
+          null
+        ],
+        [
+          "paper67",
+          12,
+          null
+        ],
+        [
+          "paper298",
+          11,
+          null
+        ],
+        [
+          "paper373",
+          13,
+          null
+        ],
+        [
+          "paper299",
+          14,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.2,
+          "average_precision": 0.2,
+          "ndcg": 0.38685280723454163
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.2,
+      "seconds": 1.802
+    },
+    {
+      "id": "hard-026",
+      "split": "dev",
+      "question": "Why were Recall@100 and nDCG@100 metrics unable to be fully evaluated in the TIRA submission for this PAN Digital Text Forensics and Stylometry task?",
+      "retrieved": [
+        [
+          "paper398",
+          1,
+          null
+        ],
+        [
+          "paper398",
+          4,
+          null
+        ],
+        [
+          "paper430",
+          3,
+          null
+        ],
+        [
+          "paper389",
+          8,
+          null
+        ],
+        [
+          "paper400",
+          6,
+          null
+        ],
+        [
+          "paper389",
+          10,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.897
+    },
+    {
+      "id": "hard-027",
+      "split": "dev",
+      "question": "What regularization and solver parameters were used when training the Logistic Regression classifier for internal validation across the 5 folds?",
+      "retrieved": [
+        [
+          "paper108",
+          1,
+          null
+        ],
+        [
+          "paper108",
+          5,
+          null
+        ],
+        [
+          "paper118",
+          5,
+          null
+        ],
+        [
+          "paper439",
+          5,
+          null
+        ],
+        [
+          "paper439",
+          5,
+          null
+        ],
+        [
+          "paper143",
+          4,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.25,
+          "average_precision": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 1.915
+    },
+    {
+      "id": "hard-028",
+      "split": "dev",
+      "question": "What type of retriever is used consistently during both training and inference?",
+      "retrieved": [
+        [
+          "paper70",
+          1,
+          null
+        ],
+        [
+          "paper70",
+          11,
+          null
+        ],
+        [
+          "paper462",
+          3,
+          null
+        ],
+        [
+          "paper93",
+          5,
+          null
+        ],
+        [
+          "paper475",
+          16,
+          null
+        ],
+        [
+          "paper384",
+          5,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.849
+    },
+    {
+      "id": "hard-030",
+      "split": "dev",
+      "question": "Which SLMs were fine-tuned for sentence classification within the Touché task?",
+      "retrieved": [
+        [
+          "paper493",
+          1,
+          null
+        ],
+        [
+          "paper493",
+          2,
+          null
+        ],
+        [
+          "paper497",
+          3,
+          null
+        ],
+        [
+          "paper505",
+          5,
+          null
+        ],
+        [
+          "paper497",
+          4,
+          null
+        ],
+        [
+          "paper493",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.887
+    },
+    {
+      "id": "hard-032",
+      "split": "dev",
+      "question": "In the German-language output, what specific cultural element is referenced when suggesting a graduation outfit?",
+      "retrieved": [
+        [
+          "paper110",
+          1,
+          null
+        ],
+        [
+          "paper110",
+          10,
+          null
+        ],
+        [
+          "paper110",
+          10,
+          null
+        ],
+        [
+          "paper110",
+          8,
+          null
+        ],
+        [
+          "paper110",
+          9,
+          null
+        ],
+        [
+          "paper110",
+          10,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.875
+    },
+    {
+      "id": "hard-035",
+      "split": "dev",
+      "question": "What class was predicted more frequently than the TRUE class?",
+      "retrieved": [
+        [
+          "paper79",
+          1,
+          null
+        ],
+        [
+          "paper79",
+          3,
+          null
+        ],
+        [
+          "paper82",
+          9,
+          null
+        ],
+        [
+          "paper79",
+          14,
+          null
+        ],
+        [
+          "paper501",
+          7,
+          null
+        ],
+        [
+          "paper89",
+          5,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 1.812
+    },
+    {
+      "id": "hard-036",
+      "split": "dev",
+      "question": "What two factors are identified as contributing to the systems' reduced performance specifically on the Bulgarian language subset of the ImageCLEF multimodal tasks?",
+      "retrieved": [
+        [
+          "paper246",
+          1,
+          null
+        ],
+        [
+          "paper246",
+          7,
+          null
+        ],
+        [
+          "paper246",
+          7,
+          null
+        ],
+        [
+          "paper246",
+          9,
+          null
+        ],
+        [
+          "paper273",
+          7,
+          null
+        ],
+        [
+          "paper235",
+          1,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.821
+    },
+    {
+      "id": "hard-037",
+      "split": "dev",
+      "question": "How were runs ending in ‘f1’ ranked within the JOKER Humor Detection task?",
+      "retrieved": [
+        [
+          "paper315",
+          1,
+          null
+        ],
+        [
+          "paper315",
+          3,
+          null
+        ],
+        [
+          "paper305",
+          7,
+          null
+        ],
+        [
+          "paper305",
+          20,
+          null
+        ],
+        [
+          "paper309",
+          5,
+          null
+        ],
+        [
+          "paper305",
+          16,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.83
+    },
+    {
+      "id": "hard-039",
+      "split": "dev",
+      "question": "What characteristic of the no-LLM baseline contributed to its stable Relevance Drift Score (RDS) values across snapshots in the LongEval track?",
+      "retrieved": [
+        [
+          "paper382",
+          1,
+          null
+        ],
+        [
+          "paper382",
+          7,
+          null
+        ],
+        [
+          "paper382",
+          7,
+          null
+        ],
+        [
+          "paper376",
+          11,
+          null
+        ],
+        [
+          "paper374",
+          17,
+          null
+        ],
+        [
+          "paper376",
+          11,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.831
+    },
+    {
+      "id": "hard-040",
+      "split": "dev",
+      "question": "How does CoSENT shape the embedding space during training for authorship tasks?",
+      "retrieved": [
+        [
+          "paper477",
+          1,
+          null
+        ],
+        [
+          "paper477",
+          3,
+          null
+        ],
+        [
+          "paper413",
+          2,
+          null
+        ],
+        [
+          "paper504",
+          3,
+          null
+        ],
+        [
+          "paper413",
+          5,
+          null
+        ],
+        [
+          "paper448",
+          9,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.836
+    },
+    {
+      "id": "hard-042",
+      "split": "dev",
+      "question": "In the SimpleText: Simplify Scientific Text task, what external resource did the DS@GT team integrate to aid in simplifying medical terminology?",
+      "retrieved": [
+        [
+          "paper470",
+          1,
+          null
+        ],
+        [
+          "paper470",
+          6,
+          null
+        ],
+        [
+          "paper467",
+          2,
+          null
+        ],
+        [
+          "paper470",
+          6,
+          null
+        ],
+        [
+          "paper470",
+          2,
+          null
+        ],
+        [
+          "paper451",
+          22,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.9
+    },
+    {
+      "id": "hard-043",
+      "split": "dev",
+      "question": "What mAP score was achieved by the run utilizing views 3* (1) + (2) + (3) on the cross-lingual test set?",
+      "retrieved": [
+        [
+          "paper490",
+          1,
+          null
+        ],
+        [
+          "paper490",
+          5,
+          null
+        ],
+        [
+          "paper486",
+          9,
+          null
+        ],
+        [
+          "paper217",
+          5,
+          null
+        ],
+        [
+          "paper215",
+          7,
+          null
+        ],
+        [
+          "paper490",
+          5,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.897
+    },
+    {
+      "id": "hard-046",
+      "split": "dev",
+      "question": "What specific effect does *Parabacteroides gordonii* have on APOEe2 alleles?",
+      "retrieved": [
+        [
+          "paper364",
+          1,
+          null
+        ],
+        [
+          "paper364",
+          7,
+          null
+        ],
+        [
+          "paper48",
+          9,
+          null
+        ],
+        [
+          "paper338",
+          23,
+          null
+        ],
+        [
+          "paper151",
+          13,
+          null
+        ],
+        [
+          "paper364",
+          7,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.886
+    },
+    {
+      "id": "hard-049",
+      "split": "dev",
+      "question": "For the visual branch in the EXIST sEXism Identification in Social neTworks task, how many frames are retained after filtering?",
+      "retrieved": [
+        [
+          "paper169",
+          1,
+          null
+        ],
+        [
+          "paper169",
+          11,
+          null
+        ],
+        [
+          "paper168",
+          5,
+          null
+        ],
+        [
+          "paper158",
+          7,
+          null
+        ],
+        [
+          "paper152",
+          14,
+          null
+        ],
+        [
+          "paper152",
+          52,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.846
+    },
+    {
+      "id": "hard-051",
+      "split": "dev",
+      "question": "Which feature group demonstrated the largest positive impact on English isAt relation extraction?",
+      "retrieved": [
+        [
+          "paper227",
+          1,
+          null
+        ],
+        [
+          "paper227",
+          8,
+          null
+        ],
+        [
+          "paper227",
+          9,
+          null
+        ],
+        [
+          "paper227",
+          9,
+          null
+        ],
+        [
+          "paper227",
+          13,
+          null
+        ],
+        [
+          "paper227",
+          8,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.831
+    },
+    {
+      "id": "hard-052",
+      "split": "dev",
+      "question": "What specific answer extraction techniques were incorporated into the submitted system for the ImageCLEF multimodal challenges?",
+      "retrieved": [
+        [
+          "paper235",
+          1,
+          null
+        ],
+        [
+          "paper235",
+          3,
+          null
+        ],
+        [
+          "paper246",
+          5,
+          null
+        ],
+        [
+          "paper235",
+          13,
+          null
+        ],
+        [
+          "paper235",
+          5,
+          null
+        ],
+        [
+          "paper280",
+          7,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.25,
+          "average_precision": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.823
+    },
+    {
+      "id": "hard-053",
+      "split": "dev",
+      "question": "What specific characteristic often diminishes the humorous effect of AI-generated puns?",
+      "retrieved": [
+        [
+          "paper309",
+          1,
+          null
+        ],
+        [
+          "paper309",
+          6,
+          null
+        ],
+        [
+          "paper309",
+          8,
+          null
+        ],
+        [
+          "paper309",
+          6,
+          null
+        ],
+        [
+          "paper307",
+          4,
+          null
+        ],
+        [
+          "paper305",
+          11,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.827
+    },
+    {
+      "id": "hard-057",
+      "split": "dev",
+      "question": "What range of data reduction rates tended to correlate with a noticeable decline in predictive performance within the QuantumCLEF shared task?",
+      "retrieved": [
+        [
+          "paper436",
+          1,
+          null
+        ],
+        [
+          "paper436",
+          12,
+          null
+        ],
+        [
+          "paper438",
+          12,
+          null
+        ],
+        [
+          "paper438",
+          12,
+          null
+        ],
+        [
+          "paper436",
+          14,
+          null
+        ],
+        [
+          "paper437",
+          10,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.25,
+          "average_precision": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.896
+    },
+    {
+      "id": "hard-059",
+      "split": "dev",
+      "question": "What metric serves as the primary ranking criterion on the TalentCLEF: Skill and Job Title Intelligence for Human Capital Management leaderboard?",
+      "retrieved": [
+        [
+          "paper491",
+          1,
+          null
+        ],
+        [
+          "paper491",
+          5,
+          null
+        ],
+        [
+          "paper478",
+          1,
+          null
+        ],
+        [
+          "paper479",
+          4,
+          null
+        ],
+        [
+          "paper475",
+          12,
+          null
+        ],
+        [
+          "paper491",
+          1,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.898
+    },
+    {
+      "id": "hard-060",
+      "split": "dev",
+      "question": "What specific drawback of mean-pooled sentence embeddings motivates the exploration of end-to-end models within the Touché task?",
+      "retrieved": [
+        [
+          "paper509",
+          1,
+          null
+        ],
+        [
+          "paper509",
+          5,
+          null
+        ],
+        [
+          "paper509",
+          2,
+          null
+        ],
+        [
+          "paper497",
+          2,
+          null
+        ],
+        [
+          "paper509",
+          4,
+          null
+        ],
+        [
+          "paper504",
+          6,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.894
+    },
+    {
+      "id": "hard-063",
+      "split": "dev",
+      "question": "How have large language models been utilized to enhance retrieval pipelines?",
+      "retrieved": [
+        [
+          "paper55",
+          1,
+          null
+        ],
+        [
+          "paper55",
+          1,
+          null
+        ],
+        [
+          "paper93",
+          3,
+          null
+        ],
+        [
+          "paper489",
+          4,
+          null
+        ],
+        [
+          "paper55",
+          12,
+          null
+        ],
+        [
+          "paper313",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.785
+    },
+    {
+      "id": "hard-064",
+      "split": "dev",
+      "question": "What Pearson correlation coefficient was observed between Gemma's scores and the human expert's scores when evaluating the ELOQUENT task?",
+      "retrieved": [
+        [
+          "paper97",
+          1,
+          null
+        ],
+        [
+          "paper97",
+          13,
+          null
+        ],
+        [
+          "paper97",
+          16,
+          null
+        ],
+        [
+          "paper98",
+          23,
+          null
+        ],
+        [
+          "paper98",
+          14,
+          null
+        ],
+        [
+          "paper374",
+          6,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.859
+    },
+    {
+      "id": "hard-065",
+      "split": "dev",
+      "question": "How did the fusion strategy for Jow_1, Jow_2, and Jow_3 differ, and why was the initial approach abandoned?",
+      "retrieved": [
+        [
+          "paper502",
+          1,
+          null
+        ],
+        [
+          "paper502",
+          6,
+          null
+        ],
+        [
+          "paper178",
+          7,
+          null
+        ],
+        [
+          "paper505",
+          3,
+          null
+        ],
+        [
+          "paper178",
+          9,
+          null
+        ],
+        [
+          "paper502",
+          7,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.874
+    },
+    {
+      "id": "hard-076",
+      "split": "dev",
+      "question": "How are sentence relevance scores (eᵢ) calculated for each sentence representation (Hᵢ) in the eRisk task?",
+      "retrieved": [
+        [
+          "paper140",
+          1,
+          null
+        ],
+        [
+          "paper140",
+          5,
+          null
+        ],
+        [
+          "paper111",
+          17,
+          null
+        ],
+        [
+          "paper146",
+          3,
+          null
+        ],
+        [
+          "paper140",
+          4,
+          null
+        ],
+        [
+          "paper113",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.25,
+          "average_precision": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 1.868
+    },
+    {
+      "id": "hard-077",
+      "split": "dev",
+      "question": "Why is concept-level relation extraction considered the strictest setting within GutBrainIE?",
+      "retrieved": [
+        [
+          "paper42",
+          1,
+          null
+        ],
+        [
+          "paper42",
+          5,
+          null
+        ],
+        [
+          "paper42",
+          3,
+          null
+        ],
+        [
+          "paper42",
+          13,
+          null
+        ],
+        [
+          "paper5",
+          5,
+          null
+        ],
+        [
+          "paper42",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.877
+    },
+    {
+      "id": "hard-078",
+      "split": "dev",
+      "question": "What type of model is initially employed to estimate the utility of each trace?",
+      "retrieved": [
+        [
+          "paper348",
+          1,
+          null
+        ],
+        [
+          "paper348",
+          1,
+          null
+        ],
+        [
+          "paper84",
+          5,
+          null
+        ],
+        [
+          "paper348",
+          10,
+          null
+        ],
+        [
+          "paper84",
+          5,
+          null
+        ],
+        [
+          "paper338",
+          19,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.881
+    },
+    {
+      "id": "hard-079",
+      "split": "dev",
+      "question": "What percentage of responses generated from specific prompts contained parentheses?",
+      "retrieved": [
+        [
+          "paper41",
+          1,
+          null
+        ],
+        [
+          "paper41",
+          6,
+          null
+        ],
+        [
+          "paper104",
+          11,
+          null
+        ],
+        [
+          "paper45",
+          10,
+          null
+        ],
+        [
+          "paper104",
+          10,
+          null
+        ],
+        [
+          "paper190",
+          10,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.895
+    },
+    {
+      "id": "hard-080",
+      "split": "dev",
+      "question": "What two labels are used to classify creator intention in subtask 3.2, conditional on a positive result in subtask 3.1?",
+      "retrieved": [
+        [
+          "paper164",
+          1,
+          null
+        ],
+        [
+          "paper164",
+          9,
+          null
+        ],
+        [
+          "paper154",
+          6,
+          null
+        ],
+        [
+          "paper152",
+          3,
+          null
+        ],
+        [
+          "paper167",
+          3,
+          null
+        ],
+        [
+          "paper181",
+          8,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.2,
+          "average_precision": 0.2,
+          "ndcg": 0.38685280723454163
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.2,
+      "seconds": 1.881
+    },
+    {
+      "id": "hard-084",
+      "split": "dev",
+      "question": "How did the application of Leiden clustering to matched retained edge sets impact transitive overmerging, particularly within the SeaTurtle dataset, during graph construction?",
+      "retrieved": [
+        [
+          "paper366",
+          1,
+          null
+        ],
+        [
+          "paper366",
+          11,
+          null
+        ],
+        [
+          "paper366",
+          6,
+          null
+        ],
+        [
+          "paper371",
+          2,
+          null
+        ],
+        [
+          "paper366",
+          11,
+          null
+        ],
+        [
+          "paper327",
+          14,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.908
+    },
+    {
+      "id": "hard-085",
+      "split": "dev",
+      "question": "What temperature was used for answer generation to preserve linguistic diversity and fluency?",
+      "retrieved": [
+        [
+          "paper96",
+          1,
+          null
+        ],
+        [
+          "paper96",
+          6,
+          null
+        ],
+        [
+          "paper105",
+          2,
+          null
+        ],
+        [
+          "paper378",
+          7,
+          null
+        ],
+        [
+          "paper104",
+          6,
+          null
+        ],
+        [
+          "paper52",
+          4,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.25,
+          "average_precision": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 1.894
+    },
+    {
+      "id": "hard-087",
+      "split": "dev",
+      "question": "In the QuantumCLEF task, what F1 score, with associated standard deviation, did the 'svc_cluster_full' variant achieve when combining representativeness, label confidence, and multi-scale clustering?",
+      "retrieved": [
+        [
+          "paper437",
+          1,
+          null
+        ],
+        [
+          "paper437",
+          11,
+          null
+        ],
+        [
+          "paper437",
+          8,
+          null
+        ],
+        [
+          "paper439",
+          5,
+          null
+        ],
+        [
+          "paper437",
+          6,
+          null
+        ],
+        [
+          "paper437",
+          10,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.933
+    },
+    {
+      "id": "hard-088",
+      "split": "dev",
+      "question": "What specific types of statistical details are to be removed during text simplification?",
+      "retrieved": [
+        [
+          "paper451",
+          1,
+          null
+        ],
+        [
+          "paper451",
+          17,
+          null
+        ],
+        [
+          "paper452",
+          10,
+          null
+        ],
+        [
+          "paper451",
+          16,
+          null
+        ],
+        [
+          "paper473",
+          3,
+          null
+        ],
+        [
+          "paper452",
+          8,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.934
+    },
+    {
+      "id": "hard-090",
+      "split": "dev",
+      "question": "How is extraction quality inferred for datasets other than the AEC dataset?",
+      "retrieved": [
+        [
+          "paper510",
+          1,
+          null
+        ],
+        [
+          "paper510",
+          13,
+          null
+        ],
+        [
+          "paper17",
+          14,
+          null
+        ],
+        [
+          "paper510",
+          7,
+          null
+        ],
+        [
+          "paper110",
+          5,
+          null
+        ],
+        [
+          "paper498",
+          7,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.917
+    },
+    {
+      "id": "hard-091",
+      "split": "dev",
+      "question": "In the eRisk Early Risk Prediction task, what was the percentage improvement in F1 score achieved by optimizing the decision policy?",
+      "retrieved": [
+        [
+          "paper111",
+          1,
+          null
+        ],
+        [
+          "paper111",
+          13,
+          null
+        ],
+        [
+          "paper136",
+          9,
+          null
+        ],
+        [
+          "paper118",
+          7,
+          null
+        ],
+        [
+          "paper131",
+          8,
+          null
+        ],
+        [
+          "paper111",
+          10,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 1.924
+    },
+    {
+      "id": "hard-092",
+      "split": "dev",
+      "question": "By how much did the qa_team configuration outperform Claude solo in YN performance?",
+      "retrieved": [
+        [
+          "paper15",
+          1,
+          null
+        ],
+        [
+          "paper15",
+          10,
+          null
+        ],
+        [
+          "paper15",
+          20,
+          null
+        ],
+        [
+          "paper15",
+          13,
+          null
+        ],
+        [
+          "paper15",
+          19,
+          null
+        ],
+        [
+          "paper15",
+          10,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.834
+    },
+    {
+      "id": "hard-093",
+      "split": "dev",
+      "question": "By how much did the adaptive test-time scaling approach improve performance on the QuanTemp dataset?",
+      "retrieved": [
+        [
+          "paper443",
+          1,
+          null
+        ],
+        [
+          "paper443",
+          12,
+          null
+        ],
+        [
+          "paper73",
+          3,
+          null
+        ],
+        [
+          "paper443",
+          12,
+          null
+        ],
+        [
+          "paper289",
+          7,
+          null
+        ],
+        [
+          "paper300",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.852
+    },
+    {
+      "id": "hard-095",
+      "split": "dev",
+      "question": "For the EXIST subtasks, what parameter was used to address class imbalance when configuring the Support Vector Machine?",
+      "retrieved": [
+        [
+          "paper156",
+          1,
+          null
+        ],
+        [
+          "paper156",
+          3,
+          null
+        ],
+        [
+          "paper181",
+          4,
+          null
+        ],
+        [
+          "paper159",
+          5,
+          null
+        ],
+        [
+          "paper178",
+          5,
+          null
+        ],
+        [
+          "paper173",
+          4,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.25,
+          "average_precision": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 1.888
+    },
+    {
+      "id": "hard-098",
+      "split": "dev",
+      "question": "What Gemma model configuration, utilizing QLoRA and a 3-beam search, yielded a 0.3571 score in the ImageCLEF Caption Prediction task?",
+      "retrieved": [
+        [
+          "paper299",
+          1,
+          null
+        ],
+        [
+          "paper299",
+          17,
+          null
+        ],
+        [
+          "paper229",
+          11,
+          null
+        ],
+        [
+          "paper299",
+          11,
+          null
+        ],
+        [
+          "paper299",
+          1,
+          null
+        ],
+        [
+          "paper299",
+          13,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.893
+    },
+    {
+      "id": "hard-099",
+      "split": "dev",
+      "question": "What limitation exists regarding the languages supported for rationale generation, humor mechanism taxonomy, and finetuned components?",
+      "retrieved": [
+        [
+          "paper310",
+          1,
+          null
+        ],
+        [
+          "paper310",
+          12,
+          null
+        ],
+        [
+          "paper310",
+          4,
+          null
+        ],
+        [
+          "paper306",
+          3,
+          null
+        ],
+        [
+          "paper310",
+          11,
+          null
+        ],
+        [
+          "paper307",
+          17,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.901
+    },
+    {
+      "id": "hard-100",
+      "split": "dev",
+      "question": "What private score did ProtoSSMv2 achieve, and by how much did removing the raw Perch member decrease it?",
+      "retrieved": [
+        [
+          "paper348",
+          1,
+          null
+        ],
+        [
+          "paper348",
+          6,
+          null
+        ],
+        [
+          "paper348",
+          2,
+          null
+        ],
+        [
+          "paper348",
+          7,
+          null
+        ],
+        [
+          "paper348",
+          8,
+          null
+        ],
+        [
+          "paper334",
+          13,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.87
+    },
+    {
+      "id": "hard-101",
+      "split": "dev",
+      "question": "Within the LongEval track, how does the Claude Sonnet 4.5 judge measure the factual consistency of a RAG answer?",
+      "retrieved": [
+        [
+          "paper385",
+          1,
+          null
+        ],
+        [
+          "paper385",
+          9,
+          null
+        ],
+        [
+          "paper381",
+          4,
+          null
+        ],
+        [
+          "paper385",
+          11,
+          null
+        ],
+        [
+          "paper381",
+          4,
+          null
+        ],
+        [
+          "paper385",
+          11,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.908
+    },
+    {
+      "id": "hard-102",
+      "split": "dev",
+      "question": "What macro F1 score was achieved on the development set after two countercausal augmentation passes, starting from a baseline of 0.766?",
+      "retrieved": [
+        [
+          "paper511",
+          1,
+          null
+        ],
+        [
+          "paper511",
+          2,
+          null
+        ],
+        [
+          "paper511",
+          10,
+          null
+        ],
+        [
+          "paper26",
+          5,
+          null
+        ],
+        [
+          "paper46",
+          11,
+          null
+        ],
+        [
+          "paper511",
+          10,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.867
+    },
+    {
+      "id": "hard-104",
+      "split": "dev",
+      "question": "What text cleaning steps are applied to Greek BERT during preprocessing for the BioASQ challenge?",
+      "retrieved": [
+        [
+          "paper43",
+          1,
+          null
+        ],
+        [
+          "paper43",
+          3,
+          null
+        ],
+        [
+          "paper34",
+          6,
+          null
+        ],
+        [
+          "paper34",
+          6,
+          null
+        ],
+        [
+          "paper43",
+          1,
+          null
+        ],
+        [
+          "paper16",
+          4,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.877
+    },
+    {
+      "id": "hard-111",
+      "split": "dev",
+      "question": "Which specific Kaggle notebook/kernel submissions were examined during the reproducibility audit for the LifeCLEF biodiversity challenge?",
+      "retrieved": [
+        [
+          "paper370",
+          1,
+          null
+        ],
+        [
+          "paper370",
+          7,
+          null
+        ],
+        [
+          "paper370",
+          2,
+          null
+        ],
+        [
+          "paper370",
+          7,
+          null
+        ],
+        [
+          "paper369",
+          2,
+          null
+        ],
+        [
+          "paper370",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.878
+    },
+    {
+      "id": "hard-112",
+      "split": "dev",
+      "question": "For the Time4Citation team, what two recency-based boost values were applied in the Timely-Boost-V2 run within the LongEval track?",
+      "retrieved": [
+        [
+          "paper376",
+          1,
+          null
+        ],
+        [
+          "paper376",
+          3,
+          null
+        ],
+        [
+          "paper376",
+          4,
+          null
+        ],
+        [
+          "paper376",
+          2,
+          null
+        ],
+        [
+          "paper376",
+          4,
+          null
+        ],
+        [
+          "paper376",
+          4,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.923
+    },
+    {
+      "id": "hard-114",
+      "split": "dev",
+      "question": "What mathematical formula defines Shannon entropy, and what unit does the base-2 logarithm produce?",
+      "retrieved": [
+        [
+          "paper138",
+          1,
+          null
+        ],
+        [
+          "paper138",
+          6,
+          null
+        ],
+        [
+          "paper138",
+          4,
+          null
+        ],
+        [
+          "paper440",
+          3,
+          null
+        ],
+        [
+          "paper111",
+          6,
+          null
+        ],
+        [
+          "paper440",
+          4,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.25,
+          "average_precision": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 1.88
+    },
+    {
+      "id": "hard-117",
+      "split": "dev",
+      "question": "What two primary targets are assessed in eRisk’s Task 1, concerning BDI estimates and symptom identification?",
+      "retrieved": [
+        [
+          "paper147",
+          1,
+          null
+        ],
+        [
+          "paper147",
+          3,
+          null
+        ],
+        [
+          "paper147",
+          4,
+          null
+        ],
+        [
+          "paper113",
+          1,
+          null
+        ],
+        [
+          "paper111",
+          3,
+          null
+        ],
+        [
+          "paper125",
+          6,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 1.885
+    },
+    {
+      "id": "hard-120",
+      "split": "dev",
+      "question": "For Task 1 of the FinMMEval shared task, what temperature value was used to maximize determinism in the exam answer generation?",
+      "retrieved": [
+        [
+          "paper211",
+          1,
+          null
+        ],
+        [
+          "paper211",
+          5,
+          null
+        ],
+        [
+          "paper184",
+          2,
+          null
+        ],
+        [
+          "paper209",
+          6,
+          null
+        ],
+        [
+          "paper209",
+          5,
+          null
+        ],
+        [
+          "paper201",
+          5,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.931
+    },
+    {
+      "id": "hard-124",
+      "split": "dev",
+      "question": "What were the EM, SD, and ED scores achieved by the UBCS_1 run at the discipline level in the SimpleText: Simplify Scientific Text shared task?",
+      "retrieved": [
+        [
+          "paper448",
+          1,
+          null
+        ],
+        [
+          "paper448",
+          10,
+          null
+        ],
+        [
+          "paper466",
+          5,
+          null
+        ],
+        [
+          "paper466",
+          5,
+          null
+        ],
+        [
+          "paper446",
+          6,
+          null
+        ],
+        [
+          "paper444",
+          12,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 2.033
+    },
+    {
+      "id": "hard-128",
+      "split": "dev",
+      "question": "What four human-assessed qualities are measured using the EuroLLM 4 model?",
+      "retrieved": [
+        [
+          "paper97",
+          1,
+          null
+        ],
+        [
+          "paper97",
+          16,
+          null
+        ],
+        [
+          "paper240",
+          2,
+          null
+        ],
+        [
+          "paper110",
+          7,
+          null
+        ],
+        [
+          "paper314",
+          11,
+          null
+        ],
+        [
+          "paper101",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 1.942
+    },
+    {
+      "id": "hard-131",
+      "split": "dev",
+      "question": "How many multiple-choice questions, in total, are included in the Multilingual Financial Multiple-Choice QA Task 1 test set?",
+      "retrieved": [
+        [
+          "paper184",
+          1,
+          null
+        ],
+        [
+          "paper184",
+          2,
+          null
+        ],
+        [
+          "paper184",
+          2,
+          null
+        ],
+        [
+          "paper184",
+          1,
+          null
+        ],
+        [
+          "paper184",
+          1,
+          null
+        ],
+        [
+          "paper202",
+          1,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 1.925
+    },
+    {
+      "id": "hard-132",
+      "split": "dev",
+      "question": "Within the HIPE track, what alternative approach to low-resource relation extraction, exemplified by PRiSM, involves calibrating document-level relation extraction logits?",
+      "retrieved": [
+        [
+          "paper216",
+          1,
+          null
+        ],
+        [
+          "paper216",
+          1,
+          null
+        ],
+        [
+          "paper221",
+          2,
+          null
+        ],
+        [
+          "paper213",
+          3,
+          null
+        ],
+        [
+          "paper216",
+          1,
+          null
+        ],
+        [
+          "paper216",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 1.894
+    },
+    {
+      "id": "hard-135",
+      "split": "dev",
+      "question": "Within the LifeCLEF biodiversity task, how is the match rate of anchors with support patterns like 'MBARI-315k only' or 'MBARI-315k plus benthic' evaluated?",
+      "retrieved": [
+        [
+          "paper326",
+          1,
+          null
+        ],
+        [
+          "paper326",
+          7,
+          null
+        ],
+        [
+          "paper326",
+          7,
+          null
+        ],
+        [
+          "paper373",
+          7,
+          null
+        ],
+        [
+          "paper326",
+          5,
+          null
+        ],
+        [
+          "paper326",
+          20,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.903
+    },
+    {
+      "id": "hard-136",
+      "split": "dev",
+      "question": "What method was used to incorporate training annotations into the prompt context of the Llama 3.1 8B Instruct model within the LongEval track?",
+      "retrieved": [
+        [
+          "paper380",
+          1,
+          null
+        ],
+        [
+          "paper380",
+          4,
+          null
+        ],
+        [
+          "paper380",
+          2,
+          null
+        ],
+        [
+          "paper381",
+          11,
+          null
+        ],
+        [
+          "paper96",
+          6,
+          null
+        ],
+        [
+          "paper374",
+          15,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.967
+    },
+    {
+      "id": "hard-138",
+      "split": "dev",
+      "question": "What model size was used for the empirical demonstration of multilingual biomedical simplification, and what was its deployment characteristic?",
+      "retrieved": [
+        [
+          "paper2",
+          1,
+          null
+        ],
+        [
+          "paper2",
+          9,
+          null
+        ],
+        [
+          "paper20",
+          3,
+          null
+        ],
+        [
+          "paper322",
+          10,
+          null
+        ],
+        [
+          "paper20",
+          6,
+          null
+        ],
+        [
+          "paper45",
+          29,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 1.848
+    },
+    {
+      "id": "hard-139",
+      "split": "dev",
+      "question": "For Route E, what large language model was utilized to generate hypothetical job descriptions from candidate CVs?",
+      "retrieved": [
+        [
+          "paper148",
+          1,
+          null
+        ],
+        [
+          "paper148",
+          4,
+          null
+        ],
+        [
+          "paper485",
+          5,
+          null
+        ],
+        [
+          "paper135",
+          5,
+          null
+        ],
+        [
+          "paper485",
+          2,
+          null
+        ],
+        [
+          "paper148",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.867
+    },
+    {
+      "id": "hard-140",
+      "split": "dev",
+      "question": "By how much did Hasty Generalization's F1 score improve on the gemma base model when transitioning from a binary to a multiclass setting within the Touché task?",
+      "retrieved": [
+        [
+          "paper496",
+          1,
+          null
+        ],
+        [
+          "paper496",
+          7,
+          null
+        ],
+        [
+          "paper496",
+          7,
+          null
+        ],
+        [
+          "paper496",
+          8,
+          null
+        ],
+        [
+          "paper496",
+          8,
+          null
+        ],
+        [
+          "paper500",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.839
+    },
+    {
+      "id": "hard-145",
+      "split": "dev",
+      "question": "What was the evaluation protocol for Task 1 of the FinMMEval 2026 shared task?",
+      "retrieved": [
+        [
+          "paper184",
+          1,
+          null
+        ],
+        [
+          "paper184",
+          6,
+          null
+        ],
+        [
+          "paper186",
+          1,
+          null
+        ],
+        [
+          "paper186",
+          1,
+          null
+        ],
+        [
+          "paper184",
+          1,
+          null
+        ],
+        [
+          "paper202",
+          10,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.836
+    },
+    {
+      "id": "hard-146",
+      "split": "dev",
+      "question": "What are the final spatial dimensions of the feature map after the hierarchical feature encoding stage?",
+      "retrieved": [
+        [
+          "paper356",
+          1,
+          null
+        ],
+        [
+          "paper356",
+          9,
+          null
+        ],
+        [
+          "paper285",
+          8,
+          null
+        ],
+        [
+          "paper337",
+          6,
+          null
+        ],
+        [
+          "paper263",
+          14,
+          null
+        ],
+        [
+          "paper341",
+          10,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.856
+    },
+    {
+      "id": "hard-153",
+      "split": "dev",
+      "question": "For Task 4's Sub-Task 2, what two evaluation metrics were reported for the three-class sentence-pair classifier and the reconstructed advertisement spans?",
+      "retrieved": [
+        [
+          "paper505",
+          1,
+          null
+        ],
+        [
+          "paper505",
+          8,
+          null
+        ],
+        [
+          "paper505",
+          6,
+          null
+        ],
+        [
+          "paper505",
+          6,
+          null
+        ],
+        [
+          "paper505",
+          9,
+          null
+        ],
+        [
+          "paper505",
+          8,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.919
+    },
+    {
+      "id": "hard-155",
+      "split": "dev",
+      "question": "How many abstracts were considered for ranking in the top-10 retrieval?",
+      "retrieved": [
+        [
+          "paper93",
+          1,
+          null
+        ],
+        [
+          "paper93",
+          8,
+          null
+        ],
+        [
+          "paper41",
+          5,
+          null
+        ],
+        [
+          "paper23",
+          3,
+          null
+        ],
+        [
+          "paper18",
+          7,
+          null
+        ],
+        [
+          "paper384",
+          8,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 1.878
+    },
+    {
+      "id": "hard-156",
+      "split": "dev",
+      "question": "Why was the listwise prompting baseline ultimately deemed insufficient for the final system in the CheckThat! Fact-Checking Numerical Claims task?",
+      "retrieved": [
+        [
+          "paper52",
+          1,
+          null
+        ],
+        [
+          "paper52",
+          8,
+          null
+        ],
+        [
+          "paper68",
+          3,
+          null
+        ],
+        [
+          "paper77",
+          9,
+          null
+        ],
+        [
+          "paper74",
+          9,
+          null
+        ],
+        [
+          "paper92",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.846
+    },
+    {
+      "id": "hard-157",
+      "split": "dev",
+      "question": "What model and quantization were utilized by the Anlam-Turing team for controlled inference-time generation within the ELOQUENT track?",
+      "retrieved": [
+        [
+          "paper95",
+          1,
+          null
+        ],
+        [
+          "paper95",
+          7,
+          null
+        ],
+        [
+          "paper95",
+          7,
+          null
+        ],
+        [
+          "paper95",
+          3,
+          null
+        ],
+        [
+          "paper95",
+          4,
+          null
+        ],
+        [
+          "paper95",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.867
+    },
+    {
+      "id": "hard-158",
+      "split": "dev",
+      "question": "What response from a 'Person B' (Feminist) would lead to a 'DIRECT' label for a meme?",
+      "retrieved": [
+        [
+          "paper164",
+          1,
+          null
+        ],
+        [
+          "paper164",
+          9,
+          null
+        ],
+        [
+          "paper152",
+          4,
+          null
+        ],
+        [
+          "paper161",
+          3,
+          null
+        ],
+        [
+          "paper157",
+          24,
+          null
+        ],
+        [
+          "paper174",
+          19,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.862
+    },
+    {
+      "id": "hard-163",
+      "split": "dev",
+      "question": "What was the Public leaderboard score achieved by the WBF ensemble combining fine-tuning with official annotations, conservative pseudo-labels, and low-augmentation?",
+      "retrieved": [
+        [
+          "paper355",
+          1,
+          null
+        ],
+        [
+          "paper355",
+          5,
+          null
+        ],
+        [
+          "paper350",
+          11,
+          null
+        ],
+        [
+          "paper349",
+          9,
+          null
+        ],
+        [
+          "paper349",
+          8,
+          null
+        ],
+        [
+          "paper349",
+          7,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 2.461
+    },
+    {
+      "id": "hard-164",
+      "split": "dev",
+      "question": "Which system exhibited the smallest relative movement (ER) among the selected systems in the LongEval track?",
+      "retrieved": [
+        [
+          "paper384",
+          1,
+          null
+        ],
+        [
+          "paper384",
+          10,
+          null
+        ],
+        [
+          "paper384",
+          9,
+          null
+        ],
+        [
+          "paper379",
+          10,
+          null
+        ],
+        [
+          "paper376",
+          11,
+          null
+        ],
+        [
+          "paper374",
+          18,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 2.042
+    },
+    {
+      "id": "hard-170",
+      "split": "dev",
+      "question": "What confidence threshold was applied during fine-tuning of the GLiNER model for named entity recognition within the BioASQ challenge?",
+      "retrieved": [
+        [
+          "paper17",
+          1,
+          null
+        ],
+        [
+          "paper17",
+          8,
+          null
+        ],
+        [
+          "paper42",
+          9,
+          null
+        ],
+        [
+          "paper5",
+          16,
+          null
+        ],
+        [
+          "paper5",
+          21,
+          null
+        ],
+        [
+          "paper42",
+          9,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.25,
+          "average_precision": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 1.944
+    },
+    {
+      "id": "hard-172",
+      "split": "dev",
+      "question": "For the EXIST sEXism Identification in Social neTworks track, what three random seeds were used to train and evaluate the base models?",
+      "retrieved": [
+        [
+          "paper161",
+          1,
+          null
+        ],
+        [
+          "paper161",
+          6,
+          null
+        ],
+        [
+          "paper181",
+          4,
+          null
+        ],
+        [
+          "paper157",
+          14,
+          null
+        ],
+        [
+          "paper180",
+          4,
+          null
+        ],
+        [
+          "paper158",
+          7,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.2,
+      "seconds": 1.947
+    },
+    {
+      "id": "hard-173",
+      "split": "dev",
+      "question": "How did format precision in the prompt compare to multi-hop retrieval in terms of ROUGE-1 score?",
+      "retrieved": [
+        [
+          "paper190",
+          1,
+          null
+        ],
+        [
+          "paper190",
+          10,
+          null
+        ],
+        [
+          "paper190",
+          10,
+          null
+        ],
+        [
+          "paper190",
+          2,
+          null
+        ],
+        [
+          "paper190",
+          12,
+          null
+        ],
+        [
+          "paper374",
+          23,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.25,
+          "average_precision": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.81
+    },
+    {
+      "id": "hard-177",
+      "split": "dev",
+      "question": "What were the public and private scores of the two highest-ranked submissions in the 0.95-public tier?",
+      "retrieved": [
+        [
+          "paper333",
+          1,
+          null
+        ],
+        [
+          "paper333",
+          9,
+          null
+        ],
+        [
+          "paper322",
+          8,
+          null
+        ],
+        [
+          "paper352",
+          5,
+          null
+        ],
+        [
+          "paper352",
+          5,
+          null
+        ],
+        [
+          "paper357",
+          9,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.25,
+          "average_precision": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 1.878
+    },
+    {
+      "id": "hard-180",
+      "split": "dev",
+      "question": "What macro-F1 score did the 'RoBERTa-large enhanced' model achieve on the internal test split for Sub-task 2 (Fallacy Classification)?",
+      "retrieved": [
+        [
+          "paper495",
+          1,
+          null
+        ],
+        [
+          "paper495",
+          6,
+          null
+        ],
+        [
+          "paper495",
+          6,
+          null
+        ],
+        [
+          "paper495",
+          7,
+          null
+        ],
+        [
+          "paper495",
+          5,
+          null
+        ],
+        [
+          "paper495",
+          8,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.874
+    },
+    {
+      "id": "hard-182",
+      "split": "dev",
+      "question": "What character limit was selected for entity pairs, and why?",
+      "retrieved": [
+        [
+          "paper11",
+          1,
+          null
+        ],
+        [
+          "paper11",
+          7,
+          null
+        ],
+        [
+          "paper11",
+          7,
+          null
+        ],
+        [
+          "paper42",
+          9,
+          null
+        ],
+        [
+          "paper343",
+          2,
+          null
+        ],
+        [
+          "paper357",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 1.896
+    },
+    {
+      "id": "hard-185",
+      "split": "dev",
+      "question": "What ICM-Soft score was achieved on Task 2.1 when BLIP descriptions were removed (configuration E4)?",
+      "retrieved": [
+        [
+          "paper157",
+          1,
+          null
+        ],
+        [
+          "paper157",
+          12,
+          null
+        ],
+        [
+          "paper181",
+          9,
+          null
+        ],
+        [
+          "paper169",
+          10,
+          null
+        ],
+        [
+          "paper137",
+          7,
+          null
+        ],
+        [
+          "paper152",
+          45,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.982
+    },
+    {
+      "id": "hard-189",
+      "split": "dev",
+      "question": "How are prediction scores calculated for species lacking labelled training data in the LifeCLEF AI Challenges for Biodiversity Understanding and Ecosystem Management test set?",
+      "retrieved": [
+        [
+          "paper363",
+          1,
+          null
+        ],
+        [
+          "paper363",
+          8,
+          null
+        ],
+        [
+          "paper333",
+          3,
+          null
+        ],
+        [
+          "paper333",
+          3,
+          null
+        ],
+        [
+          "paper363",
+          8,
+          null
+        ],
+        [
+          "paper360",
+          10,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.961
+    },
+    {
+      "id": "hard-192",
+      "split": "dev",
+      "question": "Which three models were initially tested to determine the best performing architecture for the TalentCLEF English development dataset?",
+      "retrieved": [
+        [
+          "paper478",
+          1,
+          null
+        ],
+        [
+          "paper478",
+          5,
+          null
+        ],
+        [
+          "paper486",
+          9,
+          null
+        ],
+        [
+          "paper486",
+          8,
+          null
+        ],
+        [
+          "paper483",
+          3,
+          null
+        ],
+        [
+          "paper486",
+          4,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.916
+    },
+    {
+      "id": "hard-195",
+      "split": "dev",
+      "question": "What types of patient information are typically included in the summaries used for knowledge graph construction?",
+      "retrieved": [
+        [
+          "paper14",
+          1,
+          null
+        ],
+        [
+          "paper14",
+          3,
+          null
+        ],
+        [
+          "paper14",
+          3,
+          null
+        ],
+        [
+          "paper14",
+          10,
+          null
+        ],
+        [
+          "paper14",
+          5,
+          null
+        ],
+        [
+          "paper14",
+          7,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.82
+    },
+    {
+      "id": "hard-198",
+      "split": "dev",
+      "question": "For the T2 subtask within the EXIST challenge, what value of C is used in the soft cross-entropy loss function?",
+      "retrieved": [
+        [
+          "paper156",
+          1,
+          null
+        ],
+        [
+          "paper156",
+          8,
+          null
+        ],
+        [
+          "paper178",
+          5,
+          null
+        ],
+        [
+          "paper176",
+          8,
+          null
+        ],
+        [
+          "paper172",
+          5,
+          null
+        ],
+        [
+          "paper156",
+          10,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.874
+    },
+    {
+      "id": "hard-208",
+      "split": "dev",
+      "question": "How does the listwise variant's performance differ from the pointwise NumCoT model, and what specific characteristic of Equation 5 contributes to this difference?",
+      "retrieved": [
+        [
+          "paper92",
+          1,
+          null
+        ],
+        [
+          "paper92",
+          6,
+          null
+        ],
+        [
+          "paper92",
+          6,
+          null
+        ],
+        [
+          "paper92",
+          4,
+          null
+        ],
+        [
+          "paper57",
+          7,
+          null
+        ],
+        [
+          "paper92",
+          7,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.883
+    },
+    {
+      "id": "hard-209",
+      "split": "dev",
+      "question": "How is the advantage assigned to each token 𝑡 within the 𝑖-th output calculated?",
+      "retrieved": [
+        [
+          "paper511",
+          1,
+          null
+        ],
+        [
+          "paper511",
+          7,
+          null
+        ],
+        [
+          "paper109",
+          6,
+          null
+        ],
+        [
+          "paper502",
+          9,
+          null
+        ],
+        [
+          "paper320",
+          5,
+          null
+        ],
+        [
+          "paper504",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.857
+    },
+    {
+      "id": "hard-210",
+      "split": "dev",
+      "question": "What are the two categories used to classify content creator communicative intent when the sexism prediction is positive?",
+      "retrieved": [
+        [
+          "paper157",
+          1,
+          null
+        ],
+        [
+          "paper157",
+          4,
+          null
+        ],
+        [
+          "paper160",
+          3,
+          null
+        ],
+        [
+          "paper157",
+          4,
+          null
+        ],
+        [
+          "paper157",
+          18,
+          null
+        ],
+        [
+          "paper179",
+          14,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.871
+    },
+    {
+      "id": "hard-213",
+      "split": "dev",
+      "question": "What threshold, applied to items assigned assert, resulted in a mean selective error of 0.030± 0.006 across five folds?",
+      "retrieved": [
+        [
+          "paper177",
+          1,
+          null
+        ],
+        [
+          "paper177",
+          9,
+          null
+        ],
+        [
+          "paper253",
+          3,
+          null
+        ],
+        [
+          "paper177",
+          8,
+          null
+        ],
+        [
+          "paper253",
+          4,
+          null
+        ],
+        [
+          "paper499",
+          4,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.876
+    },
+    {
+      "id": "hard-214",
+      "split": "dev",
+      "question": "What characterizes the transfer from single-plant imagery to 2026 quadrat-based community imagery?",
+      "retrieved": [
+        [
+          "paper341",
+          1,
+          null
+        ],
+        [
+          "paper341",
+          10,
+          null
+        ],
+        [
+          "paper341",
+          1,
+          null
+        ],
+        [
+          "paper341",
+          15,
+          null
+        ],
+        [
+          "paper341",
+          1,
+          null
+        ],
+        [
+          "paper341",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.86
+    },
+    {
+      "id": "hard-219",
+      "split": "dev",
+      "question": "How is token relevance computed in the standard self-attention baseline?",
+      "retrieved": [
+        [
+          "paper255",
+          1,
+          null
+        ],
+        [
+          "paper255",
+          4,
+          null
+        ],
+        [
+          "paper500",
+          14,
+          null
+        ],
+        [
+          "paper133",
+          4,
+          null
+        ],
+        [
+          "paper29",
+          10,
+          null
+        ],
+        [
+          "paper133",
+          4,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.25,
+          "average_precision": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 1.758
+    },
+    {
+      "id": "hard-230",
+      "split": "dev",
+      "question": "What theoretical framework, initially proposed by Toulmin, is used to decompose arguments into components like claim, data, and warrant?",
+      "retrieved": [
+        [
+          "paper503",
+          1,
+          null
+        ],
+        [
+          "paper503",
+          3,
+          null
+        ],
+        [
+          "paper506",
+          3,
+          null
+        ],
+        [
+          "paper499",
+          2,
+          null
+        ],
+        [
+          "paper492",
+          3,
+          null
+        ],
+        [
+          "paper306",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.25,
+          "average_precision": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 1.899
+    },
+    {
+      "id": "hard-231",
+      "split": "dev",
+      "question": "How did the approach leverage parameter-efficient fine-tuning to develop symptom classifiers within the eRisk: Early Risk Prediction on the Internet setting?",
+      "retrieved": [
+        [
+          "paper131",
+          1,
+          null
+        ],
+        [
+          "paper131",
+          6,
+          null
+        ],
+        [
+          "paper131",
+          2,
+          null
+        ],
+        [
+          "paper131",
+          10,
+          null
+        ],
+        [
+          "paper111",
+          21,
+          null
+        ],
+        [
+          "paper112",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.16666666666666666,
+          "average_precision": 0.16666666666666666,
+          "ndcg": 0.3562071871080222
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.16666666666666666,
+      "seconds": 1.871
+    },
+    {
+      "id": "hard-232",
+      "split": "dev",
+      "question": "What quantization method and data type were used when fine-tuning the model backbones?",
+      "retrieved": [
+        [
+          "paper255",
+          1,
+          null
+        ],
+        [
+          "paper255",
+          3,
+          null
+        ],
+        [
+          "paper431",
+          6,
+          null
+        ],
+        [
+          "paper431",
+          7,
+          null
+        ],
+        [
+          "paper28",
+          5,
+          null
+        ],
+        [
+          "paper396",
+          5,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.2,
+          "average_precision": 0.2,
+          "ndcg": 0.38685280723454163
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.2,
+      "seconds": 1.835
+    },
+    {
+      "id": "hard-233",
+      "split": "dev",
+      "question": "What normalization technique was applied to the dense and BM25 score vectors, and why was it selected?",
+      "retrieved": [
+        [
+          "paper18",
+          1,
+          null
+        ],
+        [
+          "paper18",
+          19,
+          null
+        ],
+        [
+          "paper483",
+          4,
+          null
+        ],
+        [
+          "paper36",
+          6,
+          null
+        ],
+        [
+          "paper88",
+          4,
+          null
+        ],
+        [
+          "paper37",
+          5,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 1.864
+    },
+    {
+      "id": "hard-235",
+      "split": "dev",
+      "question": "How many labeled examples were included in the EXAMS-V development split used for model selection in the ImageCLEF-MR 2026 Visual MCQ subtask?",
+      "retrieved": [
+        [
+          "paper252",
+          1,
+          null
+        ],
+        [
+          "paper252",
+          3,
+          null
+        ],
+        [
+          "paper246",
+          3,
+          null
+        ],
+        [
+          "paper270",
+          4,
+          null
+        ],
+        [
+          "paper246",
+          3,
+          null
+        ],
+        [
+          "paper272",
+          5,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.899
+    },
+    {
+      "id": "hard-236",
+      "split": "dev",
+      "question": "Regarding the LifeCLEF task, which specific branch of the model was subjected to ablation analysis, and why were scores for other branches unavailable?",
+      "retrieved": [
+        [
+          "paper331",
+          1,
+          null
+        ],
+        [
+          "paper331",
+          8,
+          null
+        ],
+        [
+          "paper356",
+          7,
+          null
+        ],
+        [
+          "paper331",
+          7,
+          null
+        ],
+        [
+          "paper331",
+          5,
+          null
+        ],
+        [
+          "paper333",
+          8,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 1.922
+    },
+    {
+      "id": "hard-237",
+      "split": "dev",
+      "question": "How was the final trained model assessed after local validation?",
+      "retrieved": [
+        [
+          "paper289",
+          1,
+          null
+        ],
+        [
+          "paper289",
+          5,
+          null
+        ],
+        [
+          "paper424",
+          6,
+          null
+        ],
+        [
+          "paper108",
+          5,
+          null
+        ],
+        [
+          "paper341",
+          6,
+          null
+        ],
+        [
+          "paper99",
+          8,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.886
+    },
+    {
+      "id": "hard-239",
+      "split": "dev",
+      "question": "For the Touché task, which model was selected as the final submitted system across all three subtasks?",
+      "retrieved": [
+        [
+          "paper506",
+          1,
+          null
+        ],
+        [
+          "paper506",
+          6,
+          null
+        ],
+        [
+          "paper506",
+          5,
+          null
+        ],
+        [
+          "paper506",
+          3,
+          null
+        ],
+        [
+          "paper492",
+          8,
+          null
+        ],
+        [
+          "paper497",
+          7,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.867
+    },
+    {
+      "id": "hard-240",
+      "split": "dev",
+      "question": "What is the formula used to calculate the latency-weighted F-score, and what parameter value is used in the penalty function?",
+      "retrieved": [
+        [
+          "paper111",
+          1,
+          null
+        ],
+        [
+          "paper111",
+          12,
+          null
+        ],
+        [
+          "paper145",
+          7,
+          null
+        ],
+        [
+          "paper136",
+          2,
+          null
+        ],
+        [
+          "paper478",
+          7,
+          null
+        ],
+        [
+          "paper478",
+          6,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.884
+    },
+    {
+      "id": "hard-242",
+      "split": "dev",
+      "question": "What metric was used to report results for the two retrieval tracks in the CheckThat! task?",
+      "retrieved": [
+        [
+          "paper70",
+          1,
+          null
+        ],
+        [
+          "paper70",
+          13,
+          null
+        ],
+        [
+          "paper93",
+          6,
+          null
+        ],
+        [
+          "paper77",
+          2,
+          null
+        ],
+        [
+          "paper27",
+          6,
+          null
+        ],
+        [
+          "paper75",
+          10,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 1.844
+    },
+    {
+      "id": "hard-243",
+      "split": "dev",
+      "question": "For what purpose was a 10-day price history incorporated into the prompt within the FinMMEval task?",
+      "retrieved": [
+        [
+          "paper201",
+          1,
+          null
+        ],
+        [
+          "paper201",
+          6,
+          null
+        ],
+        [
+          "paper201",
+          6,
+          null
+        ],
+        [
+          "paper203",
+          11,
+          null
+        ],
+        [
+          "paper211",
+          3,
+          null
+        ],
+        [
+          "paper201",
+          11,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.883
+    },
+    {
+      "id": "hard-245",
+      "split": "dev",
+      "question": "How many labeled 5-second intervals, representing how many species, were included in the annotated soundscape files for the LifeCLEF validation soundscape?",
+      "retrieved": [
+        [
+          "paper317",
+          1,
+          null
+        ],
+        [
+          "paper317",
+          4,
+          null
+        ],
+        [
+          "paper353",
+          2,
+          null
+        ],
+        [
+          "paper340",
+          7,
+          null
+        ],
+        [
+          "paper340",
+          7,
+          null
+        ],
+        [
+          "paper349",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.939
+    },
+    {
+      "id": "hard-246",
+      "split": "dev",
+      "question": "For the LoRA adapters trained on attention projection matrices, what rank was used?",
+      "retrieved": [
+        [
+          "paper403",
+          1,
+          null
+        ],
+        [
+          "paper403",
+          3,
+          null
+        ],
+        [
+          "paper396",
+          5,
+          null
+        ],
+        [
+          "paper38",
+          3,
+          null
+        ],
+        [
+          "paper259",
+          2,
+          null
+        ],
+        [
+          "paper228",
+          5,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 1.919
+    },
+    {
+      "id": "hard-248",
+      "split": "dev",
+      "question": "In Touché Subtask-2, how many estimators were used in the Bagging ensemble, and what classifier served as the base learner?",
+      "retrieved": [
+        [
+          "paper290",
+          1,
+          null
+        ],
+        [
+          "paper290",
+          16,
+          null
+        ],
+        [
+          "paper288",
+          8,
+          null
+        ],
+        [
+          "paper507",
+          6,
+          null
+        ],
+        [
+          "paper296",
+          9,
+          null
+        ],
+        [
+          "paper507",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.25,
+          "average_precision": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 1.808
+    },
+    {
+      "id": "hard-249",
+      "split": "dev",
+      "question": "What two strategies were employed in the conversational agent's 'run2' within the eRisk task's patient persona subtask?",
+      "retrieved": [
+        [
+          "paper144",
+          1,
+          null
+        ],
+        [
+          "paper144",
+          4,
+          null
+        ],
+        [
+          "paper151",
+          7,
+          null
+        ],
+        [
+          "paper144",
+          5,
+          null
+        ],
+        [
+          "paper147",
+          4,
+          null
+        ],
+        [
+          "paper142",
+          11,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.829
+    },
+    {
+      "id": "hard-251",
+      "split": "dev",
+      "question": "By how much did Kimi-K2.6 increase the average MRR@5 score in the CheckThat! task?",
+      "retrieved": [
+        [
+          "paper81",
+          1,
+          null
+        ],
+        [
+          "paper81",
+          7,
+          null
+        ],
+        [
+          "paper81",
+          6,
+          null
+        ],
+        [
+          "paper81",
+          8,
+          null
+        ],
+        [
+          "paper81",
+          8,
+          null
+        ],
+        [
+          "paper51",
+          4,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.819
+    },
+    {
+      "id": "hard-253",
+      "split": "dev",
+      "question": "How many exemplars are included in the knowledge base?",
+      "retrieved": [
+        [
+          "paper40",
+          1,
+          null
+        ],
+        [
+          "paper40",
+          5,
+          null
+        ],
+        [
+          "paper188",
+          5,
+          null
+        ],
+        [
+          "paper70",
+          4,
+          null
+        ],
+        [
+          "paper188",
+          4,
+          null
+        ],
+        [
+          "paper97",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.2,
+          "average_precision": 0.2,
+          "ndcg": 0.38685280723454163
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.829
+    },
+    {
+      "id": "hard-255",
+      "split": "dev",
+      "question": "According to public leaderboard feedback during the LifeCLEF competition’s active phase, which aggregation method yielded superior performance?",
+      "retrieved": [
+        [
+          "paper354",
+          1,
+          null
+        ],
+        [
+          "paper354",
+          9,
+          null
+        ],
+        [
+          "paper354",
+          9,
+          null
+        ],
+        [
+          "paper333",
+          9,
+          null
+        ],
+        [
+          "paper332",
+          9,
+          null
+        ],
+        [
+          "paper354",
+          11,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.923
+    },
+    {
+      "id": "hard-256",
+      "split": "dev",
+      "question": "What two levels of granularity are used to assess performance in the SimpleText task?",
+      "retrieved": [
+        [
+          "paper447",
+          1,
+          null
+        ],
+        [
+          "paper447",
+          4,
+          null
+        ],
+        [
+          "paper438",
+          5,
+          null
+        ],
+        [
+          "paper451",
+          4,
+          null
+        ],
+        [
+          "paper471",
+          1,
+          null
+        ],
+        [
+          "paper450",
+          17,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.939
+    },
+    {
+      "id": "hard-257",
+      "split": "dev",
+      "question": "How many runs were submitted to sub-task 2 within the Touché: Argumentation Systems track in 2026?",
+      "retrieved": [
+        [
+          "paper492",
+          1,
+          null
+        ],
+        [
+          "paper492",
+          8,
+          null
+        ],
+        [
+          "paper492",
+          2,
+          null
+        ],
+        [
+          "paper492",
+          4,
+          null
+        ],
+        [
+          "paper492",
+          15,
+          null
+        ],
+        [
+          "paper492",
+          13,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.25,
+          "average_precision": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.886
+    },
+    {
+      "id": "hard-259",
+      "split": "dev",
+      "question": "For single-run results, what seed was used to generate the reported numbers?",
+      "retrieved": [
+        [
+          "paper369",
+          1,
+          null
+        ],
+        [
+          "paper369",
+          4,
+          null
+        ],
+        [
+          "paper502",
+          13,
+          null
+        ],
+        [
+          "paper330",
+          9,
+          null
+        ],
+        [
+          "paper501",
+          6,
+          null
+        ],
+        [
+          "paper369",
+          1,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 1.789
+    },
+    {
+      "id": "hard-264",
+      "split": "dev",
+      "question": "How are sentences processed to achieve simplification?",
+      "retrieved": [
+        [
+          "paper470",
+          1,
+          null
+        ],
+        [
+          "paper470",
+          9,
+          null
+        ],
+        [
+          "paper457",
+          4,
+          null
+        ],
+        [
+          "paper470",
+          3,
+          null
+        ],
+        [
+          "paper451",
+          8,
+          null
+        ],
+        [
+          "paper460",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.803
+    },
+    {
+      "id": "hard-267",
+      "split": "dev",
+      "question": "What backbone model architecture and adaptation technique were employed for each verifier?",
+      "retrieved": [
+        [
+          "paper289",
+          1,
+          null
+        ],
+        [
+          "paper289",
+          4,
+          null
+        ],
+        [
+          "paper268",
+          15,
+          null
+        ],
+        [
+          "paper57",
+          4,
+          null
+        ],
+        [
+          "paper268",
+          7,
+          null
+        ],
+        [
+          "paper92",
+          6,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.25,
+          "average_precision": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 1.824
+    },
+    {
+      "id": "hard-269",
+      "split": "dev",
+      "question": "What was the highest F1 score achieved by a system on the WHO Grade subtask within the ImageCLEF Medical challenge?",
+      "retrieved": [
+        [
+          "paper232",
+          1,
+          null
+        ],
+        [
+          "paper232",
+          7,
+          null
+        ],
+        [
+          "paper232",
+          6,
+          null
+        ],
+        [
+          "paper232",
+          9,
+          null
+        ],
+        [
+          "paper232",
+          6,
+          null
+        ],
+        [
+          "paper229",
+          8,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 2.487
+    },
+    {
+      "id": "hard-270",
+      "split": "dev",
+      "question": "What was the approximate median document length, in characters, for the LifeCLEF corpus used in this task?",
+      "retrieved": [
+        [
+          "paper357",
+          1,
+          null
+        ],
+        [
+          "paper357",
+          2,
+          null
+        ],
+        [
+          "paper346",
+          7,
+          null
+        ],
+        [
+          "paper308",
+          3,
+          null
+        ],
+        [
+          "paper346",
+          6,
+          null
+        ],
+        [
+          "paper390",
+          4,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 2.165
+    },
+    {
+      "id": "hard-271",
+      "split": "dev",
+      "question": "What approximate range of bias (δ) is considered to balance watermark strength and fluency?",
+      "retrieved": [
+        [
+          "paper405",
+          1,
+          null
+        ],
+        [
+          "paper405",
+          3,
+          null
+        ],
+        [
+          "paper405",
+          4,
+          null
+        ],
+        [
+          "paper387",
+          3,
+          null
+        ],
+        [
+          "paper405",
+          1,
+          null
+        ],
+        [
+          "paper423",
+          9,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.889
+    },
+    {
+      "id": "hard-273",
+      "split": "dev",
+      "question": "What psychological conditions have been addressed by standard datasets provided through the eRisk shared task?",
+      "retrieved": [
+        [
+          "paper145",
+          1,
+          null
+        ],
+        [
+          "paper145",
+          1,
+          null
+        ],
+        [
+          "paper111",
+          1,
+          null
+        ],
+        [
+          "paper127",
+          2,
+          null
+        ],
+        [
+          "paper111",
+          1,
+          null
+        ],
+        [
+          "paper128",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 1.926
+    },
+    {
+      "id": "hard-283",
+      "split": "dev",
+      "question": "What architectural components comprise the auxiliary head used for predicting the aggregated physiological feature vector?",
+      "retrieved": [
+        [
+          "paper172",
+          1,
+          null
+        ],
+        [
+          "paper172",
+          3,
+          null
+        ],
+        [
+          "paper169",
+          8,
+          null
+        ],
+        [
+          "paper239",
+          6,
+          null
+        ],
+        [
+          "paper166",
+          6,
+          null
+        ],
+        [
+          "paper238",
+          5,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.812
+    },
+    {
+      "id": "hard-285",
+      "split": "dev",
+      "question": "Beyond batch-level adaptation, what type of learning procedure is suggested for future biodiversity monitoring systems?",
+      "retrieved": [
+        [
+          "paper328",
+          1,
+          null
+        ],
+        [
+          "paper328",
+          10,
+          null
+        ],
+        [
+          "paper328",
+          10,
+          null
+        ],
+        [
+          "paper360",
+          1,
+          null
+        ],
+        [
+          "paper320",
+          11,
+          null
+        ],
+        [
+          "paper328",
+          4,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.825
+    },
+    {
+      "id": "hard-290",
+      "split": "dev",
+      "question": "For which asset did the notimesfm and nomemory configurations achieve superior performance compared to the full model?",
+      "retrieved": [
+        [
+          "paper384",
+          1,
+          null
+        ],
+        [
+          "paper384",
+          12,
+          null
+        ],
+        [
+          "paper384",
+          12,
+          null
+        ],
+        [
+          "paper206",
+          7,
+          null
+        ],
+        [
+          "paper443",
+          12,
+          null
+        ],
+        [
+          "paper206",
+          7,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 1.815
+    },
+    {
+      "id": "hard-292",
+      "split": "dev",
+      "question": "Within the LifeCLEF biodiversity understanding task, what types of artifacts are suggested for inclusion when defining negative classes?",
+      "retrieved": [
+        [
+          "paper358",
+          1,
+          null
+        ],
+        [
+          "paper358",
+          29,
+          null
+        ],
+        [
+          "paper367",
+          5,
+          null
+        ],
+        [
+          "paper325",
+          11,
+          null
+        ],
+        [
+          "paper330",
+          13,
+          null
+        ],
+        [
+          "paper326",
+          21,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 1.865
+    },
+    {
+      "id": "hard-294",
+      "split": "dev",
+      "question": "For the SimpleText: Simplify Scientific Text shared task, why was SciBERT selected as one of the four BERT models?",
+      "retrieved": [
+        [
+          "paper466",
+          1,
+          null
+        ],
+        [
+          "paper466",
+          2,
+          null
+        ],
+        [
+          "paper450",
+          16,
+          null
+        ],
+        [
+          "paper456",
+          3,
+          null
+        ],
+        [
+          "paper466",
+          3,
+          null
+        ],
+        [
+          "paper456",
+          5,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.25,
+          "average_precision": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 1.911
+    },
+    {
+      "id": "hard-296",
+      "split": "dev",
+      "question": "For the English-oriented system, what dataset was used for initial training prior to fine-tuning on the English subset?",
+      "retrieved": [
+        [
+          "paper11",
+          1,
+          null
+        ],
+        [
+          "paper11",
+          3,
+          null
+        ],
+        [
+          "paper3",
+          5,
+          null
+        ],
+        [
+          "paper11",
+          3,
+          null
+        ],
+        [
+          "paper51",
+          4,
+          null
+        ],
+        [
+          "paper46",
+          5,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.881
+    },
+    {
+      "id": "hard-298",
+      "split": "dev",
+      "question": "For encoding textual sequences within memes in the EXIST task, what specific BERT-based model was fine-tuned and for what related tasks?",
+      "retrieved": [
+        [
+          "paper182",
+          1,
+          null
+        ],
+        [
+          "paper182",
+          3,
+          null
+        ],
+        [
+          "paper164",
+          6,
+          null
+        ],
+        [
+          "paper163",
+          4,
+          null
+        ],
+        [
+          "paper182",
+          3,
+          null
+        ],
+        [
+          "paper182",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 1.903
+    },
+    {
+      "id": "hard-300",
+      "split": "dev",
+      "question": "How are captions preprocessed before calculating text-based relevance metrics within the ImageCLEF multimodal challenges?",
+      "retrieved": [
+        [
+          "paper283",
+          1,
+          null
+        ],
+        [
+          "paper283",
+          3,
+          null
+        ],
+        [
+          "paper283",
+          2,
+          null
+        ],
+        [
+          "paper283",
+          2,
+          null
+        ],
+        [
+          "paper229",
+          7,
+          null
+        ],
+        [
+          "paper278",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.2,
+          "average_precision": 0.2,
+          "ndcg": 0.38685280723454163
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.16666666666666666,
+      "seconds": 1.802
+    },
+    {
+      "id": "hard-301",
+      "split": "dev",
+      "question": "What type of dataset would be used to train AI models for multi-species quadrat image classification?",
+      "retrieved": [
+        [
+          "paper320",
+          1,
+          null
+        ],
+        [
+          "paper320",
+          2,
+          null
+        ],
+        [
+          "paper320",
+          3,
+          null
+        ],
+        [
+          "paper320",
+          5,
+          null
+        ],
+        [
+          "paper320",
+          2,
+          null
+        ],
+        [
+          "paper360",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.816
+    },
+    {
+      "id": "hard-304",
+      "split": "dev",
+      "question": "Which specific BERT model did the top-performing teams in the eRisk 2025 Task 2 utilize?",
+      "retrieved": [
+        [
+          "paper114",
+          1,
+          null
+        ],
+        [
+          "paper114",
+          2,
+          null
+        ],
+        [
+          "paper112",
+          2,
+          null
+        ],
+        [
+          "paper114",
+          6,
+          null
+        ],
+        [
+          "paper34",
+          6,
+          null
+        ],
+        [
+          "paper132",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.856
+    },
+    {
+      "id": "hard-306",
+      "split": "dev",
+      "question": "How many official submissions were selected for analysis per subtask within the EXIST competition?",
+      "retrieved": [
+        [
+          "paper181",
+          1,
+          null
+        ],
+        [
+          "paper181",
+          6,
+          null
+        ],
+        [
+          "paper157",
+          14,
+          null
+        ],
+        [
+          "paper181",
+          4,
+          null
+        ],
+        [
+          "paper173",
+          7,
+          null
+        ],
+        [
+          "paper176",
+          9,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.16666666666666666,
+          "average_precision": 0.16666666666666666,
+          "ndcg": 0.3562071871080222
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.16666666666666666,
+      "seconds": 1.824
+    },
+    {
+      "id": "hard-307",
+      "split": "dev",
+      "question": "How should large currency figures be formatted when presenting evidence?",
+      "retrieved": [
+        [
+          "paper187",
+          1,
+          null
+        ],
+        [
+          "paper187",
+          4,
+          null
+        ],
+        [
+          "paper190",
+          13,
+          null
+        ],
+        [
+          "paper190",
+          14,
+          null
+        ],
+        [
+          "paper210",
+          6,
+          null
+        ],
+        [
+          "paper208",
+          6,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.83
+    },
+    {
+      "id": "hard-310",
+      "split": "dev",
+      "question": "What percentage of test set examples for PAN Digital Text Forensics Subtask 1 originate from generator identifiers absent in the training and validation sets?",
+      "retrieved": [
+        [
+          "paper390",
+          1,
+          null
+        ],
+        [
+          "paper390",
+          4,
+          null
+        ],
+        [
+          "paper390",
+          9,
+          null
+        ],
+        [
+          "paper390",
+          3,
+          null
+        ],
+        [
+          "paper390",
+          3,
+          null
+        ],
+        [
+          "paper417",
+          5,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 2.331
+    },
+    {
+      "id": "hard-316",
+      "split": "dev",
+      "question": "Why was a multi-agent architecture not used for the Decision-Making stage within the FinMMEval task?",
+      "retrieved": [
+        [
+          "paper191",
+          1,
+          null
+        ],
+        [
+          "paper191",
+          4,
+          null
+        ],
+        [
+          "paper200",
+          17,
+          null
+        ],
+        [
+          "paper200",
+          2,
+          null
+        ],
+        [
+          "paper200",
+          14,
+          null
+        ],
+        [
+          "paper200",
+          4,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 1.948
+    },
+    {
+      "id": "hard-317",
+      "split": "dev",
+      "question": "Within the ImageCLEF multimodal dataset, what fields contain natural language utterances, pictogram labels, and pictogram identifiers, respectively?",
+      "retrieved": [
+        [
+          "paper281",
+          1,
+          null
+        ],
+        [
+          "paper281",
+          3,
+          null
+        ],
+        [
+          "paper258",
+          3,
+          null
+        ],
+        [
+          "paper274",
+          3,
+          null
+        ],
+        [
+          "paper258",
+          4,
+          null
+        ],
+        [
+          "paper244",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 1.829
+    },
+    {
+      "id": "hard-318",
+      "split": "dev",
+      "question": "What is the weighting assigned to the ProtoSSM rank when creating the base rank-blend prediction?",
+      "retrieved": [
+        [
+          "paper335",
+          1,
+          null
+        ],
+        [
+          "paper335",
+          8,
+          null
+        ],
+        [
+          "paper335",
+          4,
+          null
+        ],
+        [
+          "paper359",
+          12,
+          null
+        ],
+        [
+          "paper359",
+          12,
+          null
+        ],
+        [
+          "paper323",
+          11,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 1.835
+    },
+    {
+      "id": "hard-319",
+      "split": "dev",
+      "question": "Which Sentence Transformers model was selected for the baseline and why?",
+      "retrieved": [
+        [
+          "paper281",
+          1,
+          null
+        ],
+        [
+          "paper281",
+          6,
+          null
+        ],
+        [
+          "paper85",
+          6,
+          null
+        ],
+        [
+          "paper468",
+          5,
+          null
+        ],
+        [
+          "paper98",
+          12,
+          null
+        ],
+        [
+          "paper451",
+          10,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 1.815
+    },
+    {
+      "id": "hard-320",
+      "split": "dev",
+      "question": "What was the SARI score achieved on the SimpleText Task 1.1 sentence-level validation?",
+      "retrieved": [
+        [
+          "paper450",
+          1,
+          null
+        ],
+        [
+          "paper450",
+          10,
+          null
+        ],
+        [
+          "paper465",
+          7,
+          null
+        ],
+        [
+          "paper460",
+          3,
+          null
+        ],
+        [
+          "paper444",
+          9,
+          null
+        ],
+        [
+          "paper461",
+          7,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": false,
+      "paper_rr": 0.0,
+      "seconds": 2.186
+    }
+  ]
+}

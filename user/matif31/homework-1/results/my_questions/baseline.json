@@ -1,0 +1,961 @@
+{
+  "run": "baseline",
+  "index_dir": "homework_1/clef-rag/index/baseline",
+  "manifest": {
+    "chunks": 21046,
+    "variant": null,
+    "chunk_bytes": 1400,
+    "overlap_bytes": 250,
+    "embedding_digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+    "created_at": "2026-12-08T03:48:13.407639+00:00"
+  },
+  "summary": {
+    "questions": 14,
+    "scored": 14,
+    "errors": 0,
+    "paper_hit@6": 1.0,
+    "paper_mrr@6": 0.8035714285714286,
+    "mean_seconds": 2.6605714285714286,
+    "precision@1": 0.0,
+    "recall@1": 0.0,
+    "hit@1": 0.0,
+    "reciprocal_rank@1": 0.0,
+    "ndcg@1": 0.0,
+    "precision@3": 0.21428571428571427,
+    "recall@3": 0.6428571428571429,
+    "hit@3": 0.6428571428571429,
+    "reciprocal_rank@3": 0.2976190476190476,
+    "ndcg@3": 0.38689344821430016,
+    "precision@6": 0.13095238095238096,
+    "recall@6": 0.7857142857142857,
+    "hit@6": 0.7857142857142857,
+    "reciprocal_rank@6": 0.3273809523809524,
+    "ndcg@6": 0.44309943001297275
+  },
+  "results": [
+    {
+      "id": "mine-01",
+      "split": null,
+      "question": "In the ImageCLEF CT slice generation privacy subtask, how many exact duplicate slices were removed from the 10,000 provided lung CT slices, and how was the remaining data split?",
+      "retrieved": [
+        [
+          "paper284",
+          1,
+          null
+        ],
+        [
+          "paper284",
+          3,
+          null
+        ],
+        [
+          "paper230",
+          4,
+          null
+        ],
+        [
+          "paper287",
+          3,
+          null
+        ],
+        [
+          "paper287",
+          10,
+          null
+        ],
+        [
+          "paper230",
+          4,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 2.987
+    },
+    {
+      "id": "mine-02",
+      "split": null,
+      "question": "Why did the DS@GT ARC team add a field-of-view (FOV) mask when evaluating generated CT slices?",
+      "retrieved": [
+        [
+          "paper284",
+          1,
+          null
+        ],
+        [
+          "paper284",
+          3,
+          null
+        ],
+        [
+          "paper284",
+          3,
+          null
+        ],
+        [
+          "paper284",
+          7,
+          null
+        ],
+        [
+          "paper284",
+          4,
+          null
+        ],
+        [
+          "paper284",
+          9,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 2.28
+    },
+    {
+      "id": "mine-03",
+      "split": null,
+      "question": "How many runs and teams took part in the 2026 LongEval scientific retrieval task, and how many of those teams also submitted a notebook paper?",
+      "retrieved": [
+        [
+          "paper374",
+          1,
+          null
+        ],
+        [
+          "paper374",
+          4,
+          null
+        ],
+        [
+          "paper374",
+          1,
+          null
+        ],
+        [
+          "paper374",
+          4,
+          null
+        ],
+        [
+          "paper374",
+          22,
+          null
+        ],
+        [
+          "paper374",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 2.25
+    },
+    {
+      "id": "mine-04",
+      "split": null,
+      "question": "Which retrieval paradigm and which software library were most common among LongEval 2026 runs according to the collected ir_metadata?",
+      "retrieved": [
+        [
+          "paper374",
+          1,
+          null
+        ],
+        [
+          "paper374",
+          4,
+          null
+        ],
+        [
+          "paper376",
+          3,
+          null
+        ],
+        [
+          "paper374",
+          1,
+          null
+        ],
+        [
+          "paper374",
+          22,
+          null
+        ],
+        [
+          "paper374",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 2.315
+    },
+    {
+      "id": "mine-05",
+      "split": null,
+      "question": "Why did the JOKER pun translation task stop relying on BLEU and BERTScore for English-to-French wordplay translation, and what evaluation did it use instead?",
+      "retrieved": [
+        [
+          "paper312",
+          1,
+          null
+        ],
+        [
+          "paper312",
+          5,
+          null
+        ],
+        [
+          "paper303",
+          5,
+          null
+        ],
+        [
+          "paper303",
+          2,
+          null
+        ],
+        [
+          "paper312",
+          3,
+          null
+        ],
+        [
+          "paper307",
+          18,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 3.064
+    },
+    {
+      "id": "mine-06",
+      "split": null,
+      "question": "How did a BirdCLEF+ 2026 participant make the PerchV2 model fit within the 90-minute CPU inference limit?",
+      "retrieved": [
+        [
+          "paper359",
+          1,
+          null
+        ],
+        [
+          "paper359",
+          13,
+          null
+        ],
+        [
+          "paper321",
+          3,
+          null
+        ],
+        [
+          "paper334",
+          9,
+          null
+        ],
+        [
+          "paper321",
+          2,
+          null
+        ],
+        [
+          "paper323",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 2.419
+    },
+    {
+      "id": "mine-07",
+      "split": null,
+      "question": "In QuantumCLEF 2026, why did a team decompose instance selection into small cluster-local QUBO problems instead of one global QUBO on the quantum annealer?",
+      "retrieved": [
+        [
+          "paper439",
+          1,
+          null
+        ],
+        [
+          "paper439",
+          3,
+          null
+        ],
+        [
+          "paper436",
+          13,
+          null
+        ],
+        [
+          "paper436",
+          13,
+          null
+        ],
+        [
+          "paper437",
+          1,
+          null
+        ],
+        [
+          "paper440",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 2.376
+    },
+    {
+      "id": "mine-08",
+      "split": null,
+      "question": "What is NumCoT in the CheckThat! numerical claim verification work, and does it use an LLM to generate its reasoning?",
+      "retrieved": [
+        [
+          "paper92",
+          1,
+          null
+        ],
+        [
+          "paper92",
+          6,
+          null
+        ],
+        [
+          "paper92",
+          7,
+          null
+        ],
+        [
+          "paper92",
+          6,
+          null
+        ],
+        [
+          "paper92",
+          2,
+          null
+        ],
+        [
+          "paper64",
+          12,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 3.029
+    },
+    {
+      "id": "mine-09",
+      "split": null,
+      "question": "In an eRisk 2026 multi-agent depression screening system, how was a single Llama-3-8B model made to play the patient, doctor and analyst roles on one 12 GB GPU?",
+      "retrieved": [
+        [
+          "paper117",
+          1,
+          null
+        ],
+        [
+          "paper117",
+          1,
+          null
+        ],
+        [
+          "paper117",
+          4,
+          null
+        ],
+        [
+          "paper117",
+          3,
+          null
+        ],
+        [
+          "paper117",
+          4,
+          null
+        ],
+        [
+          "paper117",
+          2,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 2.731
+    },
+    {
+      "id": "mine-10",
+      "split": null,
+      "question": "In HIPE person-place relation extraction, how much of the teacher's performance did distilling a Gemma 4 26B teacher into a Gemma 4 E2B student recover?",
+      "retrieved": [
+        [
+          "paper213",
+          1,
+          null
+        ],
+        [
+          "paper213",
+          9,
+          null
+        ],
+        [
+          "paper213",
+          9,
+          null
+        ],
+        [
+          "paper213",
+          8,
+          null
+        ],
+        [
+          "paper213",
+          6,
+          null
+        ],
+        [
+          "paper213",
+          10,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 2.66
+    },
+    {
+      "id": "mine-11",
+      "split": null,
+      "question": "In TalentCLEF 2026 Task B, how does the evaluation distinguish core skills from contextual skills?",
+      "retrieved": [
+        [
+          "paper475",
+          1,
+          null
+        ],
+        [
+          "paper475",
+          3,
+          null
+        ],
+        [
+          "paper475",
+          25,
+          null
+        ],
+        [
+          "paper475",
+          5,
+          null
+        ],
+        [
+          "paper475",
+          25,
+          null
+        ],
+        [
+          "paper475",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 2.501
+    },
+    {
+      "id": "mine-12",
+      "split": null,
+      "question": "What does the resembles_fallacy field mean for non-fallacious entries in the Touché fallacy detection data?",
+      "retrieved": [
+        [
+          "paper507",
+          1,
+          null
+        ],
+        [
+          "paper507",
+          4,
+          null
+        ],
+        [
+          "paper493",
+          3,
+          null
+        ],
+        [
+          "paper501",
+          3,
+          null
+        ],
+        [
+          "paper507",
+          3,
+          null
+        ],
+        [
+          "paper503",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.3333333333333333,
+      "seconds": 3.191
+    },
+    {
+      "id": "mine-13",
+      "split": null,
+      "question": "What physiological sensor data does EXIST 2026 provide for memes, and how many features does each signal have per subject?",
+      "retrieved": [
+        [
+          "paper156",
+          1,
+          null
+        ],
+        [
+          "paper156",
+          3,
+          null
+        ],
+        [
+          "paper156",
+          5,
+          null
+        ],
+        [
+          "paper155",
+          3,
+          null
+        ],
+        [
+          "paper163",
+          6,
+          null
+        ],
+        [
+          "paper152",
+          8,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.25,
+          "average_precision": 0.25,
+          "ndcg": 0.43067655807339306
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 0.25,
+      "seconds": 2.72
+    },
+    {
+      "id": "mine-14",
+      "split": null,
+      "question": "How did a PAN 2026 AI-generated text detector use the genre of a text, given that the test set has no genre field?",
+      "retrieved": [
+        [
+          "paper393",
+          1,
+          null
+        ],
+        [
+          "paper393",
+          2,
+          null
+        ],
+        [
+          "paper395",
+          2,
+          null
+        ],
+        [
+          "paper427",
+          8,
+          null
+        ],
+        [
+          "paper393",
+          5,
+          null
+        ],
+        [
+          "paper393",
+          3,
+          null
+        ]
+      ],
+      "metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.16666666666666666,
+          "average_precision": 0.16666666666666666,
+          "ndcg": 0.3562071871080222
+        }
+      },
+      "paper_hit": true,
+      "paper_rr": 1.0,
+      "seconds": 2.725
+    }
+  ]
+}

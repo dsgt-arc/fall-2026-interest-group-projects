@@ -1,0 +1,100 @@
+[
+  {
+    "id": "mine-01",
+    "category": "paper",
+    "question": "In the ImageCLEF CT slice generation privacy subtask, how many exact duplicate slices were removed from the 10,000 provided lung CT slices, and how was the remaining data split?",
+    "expected_answer": "69 exact binary duplicates were removed, leaving 9,931 unique slices, split 80/20 into 7,945 training and 1,986 holdout images.",
+    "gold_sources": [{"paper": "paper284", "pages": [3]}]
+  },
+  {
+    "id": "mine-02",
+    "category": "paper",
+    "question": "Why did the DS@GT ARC team add a field-of-view (FOV) mask when evaluating generated CT slices?",
+    "expected_answer": "Earlier versions of their RAM encoder rejected 100% of generated samples as off-manifold; they suspected oversensitivity and that the informative content lies in a circular FOV, so they masked outside-FOV pixels (near-zero in at least 90% of real slices).",
+    "gold_sources": [{"paper": "paper284", "pages": [3]}]
+  },
+  {
+    "id": "mine-03",
+    "category": "paper",
+    "question": "How many runs and teams took part in the 2026 LongEval scientific retrieval task, and how many of those teams also submitted a notebook paper?",
+    "expected_answer": "20 runs from eight teams; five of the eight teams submitted a notebook paper (compared to two in 2025).",
+    "gold_sources": [{"paper": "paper374", "pages": [4]}]
+  },
+  {
+    "id": "mine-04",
+    "category": "paper",
+    "question": "Which retrieval paradigm and which software library were most common among LongEval 2026 runs according to the collected ir_metadata?",
+    "expected_answer": "All 20 runs used lexical retrieval (only 3 used deep/dense neural models); python-terrier was the most popular library, used by 8 teams.",
+    "gold_sources": [{"paper": "paper374", "pages": [4]}]
+  },
+  {
+    "id": "mine-05",
+    "category": "paper",
+    "question": "Why did the JOKER pun translation task stop relying on BLEU and BERTScore for English-to-French wordplay translation, and what evaluation did it use instead?",
+    "expected_answer": "BLEU and BERTScore are not aligned with human evaluation, so the task used pun-location-based evaluation: it identifies words or phrases with multiple meanings (pun locations) in the reference translations.",
+    "gold_sources": [{"paper": "paper303", "pages": [4]}]
+  },
+  {
+    "id": "mine-06",
+    "category": "paper",
+    "question": "How did a BirdCLEF+ 2026 participant make the PerchV2 model fit within the 90-minute CPU inference limit?",
+    "expected_answer": "They converted PerchV2 to TFLite FP16 (about 25 MB) with SELECT_TF_OPS and ran it with the XNNPACK delegate on 4 threads, about 0.16 s per 5-second segment, so all 7,200 segments took about 19 minutes.",
+    "gold_sources": [{"paper": "paper321", "pages": [3]}]
+  },
+  {
+    "id": "mine-07",
+    "category": "paper",
+    "question": "In QuantumCLEF 2026, why did a team decompose instance selection into small cluster-local QUBO problems instead of one global QUBO on the quantum annealer?",
+    "expected_answer": "Minor embedding on the annealer limits problem size: fully connected problems with roughly n >= 150 logical variables failed to embed, so decomposition into small QUBOs (about 20 variables for QA) was a hardware necessity.",
+    "gold_sources": [{"paper": "paper439", "pages": [3]}]
+  },
+  {
+    "id": "mine-08",
+    "category": "paper",
+    "question": "What is NumCoT in the CheckThat! numerical claim verification work, and does it use an LLM to generate its reasoning?",
+    "expected_answer": "NumCoT is a deterministic input transformation, not a generated rationale: it extracts numbers from the claim and justification with regular expressions and appends explicit comparisons for up to five number pairs.",
+    "gold_sources": [{"paper": "paper92", "pages": [4]}]
+  },
+  {
+    "id": "mine-09",
+    "category": "paper",
+    "question": "In an eRisk 2026 multi-agent depression screening system, how was a single Llama-3-8B model made to play the patient, doctor and analyst roles on one 12 GB GPU?",
+    "expected_answer": "All three agents share one Meta-Llama-3-8B-Instruct base model on an RTX 3060; a LoRA adapter is switched on for the patient and disabled for the doctor and analyst turns.",
+    "gold_sources": [{"paper": "paper117", "pages": [4]}]
+  },
+  {
+    "id": "mine-10",
+    "category": "paper",
+    "question": "In HIPE person-place relation extraction, how much of the teacher's performance did distilling a Gemma 4 26B teacher into a Gemma 4 E2B student recover?",
+    "expected_answer": "About 88% of the teacher's performance.",
+    "gold_sources": [{"paper": "paper213", "pages": [3]}]
+  },
+  {
+    "id": "mine-11",
+    "category": "paper",
+    "question": "In TalentCLEF 2026 Task B, how does the evaluation distinguish core skills from contextual skills?",
+    "expected_answer": "Core and contextual skills carry different graded relevance levels; systems show the skill-type classification by ranking the higher-graded (core) skills above contextual ones.",
+    "gold_sources": [{"paper": "paper475", "pages": [3]}]
+  },
+  {
+    "id": "mine-12",
+    "category": "paper",
+    "question": "What does the resembles_fallacy field mean for non-fallacious entries in the Touché fallacy detection data?",
+    "expected_answer": "For non-fallacious entries it names the fallacy type the argument could plausibly be confused with (a similar reasoning pattern that does not commit the fallacy); for fallacious entries it equals fallacy_type.",
+    "gold_sources": [{"paper": "paper493", "pages": [3]}]
+  },
+  {
+    "id": "mine-13",
+    "category": "paper",
+    "question": "What physiological sensor data does EXIST 2026 provide for memes, and how many features does each signal have per subject?",
+    "expected_answer": "Eye tracking (24 features per subject), heart rate (4 features per subject) and EEG (80 features per subject).",
+    "gold_sources": [{"paper": "paper155", "pages": [3]}]
+  },
+  {
+    "id": "mine-14",
+    "category": "paper",
+    "question": "How did a PAN 2026 AI-generated text detector use the genre of a text, given that the test set has no genre field?",
+    "expected_answer": "It prepends a genre prefix ('Essay text:', 'News text:', 'Fiction text:') before tokenization, and falls back to a plain 'Text:' prefix when the genre is missing, as in the test set.",
+    "gold_sources": [{"paper": "paper393", "pages": [3]}]
+  }
+]
