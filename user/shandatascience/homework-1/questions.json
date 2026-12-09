@@ -1,0 +1,7 @@
+[
+  {"id":"clinical","category":"paper","question":"Which model did DACHausa fine-tune for multilingual clinical case summarization, and how many training pairs did it use?","gold_sources":[{"paper":"paper20","pages":[1]}],"expected_answer":"mT5-small; 334,024 case-summary pairs."},
+  {"id":"sagasu","category":"paper","question":"How did SAGASU combine sparse and dense methods for implicit scientific source retrieval?","gold_sources":[{"paper":"paper60","pages":[1]}],"expected_answer":"A dense model reranked sparse retrieval results."},
+  {"id":"sense","category":"paper","question":"How did the SENSE ordinal regression system perform on the general test set versus the out-of-distribution PISA benchmark?","gold_sources":[{"paper":"paper100","pages":[1]}],"expected_answer":"Quadratic weighted kappa was 0.433 on the general test set and 0.053 on PISA."},
+  {"id":"vanguard","category":"paper","question":"What were VANGUARD's retrieval methods for ADHD symptom sentence ranking, and what was its best reported nDCG?","gold_sources":[{"paper":"paper150","pages":[1]}],"expected_answer":"BM25, dense similarity, cross-encoder reranking, and optional LLM rescoring; nDCG@1000 of 0.113."},
+  {"id":"finance","category":"paper","question":"How does the multi-agent financial intelligence framework combine its agents' trading recommendations?","gold_sources":[{"paper":"paper200","pages":[1]}],"expected_answer":"A supervised meta-classification model integrates the agents' outputs."}
+]
