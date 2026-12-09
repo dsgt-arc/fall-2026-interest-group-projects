@@ -114,7 +114,7 @@ class Retriever:
             documents, k=min(20, len(documents)), preprocess_func=lexical_tokens
         )
         ensemble = EnsembleRetriever(
-            retrievers=[semantic, lexical], weights=[0.5, 0.5], c=60, id_key="chunk_id"
+            retrievers=[semantic, lexical], weights=[0.25, 0.75], c=60, id_key="chunk_id"
         )
         try:
             with tracing_context(enabled=False):
