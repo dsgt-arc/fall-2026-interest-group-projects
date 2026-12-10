@@ -388,3 +388,34 @@ def test_project_uses_only_absolute_imports():
     for path in paths:
         for node in ast.walk(ast.parse(path.read_text())):
             assert not (isinstance(node, ast.ImportFrom) and node.level), str(path)
+
+
+def test_retriever_can_evaluate_ranked_passages_without_prepending(corpus, monkeypatch):
+    _, directory, _, models, _ = corpus
+    with Index(directory) as index:
+        def rank_second_page(_self, _question, _store, documents):
+            return sorted(documents, key=lambda d: -d.metadata['page'])
+
+        monkeypatch.setattr(Retriever, '_rank', rank_second_page)
+        original = Retriever(index, models).search('methods', paper_ids=['paper1'])
+        ablation = Retriever(index, models, introductions=False).search(
+            'methods', paper_ids=['paper1']
+        )
+        assert original[0]['page'] == 1
+        assert ablation[0]['page'] == 2
+        assert [s['source_id'] for s in ablation] == [f'S{i+1}' for i in range(len(ablation))]
+
+
+def test_intro_last_preserves_named_paper_context_and_full_results(corpus, monkeypatch):
+    _, directory, _, models, _ = corpus
+    with Index(directory) as index:
+        def page_two_first(_self, _question, _store, documents):
+            return sorted(documents, key=lambda d: -d.metadata['page'])
+
+        monkeypatch.setattr(Retriever, '_rank', page_two_first)
+        searcher = Retriever(index, models, intro_last=True)
+        unfiltered = searcher.search('methods', top_k=3)
+        assert unfiltered[0]['page'] == 2
+        assert len(unfiltered) == 3
+        assert any(s['page'] == 1 for s in unfiltered)
+        assert searcher.search('methods', paper_ids=['paper1'])[0]['page'] == 1
