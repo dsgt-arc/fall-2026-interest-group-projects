@@ -32,4 +32,24 @@ The following results are from the notebook's SciFact validation split (162 clai
 
 **Practical tradeoffs:** I would also compare end-to-end query latency (including embedding and search, especially p95 latency), indexing time, index size, and peak CPU/GPU memory on the intended hardware. For LoRA and the custom model I would measure training time, hardware, peak memory, and the cost of retraining when data changes. A slower or more costly method might be justified if it delivered a meaningful quality gain under the deployment constraints; these costs were not measured here.
 
-**Limitations and final evaluation:** All six methods were evaluated on the same validation split. The notebook was rerun using the previously saved custom and LoRA checkpoints after Hugging Face access was configured. The neural checkpoints were selected on this validation set and the numbers reflect one training run; they are not an unbiased estimate of generalization, and public pretraining overlap with SciFact cannot be ruled out. Freeze EmbeddingGemma and its notebook settings before evaluating once on the official test set. Repeated training runs would help assess variability.
+**Limitations and final evaluation:** All six methods were evaluated on the same validation split. The notebook was rerun using the previously saved custom and LoRA checkpoints after Hugging Face access was configured. The neural checkpoints were selected on this validation set and the numbers reflect one training run; they are not an unbiased estimate of generalization, and public pretraining overlap with SciFact cannot be ruled out. EmbeddingGemma and its notebook settings were selected on validation and frozen before the official test evaluation below. Repeated training runs would help assess variability.
+
+
+### Official test evaluation
+
+The validation-selected EmbeddingGemma model was evaluated on all 300 BEIR SciFact official test queries against the same 5,183-document corpus. Its pinned revision, prompts, normalization, and top-10 scoring match the notebook.
+
+| Split | nDCG@10 | Recall@10 | MRR@10 |
+| --- | ---: | ---: | ---: |
+| Validation (162 queries) | 0.9051 | 0.9877 | 0.8799 |
+| Official test (300 queries) | 0.7868 | 0.9159 | 0.7489 |
+
+Test scores are lower than validation scores on these different query sets. The official test queries have distinct IDs from train and validation, but two have identical normalized text to earlier claims: test ID 870 matches training ID 871, and test ID 1292 matches validation ID 1291. Both remain included in the official 300-query scores; the text overlap and possible pretraining overlap limit claims of independence. This test run evaluates the selected model only, so it does not establish how other methods rank on the test set.
+
+To reproduce, prepare the notebook's SciFact data and splits, accept the EmbeddingGemma terms and authenticate to Hugging Face, then run from `homework_2`:
+
+```bash
+uv run python -m text_ir.evaluate_official_test
+```
+
+The script downloads the BEIR test judgments if missing and writes `results/scifact-official-test.csv`.
