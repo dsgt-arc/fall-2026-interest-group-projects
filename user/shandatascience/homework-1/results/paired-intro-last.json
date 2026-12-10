@@ -1,0 +1,10 @@
+{
+  "n": 27,
+  "mean_delta_ndcg_at_6": 0.18917277759647183,
+  "wins": 20,
+  "losses": 1,
+  "ties": 6,
+  "permutation_p_two_sided": 0.0005199948000519994,
+  "samples": 100000,
+  "seed": 42
+}
