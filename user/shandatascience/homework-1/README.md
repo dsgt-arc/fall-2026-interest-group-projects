@@ -77,6 +77,7 @@ Add `--no-introductions` or change `--lexical-weight` to `0.75` for the ablation
 
 ## 7. Files
 
+- `src/retrieve.py`: a copy of the updated retriever for review in this submission folder. The runnable implementation is `homework_1/clef-rag/src/clef_rag/retrieve.py`; this snapshot is not a standalone package.
 - `eval/run_experiment.py`, `eval/compare.py`: reproducible retrieval arms and paired comparison.
 - `results/`: per-question ranked-page outputs, metrics, configurations, and paired-comparison results. Large passage bodies are omitted; gold and retrieved page lists are preserved.
 - `questions.json`, `*-retrieval.json`, `*-answers.json`: our five-question exploration and answer comparisons.
