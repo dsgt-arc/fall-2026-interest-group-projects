@@ -132,3 +132,7 @@ The `job.sbatch` is adapted for the ICE environment on PACE. If you wish to run 
 #SBATCH -A paceship-clef2026_img_gans        # Account name
 #SBATCH -q inferno                           # QoS
 ```
+
+## Local training comparison
+
+A local MPS experiment compares one- and ten-epoch runs, including generated sample grids, metrics, and a reproducible evaluation script. See [local comparison results](results/local-comparison/README.md) for the findings and limitations.
