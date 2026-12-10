@@ -1,39 +1,85 @@
-# Homework 1: CLEF retrieval experiment
+# Homework 1A — CLEF RAG retrieval experiment
 
-## Research question and change
+**Research question:** Can we rank evidence from inside CLEF papers earlier without losing the introductory context used by answer generation?
 
-Can placing more weight on lexical matches improve retrieval for questions containing distinctive team or system names? The baseline combines semantic and BM25 rankings using reciprocal rank fusion (RRF), with weights 0.50/0.50. The candidate changes only those weights to 0.25/0.75. The embedding model, corpus, index, candidate depth, RRF constant, and question set remain the same. This is an exploratory parameter choice, not a validated general optimum.
+On 27 questions from a previously published sample set, moving the leading paper's introduction to the final evidence slot in open searches raised nDCG@6 from **0.483 to 0.672**, but lowered Hit@6 from **0.852 to 0.815**. The original pilot's Hit@6 remained **1.000**, while Hit@1 fell from **1.000 to 0.833**. The 34 unit tests pass. This is an exploratory comparison, not a new independent held-out confirmation: the sample authors already analyzed these questions and their work informed this experiment.
 
-## Method
+## 1. Baseline and why evaluation matters
 
-The index contained 512 catalog entries and 21,046 passages. The baseline and candidate were evaluated on the same local index with `clef-rag evaluate --retrieval-only`. We wrote five questions spanning clinical summarization, scientific source retrieval, educational assessment, ADHD sentence ranking, and finance. The questions and page-one judgments are in `questions.json`; each judgment was checked against the respective PDF's first page. No paper filter was supplied. The saved compact reports show each question's retrieved page order and metrics. These are questions on which the candidate was explored, so they are **not** a held-out test set.
+The supplied system indexes CLEF working-note PDFs, searches with semantic embeddings and BM25, combines rankings by reciprocal rank fusion, and supplies up to six passages to Gemma for cited answers. Its equal-weight baseline puts an opening passage for the leading paper first; explicitly selected papers each receive opening context. That context can help identify a paper's own method, but it occupies a retrieval slot even when the question concerns a later page.
 
-| Metric | Equal-weight baseline | Lexical-weighted candidate |
-| --- | ---: | ---: |
-| Hit rate / recall @1 | 0.60 (3/5) | 0.80 (4/5) |
-| Hit rate / recall @3 | 0.80 (4/5) | 1.00 (5/5) |
-| Hit rate / recall @6 | 1.00 (5/5) | 1.00 (5/5) |
-| MRR @6 | 0.717 | 0.867 |
-| nDCG @6 | 0.786 | 0.900 |
+The supplied pilot is useful as a regression check, but has limited ability to distinguish ranking quality: many questions give paper filters, all page judgments are page 1, and introductions are deliberately placed first. The baseline achieved nDCG@6 and Hit@6 of 1.000 on the 12 retrieval cases. We also wrote five unfiltered questions in `questions.json`, checked their one-page judgments against the PDFs, and compared the baseline to a lexical-heavy candidate. That exploratory set produced Hit@1 of 3/5 versus 4/5 and Hit@3 of 4/5 versus 5/5, respectively; it was used to explore the candidate and is not independent confirmation.
 
-Each question has one annotated relevant page, so recall equals hit rate here. MRR measures how early the first judged page appears; nDCG rewards early relevant results. The candidate moves SAGASU's paper 60 page 1 from rank 3 to rank 1, and the DACHausa paper 20 page 1 from rank 4 to rank 3. The latter remains behind paper 2 at rank 1. The other three questions retain the judged page at rank 1. The supplied 12-question pilot has unchanged hit rate@1 and @3 of 1.0 in both conditions, with zero retrieval errors. Many pilot questions explicitly filter by paper and the annotations emphasize first pages, limiting its discriminating power.
+## 2. Questions and method
 
-## Limitations
+Following the evaluation approach in the [ssathish30 submission](../../ssathish30/homework-1/README.md), we independently ran its existing `eval/questions-hard-test.json` on our indexed corpus. This is the sample author's test split, **not a new test set authored for this experiment**. Retrieval-only mode scores 27 questions and skips its two catalog/unsupported cases. The sample's questions target pages beyond page 1; many were machine-drafted and do not have exhaustive relevance judgments. See the source submission for its construction and limitations.
 
-This is five questions, one judged page per question, with incomplete relevance judgments; other pages or papers may also support an answer. The questions and parameter were explored together, so this is not independent confirmation. Run a larger, independently judged holdout across tracks, question types, and deeper pages before claiming general improvement. Retrieval metrics do not verify generated claims; review answers and citations against the PDFs. Times were measured during concurrent local model activity and are not a controlled latency benchmark. The model versions and index manifest are included in the compact JSON reports.
+All five hard-set arms use the same index and embedding digest, 20 candidates per retriever, fusion constant 60, and six final passages. The index manifest reports 512 catalog entries, 21,046 passages, and embeddinggemma:300m digest `85462619ee72…`. No chat model generates answers during retrieval-only evaluation. Configurations vary semantic/lexical weights and introduction placement:
 
-## Reproduce
+- **Baseline:** 0.50/0.50, opening passage first.
+- **Lexical-heavy:** 0.25/0.75, opening passage first.
+- **No introduction:** 0.50/0.50, do not force an opening passage.
+- **No introduction, lexical-heavy:** 0.25/0.75, do not force an opening passage.
+- **Selected candidate:** 0.50/0.50, put the leading paper's opening passage last for open searches; retain opening-first behavior for explicitly named papers. If the introduction overlaps a selected passage, the remaining slot is filled with the next non-overlapping ranked passage.
 
-From `homework_1/clef-rag`, build the index following its README, then run:
+This last idea is inspired by the [GoldenJacket submission](../../GoldenJacket/homework-1/README.md). We did not implement its exact-vector search or claim its results as our own. The sample authors' earlier analysis and this repeated use of their test data mean the results below are exploratory and vulnerable to selection bias.
+
+## 3. Results
+
+| Configuration | Hit@1 | Hit@6 | MRR@6 | nDCG@6 |
+| --- | ---: | ---: | ---: | ---: |
+| Equal weights, introduction first | 0.000 | 0.852 | 0.384 | 0.483 |
+| Lexical-heavy, introduction first | 0.000 | 0.852 | 0.372 | 0.475 |
+| Equal weights, no introduction | 0.630 | 0.852 | 0.725 | 0.708 |
+| Lexical-heavy, no introduction | 0.593 | 0.852 | 0.701 | 0.710 |
+| **Equal weights, introduction last** | **0.556** | **0.815** | **0.670** | **0.672** |
+
+All arms scored 27/27 questions with zero errors. The lexical-heavy arm changes nDCG@6 by −0.008 versus equal weights with introductions first (2 wins, 4 losses, 21 ties). The introduction-last arm changes nDCG@6 by +0.189 (20 wins, 1 loss, 6 ties); a two-sided paired sign-permutation estimate using 100,000 samples and seed 42 is approximately 0.00052. This describes this reused set and does not correct for exploring multiple alternatives or establish generalization. The early-rank gain is unsurprising because this set's labeled pages are all beyond page 1. Intro-last also loses one Hit@6 compared with the baseline: ranking and coverage do not always move together.
+
+| Original pilot | Hit@1 | Hit@6 | nDCG@6 | Scored |
+| --- | ---: | ---: | ---: | ---: |
+| Equal weights, introduction first | 1.000 | 1.000 | 1.000 | 12 |
+| Equal weights, no introduction | 0.083 | 0.417 | 0.246 | 12 |
+| Equal weights, introduction last | 0.833 | 1.000 | 0.898 | 12 |
+
+Dropping introductory context entirely substantially hurts this page-one-focused pilot. Keeping it last preserves Hit@6 but delays some judged pages, so this change is not an unqualified improvement. Because the same pilot helped select the candidate, it is a regression check, not an independent test.
+
+## 4. Own questions and answer checks
+
+The five questions, gold pages, and baseline and earlier lexical-heavy answer outputs are in `questions.json`, `baseline-answers.json`, and `candidate-answers.json`. Both systems produced the core expected answers for four questions. Both failed the clinical question with `No documents match the selected filters.` One baseline answer also added a claim beyond the expected fact; the generated answers have **not** had every claim and citation independently verified. The final introduction-last answer run also returned the core expected answers for those four questions and the same clinical error; its output is in `results/intro-last-answers.json`. Retrieval-only metrics cannot prove that generated answers are correct or that their citations support each claim.
+
+## 5. Limitations and next steps
+
+1. The 27 questions and their split originate from another submission, whose published analysis influenced our design. We cannot call this an untouched held-out evaluation.
+2. Questions were largely machine-drafted from source text and can favor lexical overlap. Judgments are incomplete; unlisted but relevant pages score zero. A page match alone does not prove the retrieved passage supports an answer.
+3. The hard set excludes page 1 as a gold page, while the pilot emphasizes it. These contrasting sets expose a trade-off rather than establish a deployment-wide improvement.
+4. Timing was not measured under controlled conditions. No latency, resource usage, or significance claim is made for the five-question exploratory set. The permutation comparison is descriptive after multiple data-informed experiments.
+5. The clinical filter failure and factual citation review remain unresolved. Before stronger claims, build a new independently judged set with both first-page and deeper-page answers, freeze the configuration, run a paired evaluation, and manually audit answer support.
+
+## 6. Reproduce
+
+From `homework_1/clef-rag`, set up the corpus and models as described in its README and build the index. Then:
 
 ```sh
-uv run clef-rag evaluate --retrieval-only --questions ../../user/shandatascience/homework-1/questions.json --output index/custom-candidate.json
-uv run clef-rag evaluate --retrieval-only --output index/pilot-candidate.json
+# Retrieval-only comparison on the sample author's existing split
+uv run python ../../user/shandatascience/homework-1/eval/run_experiment.py \
+  --questions ../../user/ssathish30/homework-1/eval/questions-hard-test.json \
+  --lexical-weight 0.5 --output index/baseline-hard.json
+uv run python ../../user/shandatascience/homework-1/eval/run_experiment.py \
+  --questions ../../user/ssathish30/homework-1/eval/questions-hard-test.json \
+  --lexical-weight 0.5 --intro-last --output index/candidate-hard.json
+uv run python ../../user/shandatascience/homework-1/eval/compare.py \
+  index/baseline-hard.json index/candidate-hard.json
 uv run pytest -q
 ```
 
-For the baseline, run the same commands using the parent commit before the weight change and the same index. Output paths under `index/` are local; the compact reports in this folder preserve the measured results.
+Add `--no-introductions` or change `--lexical-weight` to `0.75` for the ablations. `run_experiment.py` explicitly supplies settings for each run; the selected runtime default uses equal weights and introduction-last for open searches. `changes.patch` contains the changes to the shared starter code and tests, relative to original commit `2e89022`; from the repository root, apply it with `git apply --unidiff-zero user/shandatascience/homework-1/changes.patch`. The local index and downloaded models are intentionally not committed.
 
-## Generated answer comparison
+## 7. Files
 
-The baseline and candidate were also run through the full `ask` evaluation with `gemma3:12b`; their answers, cited page identifiers, and errors are saved in `baseline-answers.json` and `candidate-answers.json`. Both returned the core expected answers for SAGASU, SENSE, VANGUARD, and the finance question. For SAGASU, the baseline cited paper 60 at source S3 while the candidate cited it at S1. Both failed the clinical question with `No documents match the selected filters.` This failure is excluded by the evaluator from answer-mode retrieval averages, so those averages must not be interpreted as covering all five cases. The retrieved answers include additional claims beyond the expected first-page facts; these have not all been independently checked and need citation review. No automatic check establishes that every cited passage supports every claim.
+- `eval/run_experiment.py`, `eval/compare.py`: reproducible retrieval arms and paired comparison.
+- `results/`: per-question ranked-page outputs, metrics, configurations, and paired-comparison results. Large passage bodies are omitted; gold and retrieved page lists are preserved.
+- `questions.json`, `*-retrieval.json`, `*-answers.json`: our five-question exploration and answer comparisons.
+- `changes.patch`: shared retriever and test changes relative to the original starter.
+
+The sample submissions also cover Fashion-FM. This report covers the CLEF RAG portion requested for Homework 1A; it does not claim to reproduce their Fashion-FM training or results.

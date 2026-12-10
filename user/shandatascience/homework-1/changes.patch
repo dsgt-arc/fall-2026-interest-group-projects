@@ -1,0 +1,80 @@
+diff --git a/homework_1/clef-rag/src/clef_rag/retrieve.py b/homework_1/clef-rag/src/clef_rag/retrieve.py
+index 224656f..dd7f8df 100644
+--- a/homework_1/clef-rag/src/clef_rag/retrieve.py
++++ b/homework_1/clef-rag/src/clef_rag/retrieve.py
+@@ -42 +42 @@ class Retriever:
+-    def __init__(self, index, models):
++    def __init__(self, index, models, *, weights=(0.5, 0.5), introductions=True, intro_last=True):
+@@ -43,0 +44,3 @@ class Retriever:
++        self.weights = weights
++        self.introductions = introductions
++        self.intro_last = intro_last
+@@ -83 +86 @@ class Retriever:
+-        for document_id in leading_ids:
++        for document_id in leading_ids if self.introductions else []:
+@@ -93 +96,4 @@ class Retriever:
+-        for document in introductions + ranked:
++        defer_intro = self.intro_last and not paper_ids and bool(introductions) and top_k > 1
++        candidates = ranked if defer_intro else introductions + ranked
++        limit = top_k - 1 if defer_intro else top_k
++        for document in candidates:
+@@ -99 +105 @@ class Retriever:
+-            if len(selected) == top_k:
++            if len(selected) == limit:
+@@ -100,0 +107,17 @@ class Retriever:
++        if defer_intro:
++            for document in introductions:
++                item = source_record(document)
++                if not any(overlaps(item, previous) for previous in selected):
++                    item["source_id"] = f"S{len(selected) + 1}"
++                    item["rank"] = len(selected) + 1
++                    selected.append(item)
++                    if len(selected) == top_k:
++                        break
++            for document in ranked:
++                if len(selected) == top_k:
++                    break
++                item = source_record(document)
++                if not any(overlaps(item, previous) for previous in selected):
++                    item["source_id"] = f"S{len(selected) + 1}"
++                    item["rank"] = len(selected) + 1
++                    selected.append(item)
+@@ -117 +140 @@ class Retriever:
+-            retrievers=[semantic, lexical], weights=[0.5, 0.5], c=60, id_key="chunk_id"
++            retrievers=[semantic, lexical], weights=list(self.weights), c=60, id_key="chunk_id"
+diff --git a/homework_1/clef-rag/tests/test_rag.py b/homework_1/clef-rag/tests/test_rag.py
+index 6126cd1..70101fd 100644
+--- a/homework_1/clef-rag/tests/test_rag.py
++++ b/homework_1/clef-rag/tests/test_rag.py
+@@ -390,0 +391,31 @@ def test_project_uses_only_absolute_imports():
++
++
++def test_retriever_can_evaluate_ranked_passages_without_prepending(corpus, monkeypatch):
++    _, directory, _, models, _ = corpus
++    with Index(directory) as index:
++        def rank_second_page(_self, _question, _store, documents):
++            return sorted(documents, key=lambda d: -d.metadata['page'])
++
++        monkeypatch.setattr(Retriever, '_rank', rank_second_page)
++        original = Retriever(index, models).search('methods', paper_ids=['paper1'])
++        ablation = Retriever(index, models, introductions=False).search(
++            'methods', paper_ids=['paper1']
++        )
++        assert original[0]['page'] == 1
++        assert ablation[0]['page'] == 2
++        assert [s['source_id'] for s in ablation] == [f'S{i+1}' for i in range(len(ablation))]
++
++
++def test_intro_last_preserves_named_paper_context_and_full_results(corpus, monkeypatch):
++    _, directory, _, models, _ = corpus
++    with Index(directory) as index:
++        def page_two_first(_self, _question, _store, documents):
++            return sorted(documents, key=lambda d: -d.metadata['page'])
++
++        monkeypatch.setattr(Retriever, '_rank', page_two_first)
++        searcher = Retriever(index, models, intro_last=True)
++        unfiltered = searcher.search('methods', top_k=3)
++        assert unfiltered[0]['page'] == 2
++        assert len(unfiltered) == 3
++        assert any(s['page'] == 1 for s in unfiltered)
++        assert searcher.search('methods', paper_ids=['paper1'])[0]['page'] == 1
