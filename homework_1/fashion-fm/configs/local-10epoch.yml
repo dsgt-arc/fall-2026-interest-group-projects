@@ -1,0 +1,21 @@
+training:
+  data_dir: data
+  output_dir: outputs/fashion-fm-10epoch
+  epochs: 10
+  batch_size: 256
+  workers: 4
+  max_train_samples: null
+  learning_rate: 0.0002
+  cosine_min_lr: 1.0e-05
+  weight_decay: 0.0001
+  max_grad_norm: 1.0
+  cfg_dropout: 0.1
+  ema_decay: 0.99
+  timesteps: 1000
+  save_every: 5
+  sample_steps: 30
+  seed: 42
+  device: auto
+  mixed_precision: true
+  data_parallel: false
+  resume: false
