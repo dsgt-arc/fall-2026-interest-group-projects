@@ -39,8 +39,11 @@ def overlaps(left, right):
 
 
 class Retriever:
-    def __init__(self, index, models):
+    def __init__(self, index, models, *, weights=(0.5, 0.5), introductions=True, intro_last=True):
         self.index, self.models = index, models
+        self.weights = weights
+        self.introductions = introductions
+        self.intro_last = intro_last
 
     def search(self, question, *, track=None, author=None, paper_ids=None, top_k=6):
         store = self.index.vectorstore(self.models)
@@ -80,7 +83,7 @@ class Retriever:
             [ranked[0].metadata["document_id"]] if ranked else []
         )
         introductions = []
-        for document_id in leading_ids:
+        for document_id in leading_ids if self.introductions else []:
             candidates = [d for d in chunks if d.metadata["document_id"] == document_id]
             if candidates:
                 introductions.append(
@@ -90,14 +93,34 @@ class Retriever:
                     )
                 )
         selected = []
-        for document in introductions + ranked:
+        defer_intro = self.intro_last and not paper_ids and bool(introductions) and top_k > 1
+        candidates = ranked if defer_intro else introductions + ranked
+        limit = top_k - 1 if defer_intro else top_k
+        for document in candidates:
             item = source_record(document)
             if not any(overlaps(item, previous) for previous in selected):
                 item["source_id"] = f"S{len(selected) + 1}"
                 item["rank"] = len(selected) + 1
                 selected.append(item)
-            if len(selected) == top_k:
+            if len(selected) == limit:
                 break
+        if defer_intro:
+            for document in introductions:
+                item = source_record(document)
+                if not any(overlaps(item, previous) for previous in selected):
+                    item["source_id"] = f"S{len(selected) + 1}"
+                    item["rank"] = len(selected) + 1
+                    selected.append(item)
+                    if len(selected) == top_k:
+                        break
+            for document in ranked:
+                if len(selected) == top_k:
+                    break
+                item = source_record(document)
+                if not any(overlaps(item, previous) for previous in selected):
+                    item["source_id"] = f"S{len(selected) + 1}"
+                    item["rank"] = len(selected) + 1
+                    selected.append(item)
         return selected
 
     def _rank(self, question, store, documents):
@@ -114,7 +137,7 @@ class Retriever:
             documents, k=min(20, len(documents)), preprocess_func=lexical_tokens
         )
         ensemble = EnsembleRetriever(
-            retrievers=[semantic, lexical], weights=[0.25, 0.75], c=60, id_key="chunk_id"
+            retrievers=[semantic, lexical], weights=list(self.weights), c=60, id_key="chunk_id"
         )
         try:
             with tracing_context(enabled=False):

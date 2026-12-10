@@ -1,0 +1,1786 @@
+{
+  "index": {
+    "schema_version": 2,
+    "generation": "build-3a7b5eb3a69a4f21b1b89dc304099192",
+    "created_at": "2026-12-09T18:50:04.172301+00:00",
+    "embedding_model": "embeddinggemma:300m",
+    "embedding_digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+    "vector_store": "chromadb",
+    "collection": "clef_papers",
+    "chunks": 21046,
+    "documents": 512,
+    "extraction_version": "langchain-pypdf-pages-v1",
+    "splitter": "RecursiveCharacterTextSplitter",
+    "chunk_bytes": 1400,
+    "overlap_bytes": 250,
+    "extracted_documents": 508,
+    "reused_extractions": 1,
+    "new_embeddings": 21044,
+    "reused_embeddings": 2,
+    "ingestion_seconds": 637.26
+  },
+  "model": "gemma3:12b",
+  "retrieval_evaluation": {
+    "implementation": "ir-measures",
+    "cutoffs": [
+      1,
+      3,
+      6
+    ],
+    "unit": "unique paper/PDF-page pair, ordered by first retrieved occurrence",
+    "relevance": "binary; every listed gold page is relevant; unlisted pages score zero",
+    "ranking": "final retrieved passages, before answer context selection; no extra retrieval for larger cutoffs",
+    "aggregation": "macro mean over successfully scored questions with gold pages; errors excluded and counted"
+  },
+  "results": [
+    {
+      "id": "cand-031",
+      "category": "paper",
+      "question": "What percentage of the manually categorized subset of English puns saw disagreement between the two classifiers?",
+      "gold_pages": [
+        [
+          "paper315",
+          8
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper315",
+          1
+        ],
+        [
+          "paper315",
+          8
+        ],
+        [
+          "paper305",
+          8
+        ],
+        [
+          "paper303",
+          9
+        ],
+        [
+          "paper312",
+          4
+        ],
+        [
+          "paper309",
+          6
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 3.438
+    },
+    {
+      "id": "cand-064",
+      "category": "paper",
+      "question": "What F1 score did MentalBERT achieve on the validation set without augmentation?",
+      "gold_pages": [
+        [
+          "paper114",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper114",
+          1
+        ],
+        [
+          "paper114",
+          3
+        ],
+        [
+          "paper114",
+          6
+        ],
+        [
+          "paper149",
+          12
+        ],
+        [
+          "paper121",
+          6
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 1.738
+    },
+    {
+      "id": "cand-039",
+      "category": "paper",
+      "question": "What OpenAI language model was used for answer generation in all runs unless otherwise noted?",
+      "gold_pages": [
+        [
+          "paper385",
+          7
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper385",
+          1
+        ],
+        [
+          "paper385",
+          7
+        ],
+        [
+          "paper45",
+          17
+        ],
+        [
+          "paper44",
+          9
+        ],
+        [
+          "paper31",
+          8
+        ],
+        [
+          "paper31",
+          9
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 1.727
+    },
+    {
+      "id": "cand-006",
+      "category": "paper",
+      "question": "According to the Overview of the CLEF-2026 CheckThat! Lab Task 3, what specific post-processing step did some teams use to replace temporary evidence identifiers?",
+      "gold_pages": [
+        [
+          "paper53",
+          9
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper53",
+          1
+        ],
+        [
+          "paper53",
+          9
+        ],
+        [
+          "paper53",
+          8
+        ],
+        [
+          "paper53",
+          7
+        ],
+        [
+          "paper53",
+          10
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 1.806
+    },
+    {
+      "id": "cand-003",
+      "category": "paper",
+      "question": "According to Baymax at CLEF 2026, what was the range of occurrences for synonym-based augmentation?",
+      "gold_pages": [
+        [
+          "paper12",
+          4
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper12",
+          1
+        ],
+        [
+          "paper12",
+          4
+        ],
+        [
+          "paper12",
+          6
+        ],
+        [
+          "paper12",
+          3
+        ],
+        [
+          "paper26",
+          1
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 2.361
+    },
+    {
+      "id": "cand-018",
+      "category": "paper",
+      "question": "What ROUGE-1 F1 score did Approach 2 achieve on PolyFiQA-Easy?",
+      "gold_pages": [
+        [
+          "paper194",
+          6
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper194",
+          1
+        ],
+        [
+          "paper194",
+          6
+        ],
+        [
+          "paper194",
+          5
+        ],
+        [
+          "paper190",
+          2
+        ],
+        [
+          "paper194",
+          7
+        ],
+        [
+          "paper198",
+          4
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 1.8
+    },
+    {
+      "id": "cand-014",
+      "category": "paper",
+      "question": "According to 'Subjective Sexism Identification in Social Media Memes Using Multimodal Embedding Ensembles', what is the mean soft-label score for the dataset?",
+      "gold_pages": [
+        [
+          "paper175",
+          4
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper175",
+          1
+        ],
+        [
+          "paper175",
+          3
+        ],
+        [
+          "paper175",
+          4
+        ],
+        [
+          "paper175",
+          10
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 1.888
+    },
+    {
+      "id": "cand-017",
+      "category": "paper",
+      "question": "What formatting convention did the Pranshu Rastogi system prompts enforce for dollar figures greater than or equal to one billion?",
+      "gold_pages": [
+        [
+          "paper208",
+          6
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper6",
+          1
+        ],
+        [
+          "paper6",
+          22
+        ],
+        [
+          "paper208",
+          6
+        ],
+        [
+          "paper45",
+          28
+        ],
+        [
+          "paper208",
+          8
+        ],
+        [
+          "paper45",
+          33
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 2.082
+    },
+    {
+      "id": "cand-004",
+      "category": "paper",
+      "question": "Why were beam search results not submitted for CHASTE?",
+      "gold_pages": [
+        [
+          "paper21",
+          13
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper21",
+          1
+        ],
+        [
+          "paper21",
+          16
+        ],
+        [
+          "paper21",
+          2
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 2.007
+    },
+    {
+      "id": "cand-049",
+      "category": "paper",
+      "question": "According to Table 14 in the Elsevier at CLEF 2026 SimpleText paper, what fraction of source occurrences of the phrase 'could' were retained in the reference simplification for sentence-level gold training pairs?",
+      "gold_pages": [
+        [
+          "paper451",
+          15
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper451",
+          1
+        ],
+        [
+          "paper451",
+          15
+        ],
+        [
+          "paper451",
+          14
+        ],
+        [
+          "paper451",
+          8
+        ],
+        [
+          "paper451",
+          4
+        ],
+        [
+          "paper444",
+          12
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 1.831
+    },
+    {
+      "id": "cand-016",
+      "category": "paper",
+      "question": "What baseline system achieves perfect predictions in the EXIST 2026 task?",
+      "gold_pages": [
+        [
+          "paper166",
+          8
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper181",
+          1
+        ],
+        [
+          "paper181",
+          6
+        ],
+        [
+          "paper166",
+          8
+        ],
+        [
+          "paper173",
+          7
+        ],
+        [
+          "paper177",
+          1
+        ],
+        [
+          "paper165",
+          9
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 2.397
+    },
+    {
+      "id": "cand-057",
+      "category": "paper",
+      "question": "What was the increase in mean macro-F1 for GPT-5.2 when adding the dataset-specific argument criterion?",
+      "gold_pages": [
+        [
+          "paper510",
+          7
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper510",
+          1
+        ],
+        [
+          "paper510",
+          7
+        ],
+        [
+          "paper510",
+          9
+        ],
+        [
+          "paper510",
+          8
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 1.821
+    },
+    {
+      "id": "cand-059",
+      "category": "paper",
+      "question": "From what pool of items were the four examples for the four-shot prompt sampled?",
+      "gold_pages": [
+        [
+          "paper496",
+          5
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper496",
+          1
+        ],
+        [
+          "paper496",
+          5
+        ],
+        [
+          "paper377",
+          5
+        ],
+        [
+          "paper163",
+          9
+        ],
+        [
+          "paper81",
+          14
+        ],
+        [
+          "paper475",
+          6
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 1.756
+    },
+    {
+      "id": "cand-023",
+      "category": "paper",
+      "question": "What size (in MB) is the Gemma 4 model?",
+      "gold_pages": [
+        [
+          "paper222",
+          8
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper6",
+          1
+        ],
+        [
+          "paper6",
+          10
+        ],
+        [
+          "paper213",
+          8
+        ],
+        [
+          "paper272",
+          10
+        ],
+        [
+          "paper367",
+          6
+        ],
+        [
+          "paper373",
+          20
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 1.811
+    },
+    {
+      "id": "cand-022",
+      "category": "paper",
+      "question": "What was the macro recall increase for German text after preprocessing in the HIPE-2026 task?",
+      "gold_pages": [
+        [
+          "paper221",
+          10
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper221",
+          1
+        ],
+        [
+          "paper221",
+          10
+        ],
+        [
+          "paper221",
+          8
+        ],
+        [
+          "paper212",
+          22
+        ],
+        [
+          "paper212",
+          26
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 1.833
+    },
+    {
+      "id": "cand-036",
+      "category": "paper",
+      "question": "According to the 'Lexicon Engineering and Gradient Boosting for Plant Pest Relation Extraction' paper, what percentage of biologically-named entities matched based on NCBI identifier match after the NCBI Taxonomy expansion step?",
+      "gold_pages": [
+        [
+          "paper346",
+          10
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper346",
+          1
+        ],
+        [
+          "paper346",
+          10
+        ],
+        [
+          "paper346",
+          3
+        ],
+        [
+          "paper346",
+          9
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 1.78
+    },
+    {
+      "id": "cand-062",
+      "category": "paper",
+      "question": "For which LLM persona did all three runs assign a score of 14 against a ground truth of 13?",
+      "gold_pages": [
+        [
+          "paper134",
+          7
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper134",
+          1
+        ],
+        [
+          "paper134",
+          7
+        ],
+        [
+          "paper129",
+          8
+        ],
+        [
+          "paper129",
+          6
+        ],
+        [
+          "paper129",
+          10
+        ],
+        [
+          "paper148",
+          5
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 1.783
+    },
+    {
+      "id": "cand-029",
+      "category": "paper",
+      "question": "What was the CI high value for the 'arampageos / DUTH_Task4_SCRATCHPAPER_ES_ ARENA' run?",
+      "gold_pages": [
+        [
+          "paper305",
+          17
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper305",
+          1
+        ],
+        [
+          "paper305",
+          17
+        ],
+        [
+          "paper306",
+          9
+        ],
+        [
+          "paper305",
+          18
+        ],
+        [
+          "paper191",
+          9
+        ],
+        [
+          "paper305",
+          14
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 1.731
+    },
+    {
+      "id": "cand-043",
+      "category": "paper",
+      "question": "What was the RR achieved by the 'fosuai / oscillating-list' system on the official PAN26 main test?",
+      "gold_pages": [
+        [
+          "paper430",
+          5
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper430",
+          1
+        ],
+        [
+          "paper430",
+          5
+        ],
+        [
+          "paper395",
+          5
+        ],
+        [
+          "paper395",
+          6
+        ],
+        [
+          "paper430",
+          4
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5,
+          "ndcg": 0.6309297535714575
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 1.745
+    },
+    {
+      "id": "cand-051",
+      "category": "paper",
+      "question": "What SARI score did the submitted plan-guided system achieve on the official CLEF 2026 evaluation for Task 1.1?",
+      "gold_pages": [
+        [
+          "paper460",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper460",
+          1
+        ],
+        [
+          "paper460",
+          4
+        ],
+        [
+          "paper460",
+          3
+        ],
+        [
+          "paper465",
+          7
+        ],
+        [
+          "paper461",
+          10
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 1.782
+    },
+    {
+      "id": "cand-024",
+      "category": "paper",
+      "question": "According to Table 1, how many document pairs are present in the Gold Train A French split of the HIPE-2026 data?",
+      "gold_pages": [
+        [
+          "paper218",
+          5
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper221",
+          1
+        ],
+        [
+          "paper221",
+          4
+        ],
+        [
+          "paper218",
+          5
+        ],
+        [
+          "paper221",
+          3
+        ],
+        [
+          "paper228",
+          3
+        ],
+        [
+          "paper226",
+          2
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.3333333333333333,
+          "average_precision": 0.3333333333333333,
+          "ndcg": 0.5
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 1.793
+    },
+    {
+      "id": "synth-001",
+      "category": "synthesis",
+      "question": "Compared to OpenBioLLM's performance in generating abstractive answers, how did ELiRF-UPV’s results on relation classification tasks demonstrate a competitive advantage?",
+      "gold_pages": [
+        [
+          "paper50",
+          9
+        ],
+        [
+          "paper27",
+          5
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper27",
+          1
+        ],
+        [
+          "paper27",
+          5
+        ],
+        [
+          "paper27",
+          6
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.25,
+          "ndcg": 0.38685280723454163
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 0.5,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.25,
+          "ndcg": 0.38685280723454163
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 1.843
+    },
+    {
+      "id": "synth-016",
+      "category": "synthesis",
+      "question": "How do SymptomAI's adjustments to query terms and expansion of the reranker pool differ from erisk_cedri’s implementation of an early stopping mechanism for conversational turns?",
+      "gold_pages": [
+        [
+          "paper124",
+          4
+        ],
+        [
+          "paper112",
+          3
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper123",
+          1
+        ],
+        [
+          "paper123",
+          8
+        ],
+        [
+          "paper123",
+          9
+        ],
+        [
+          "paper124",
+          8
+        ],
+        [
+          "paper112",
+          3
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 0.5,
+          "hit": 1.0,
+          "reciprocal_rank": 0.2,
+          "average_precision": 0.1,
+          "ndcg": 0.23719771276929622
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 1.858
+    },
+    {
+      "id": "synth-008",
+      "category": "synthesis",
+      "question": "How does the behavior of Gemini in generating 'contrepèteries' contrast with the observation made about RIVER_task_1_MPNet+RoBERTa’s ranking quality for Hinglish?",
+      "gold_pages": [
+        [
+          "paper313",
+          6
+        ],
+        [
+          "paper309",
+          7
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper309",
+          1
+        ],
+        [
+          "paper309",
+          7
+        ],
+        [
+          "paper313",
+          6
+        ],
+        [
+          "paper174",
+          13
+        ],
+        [
+          "paper313",
+          5
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5833333333333333,
+          "ndcg": 0.6934264036172708
+        },
+        "6": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.5833333333333333,
+          "ndcg": 0.6934264036172708
+        }
+      },
+      "retrieval_pass": true,
+      "elapsed_seconds": 1.761
+    },
+    {
+      "id": "synth-003",
+      "category": "synthesis",
+      "question": "According to the University of Pavia team's work and UTS’s findings regarding strategies that evade detectors, what contrasting effect does adding conversational context have on generative language models – one reducing Cultural Similarity Performance (CSP) while the other allows certain narrative forms to bypass detection?",
+      "gold_pages": [
+        [
+          "paper96",
+          6
+        ],
+        [
+          "paper102",
+          7
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper96",
+          1
+        ],
+        [
+          "paper96",
+          6
+        ],
+        [
+          "paper105",
+          5
+        ],
+        [
+          "paper110",
+          11
+        ],
+        [
+          "paper102",
+          2
+        ],
+        [
+          "paper105",
+          2
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.3333333333333333,
+          "recall": 0.5,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.25,
+          "ndcg": 0.38685280723454163
+        },
+        "6": {
+          "precision": 0.16666666666666666,
+          "recall": 0.5,
+          "hit": 1.0,
+          "reciprocal_rank": 0.5,
+          "average_precision": 0.25,
+          "ndcg": 0.38685280723454163
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 1.843
+    },
+    {
+      "id": "synth-002",
+      "category": "synthesis",
+      "question": "How do the strategies for combining multiple models or retrievers differ between the NumCoT ensemble and the hybrid approach utilizing BGE-M3?",
+      "gold_pages": [
+        [
+          "paper92",
+          4
+        ],
+        [
+          "paper54",
+          17
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper394",
+          1
+        ],
+        [
+          "paper394",
+          2
+        ],
+        [
+          "paper56",
+          6
+        ],
+        [
+          "paper54",
+          18
+        ],
+        [
+          "paper394",
+          5
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 1.764
+    },
+    {
+      "id": "synth-014",
+      "category": "synthesis",
+      "question": "Considering System 3 from 'Fine-tuned Bi-Encoder for Job-Skill Matching' and ui-nlp’s approach in 'Multilingual Bi-Encoder Retrieval with Ensemble Strategy', what fundamental difference exists in the initial backbone encoder models selected for their respective bi-encoders?",
+      "gold_pages": [
+        [
+          "paper488",
+          6
+        ],
+        [
+          "paper486",
+          6
+        ]
+      ],
+      "retrieved_pages": [
+        [
+          "paper13",
+          1
+        ],
+        [
+          "paper13",
+          12
+        ],
+        [
+          "paper486",
+          1
+        ],
+        [
+          "paper13",
+          15
+        ],
+        [
+          "paper486",
+          3
+        ],
+        [
+          "paper13",
+          13
+        ]
+      ],
+      "retrieval_metrics": {
+        "1": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        },
+        "6": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "reciprocal_rank": 0.0,
+          "average_precision": 0.0,
+          "ndcg": 0.0
+        }
+      },
+      "retrieval_pass": false,
+      "elapsed_seconds": 1.84
+    }
+  ],
+  "summary": {
+    "cases_run": 27,
+    "errors": 0,
+    "retrieval_passed": 20,
+    "retrieval_eligible": 27,
+    "retrieval_checked": 27,
+    "retrieval_metrics": {
+      "1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "hit_rate": 0.0,
+        "mrr": 0.0,
+        "map": 0.0,
+        "ndcg": 0.0
+      },
+      "3": {
+        "precision": 0.2839506172839506,
+        "recall": 0.7777777777777778,
+        "hit_rate": 0.8148148148148148,
+        "mrr": 0.37654320987654316,
+        "map": 0.3611111111111111,
+        "ndcg": 0.4740795765958059
+      },
+      "6": {
+        "precision": 0.14814814814814814,
+        "recall": 0.7962962962962963,
+        "hit_rate": 0.8518518518518519,
+        "mrr": 0.38395061728395063,
+        "map": 0.3648148148148148,
+        "ndcg": 0.4828646770687428
+      }
+    },
+    "catalog_passed": 0,
+    "abstention_passed": 0,
+    "answerable_questions_supported": 0,
+    "manual_claim_review": "Required; automatic checks do not establish factual correctness.",
+    "retrieval_unscored": 0
+  },
+  "experiment": {
+    "semantic_weight": 0.5,
+    "lexical_weight": 0.5,
+    "introductions": true,
+    "question_file": "../../user/ssathish30/homework-1/eval/questions-hard-test.json",
+    "command": [
+      "../../user/shandatascience/homework-1/eval/run_experiment.py",
+      "--questions",
+      "../../user/ssathish30/homework-1/eval/questions-hard-test.json",
+      "--lexical-weight",
+      "0.5",
+      "--output",
+      "index/hard-equal-intro.json"
+    ],
+    "note": "Same index, model, corpus, and question set across arms."
+  }
+}
